@@ -30,10 +30,6 @@
   form-action 'none';
   font-src 'self' https://use.fontawesome.com https://fonts.gstatic.com;" />
     <script src="/assets/javascript/highlight.pack.js" type="text/javascript"></script>
-    <META HTTP-EQUIV='X-XSS-Protection' CONTENT="1; mode=block">
-    <META HTTP-EQUIV='X-Content-Type-Options' CONTENT="nosniff">
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description" content="We released Quarkus 3.12, which includes the brand new TLS Registry, Load Shedding, JFR and Podman extensions, a native image agent, upgrade to Kotlin 2.0...">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:site" content="@QuarkusIO">
@@ -79,7 +75,7 @@
     </label>
     <ul id="menu" class="menu">
       <li class="dropdown">
-        <span href="#">Why<i class="fas fa-chevron-down firsti"></i></span>
+        <span>Why<i class="fas fa-chevron-down firsti"></i></span>
         <ul class="submenu">
           <li><a href="/about" class="">WHAT IS QUARKUS?</a></li>
           <li><a href="/developer-joy" class="">DEVELOPER JOY</a></li>
@@ -89,14 +85,14 @@
           <li><a href="/versatility" class="">VERSATILITY</a></li>
           <li><a href="/container-first" class="">CONTAINER FIRST</a></li>
           <li class="tertiarydropdown">
-            <span href="#">USING SPRING?<i class="fas fa-chevron-down"></i></span>
+            <span>USING SPRING?<i class="fas fa-chevron-down"></i></span>
             <ul class="tertiarymenu">
               <li><a href="/spring" class="">SPRING OVERVIEW</a></li>
               <li><a href="/spring/migrate/" class="">MIGRATE TO QUARKUS</a></li>
             </ul>
           </li>
           <li class="tertiarydropdown">
-            <span href="#">AI<i class="fas fa-chevron-down"></i></span>
+            <span>AI<i class="fas fa-chevron-down"></i></span>
             <ul class="tertiarymenu">
               <li><a href="/ai" class="">AI OVERVIEW</a></li>
               <li><a href="/java-for-ai" class="">JAVA FOR AI</a></li>
@@ -107,7 +103,7 @@
         </ul>
       </li>
       <li class="dropdown">
-        <span href="#">Learn<i class="fas fa-chevron-down firsti"></i></span>
+        <span>Learn<i class="fas fa-chevron-down firsti"></i></span>
         <ul class="submenu">
           <li><a href="/get-started" class="">GET STARTED</a></li>
           <li><a href="/guides" class="">DOCUMENTATION</a></li>
@@ -121,7 +117,7 @@
           </ul>
       </li>
       <li class="dropdown">
-        <span href="#">Extensions<i class="fas fa-chevron-down firsti"></i></span>
+        <span>Extensions<i class="fas fa-chevron-down firsti"></i></span>
         <ul class="submenu">
           <!-- Note that quarkus.io is hardcoded here, because it is the only url which supports extensions -->
           <li><a href="https://quarkus.io/extensions/" class="">BROWSE EXTENSIONS</a></li>
@@ -131,7 +127,7 @@
         </ul>
       </li>
       <li class="dropdown">
-        <span href="#">Community<i class="fas fa-chevron-down firsti"></i></span>
+        <span>Community<i class="fas fa-chevron-down firsti"></i></span>
         <ul class="submenu">
           <li><a href="/support/" class="">SUPPORT</a></li>
           <li><a href="/blog" class="active">BLOG</a></li>
@@ -148,7 +144,7 @@
         <a href="https://code.quarkus.io" class="button-cta secondary white">START CODING</a>
       </li>
       <li class="dropdown">
-        <span href="/language/"><div class="fas fa-globe langicon"></div><i class="fas fa-chevron-down"></i></span>
+        <span><i class="fas fa-globe langicon"></i><i class="fas fa-chevron-down"></i></span>
         <ul class="submenu">
           <li><a href="https://quarkus.io/blog/quarkus-3-12-0-released/" >OFFICIAL (ENGLISH)</a></li>
           <li><a href="https://pt.quarkus.io/blog/quarkus-3-12-0-released/">PORTUGUÊS (BR)</a></li>
@@ -441,7 +437,7 @@ Many many thanks to each and everyone of them.</p>
   <a class="share-reddit" href="http://www.reddit.com/submit?url=https://quarkus.io/blog/quarkus-3-12-0-released/" onclick="window.open(this.href, 'pop-up', 'left=20,top=20,width=900,height=500,toolbar=1,resizable=0'); return false;" title="Share on Reddit" >
     <i class="fa-brands fa-square-reddit fa-xl"></i>
   </a>
-  <a class="share-email" href="/cdn-cgi/l/email-protection#c5fab6b0a7afa0a6b1f894b0a4b7aeb0b6e5f6ebf4f7e5e8e5918996e597a0a2acb6b1b7bce9e5a9aaa4a1e5b6ada0a1a1acaba2e9e5aba4b1acb3a0e5aca8a4a2a0e5a4a2a0abb1e9e58eaab1a9acabe5f7ebf5e5a4aba1e5a8aab7a0e3a4a8b5fea7aaa1bcf894b0a4b7aeb0b6e5f6ebf4f7e5e8e5918996e597a0a2acb6b1b7bce9e5a9aaa4a1e5b6ada0a1a1acaba2e9e5aba4b1acb3a0e5aca8a4a2a0e5a4a2a0abb1e9e58eaab1a9acabe5f7ebf5e5a4aba1e5a8aab7a0e5adb1b1b5b6ffeaeab4b0a4b7aeb0b6ebacaaeaa7a9aaa2eab4b0a4b7aeb0b6e8f6e8f4f7e8f5e8b7a0a9a0a4b6a0a1ea" title="Share via Email">
+  <a class="share-email" href="/cdn-cgi/l/email-protection#17286462757d7274632a466276657c62643724392625373a37435b44374572707e6463656e3b377b78767337647f7273737e79703b377976637e6172377e7a7670723776707279633b375c78637b7e793725392737767973377a78657231767a672c7578736e2a466276657c62643724392625373a37435b44374572707e6463656e3b377b78767337647f7273737e79703b377976637e6172377e7a7670723776707279633b375c78637b7e793725392737767973377a786572377f636367642d3838666276657c6264397e7838757b787038666276657c62643a243a26253a273a65727b727664727338" title="Share via Email">
     <i class="fa-solid fa-envelope fa-xl"></i>
   </a>
 </div>

@@ -62,7 +62,7 @@
 
 
     
-<meta id="atlassian-token" name="atlassian-token" content="A5KQ-2QAV-T4JA-FDED_dde020ca642948b4c3d14f4b79da7e565d54d980_lout">
+<meta id="atlassian-token" name="atlassian-token" content="A5KQ-2QAV-T4JA-FDED_b48fa2b40243360e45d106f725a4cbd3d7d1090c_lout">
 
 
 
@@ -141,7 +141,7 @@ window.WRM=window.WRM||{};window.WRM._unparsedData=window.WRM._unparsedData||{};
 WRM._unparsedData["project-key"]="\u0022CXF\u0022";
 WRM._unparsedData["project-name"]="\u0022CXF\u0022";
 WRM._unparsedData["projectType"]="\u0022software\u0022";
-WRM._unparsedData["jira.request.correlation-id"]="\u0022746231ce2bc50d\u0022";
+WRM._unparsedData["jira.request.correlation-id"]="\u002284b642b8a0f4f0\u0022";
 WRM._unparsedData["com.atlassian.jira.jira-projects-issue-navigator:project-filters"]="[]";
 WRM._unparsedData["com.atlassian.jira.jira-projects-issue-navigator:can-create-issues"]="false";
 WRM._unparsedData["com.atlassian.jira.jira-projects-issue-navigator:default-filter-priority"]="[\u0022allopenissues\u0022,\u0022allissues\u0022]";
@@ -788,25 +788,25 @@ if(window.WRM._dataArrived)window.WRM._dataArrived();</script>
 
 <form id="jira_request_timing_info" class="dont-default-focus" >
 	<fieldset class="parameters hidden">
-		<input type="hidden" title="jira.request.start.millis" value="1795953250605" />
-		<input type="hidden" title="jira.request.server.time" value="79" />
-		<input type="hidden" title="jira.request.id" value="714x459399619x18" />
-		<input type="hidden" title="jira.session.expiry.time" value="1795956850483" />
+		<input type="hidden" title="jira.request.start.millis" value="1796158809630" />
+		<input type="hidden" title="jira.request.server.time" value="105" />
+		<input type="hidden" title="jira.request.id" value="1260x502347766x82" />
+		<input type="hidden" title="jira.session.expiry.time" value="1796162406651" />
 		<input type="hidden" title="jira.session.expiry.in.mins" value="59" />
-		<input id="jiraConcurrentRequests" type="hidden" name="jira.request.concurrent.requests" value="18" />
-		<input type="hidden" title="db.reads.time.in.ms" value="2" />
-		<input type="hidden" title="db.conns.time.in.ms" value="5" />
+		<input id="jiraConcurrentRequests" type="hidden" name="jira.request.concurrent.requests" value="82" />
+		<input type="hidden" title="db.reads.time.in.ms" value="3" />
+		<input type="hidden" title="db.conns.time.in.ms" value="7" />
 	</fieldset>
 </form>
 <!--
-	                 REQUEST ID : 714x459399619x18
-	          REQUEST TIMESTAMP : [29/Nov/2026:11:54:10 +0000]
-	               REQUEST TIME : 0.0790
-	                 ASESSIONID : svxp6l
-	        CONCURRENT REQUESTS : 18
+	                 REQUEST ID : 1260x502347766x82
+	          REQUEST TIMESTAMP : [01/Dec/2026:21:00:09 +0000]
+	               REQUEST TIME : 0.1050
+	                 ASESSIONID : vb261
+	        CONCURRENT REQUESTS : 82
 
-	                      db.reads : OpSnapshot{name='db.reads', invocationCount=14, elapsedTotal=2578569, elapsedMin=105669, elapsedMax=376930, resultSetSize=0, cpuTotal=0, cpuMin=0, cpuMax=0}
-	                      db.conns : OpSnapshot{name='db.conns', invocationCount=22, elapsedTotal=5019474, elapsedMin=110207, elapsedMax=458324, resultSetSize=0, cpuTotal=0, cpuMin=0, cpuMax=0}
+	                      db.reads : OpSnapshot{name='db.reads', invocationCount=14, elapsedTotal=3247824, elapsedMin=128802, elapsedMax=647338, resultSetSize=0, cpuTotal=0, cpuMin=0, cpuMax=0}
+	                      db.conns : OpSnapshot{name='db.conns', invocationCount=22, elapsedTotal=7645924, elapsedMin=126007, elapsedMax=1035389, resultSetSize=0, cpuTotal=0, cpuMin=0, cpuMax=0}
 -->
 
 </body>
