@@ -42,7 +42,7 @@
     <link rel="shortcut icon" type="image/png" href="/favicon.ico" >
     <link rel="stylesheet" href="/guides/stylesheet/config.css" />
     <script type="module" src="/static/bundle/app-UNQQD6ED.js"></script>
-      <link rel="stylesheet" href="/static/bundle/app-63KZGM2H.css" />
+      <link rel="stylesheet" href="/static/bundle/app-ZVWIIDQN.css" />
     <link rel="stylesheet" href="https://use.fontawesome.com/releases/v6.5.2/css/all.css" crossorigin="anonymous">
     <link rel="alternate" type="application/rss+xml"  href="/feed.xml" title="Quarkus - Supersonic Subatomic Java">
 
@@ -248,7 +248,7 @@ The artifacts are signed and pushed to Maven Central.</p>
 </div>
 <div class="imageblock center text-center">
 <div class="content">
-<img src="/assets/images/posts/release_process/original-release-process.webp" alt="The release process used by Quarkiverse and SmallRye">
+<img src="original-release-process.webp" alt="The release process used by Quarkiverse and SmallRye">
 </div>
 </div>
 <div class="paragraph">
@@ -266,7 +266,7 @@ The artifacts are signed and pushed to Maven Central.</p>
 </div>
 <div class="imageblock center text-center">
 <div class="content">
-<img src="/assets/images/posts/release_process/flaw.webp" alt="The flaw in the release process">
+<img src="flaw.webp" alt="The flaw in the release process">
 </div>
 </div>
 <div class="paragraph">
@@ -336,7 +336,7 @@ Crucially, the repository with the source code no longer has access to organizat
 </div>
 <div class="imageblock center text-center">
 <div class="content">
-<img src="/assets/images/posts/release_process/new-release-process.webp" alt="The new release process">
+<img src="new-release-process.webp" alt="The new release process">
 </div>
 </div>
 <div class="paragraph">
@@ -538,10 +538,10 @@ The new release process simply wouldn’t have been possible without his reactiv
 </div>
 </div>                    </div>
                     <div class="width-12-12"><div class="share-page">
-  <a class="share-linkedin" href="https://www.linkedin.com/shareArticle?mini=true&url=https://quarkus.io/blog/quarkiverse-and-smallrye-new-release-process/&title=Strengthening the Release Process for Quarkiverse and SmallRye" rel="nofollow" target="_blank" title="Share on LinkedIn">
+  <a class="share-linkedin" href="https://www.linkedin.com/shareArticle?mini=true&url=https://quarkus.io/blog/quarkiverse-and-smallrye-new-release-process/&title=Strengthening%20the%20Release%20Process%20for%20Quarkiverse%20and%20SmallRye" rel="nofollow" target="_blank" title="Share on LinkedIn">
     <i class="fa-brands fa-linkedin fa-xl"></i>
   </a>
-  <a class="share-x" href="https://x.com/intent/tweet?text=Strengthening the Release Process for Quarkiverse and SmallRye&url=https://quarkus.io/blog/quarkiverse-and-smallrye-new-release-process/&via=quarkusio&related=quarkusio" rel="nofollow" target="_blank" title="Share on X">
+  <a class="share-x" href="https://x.com/intent/tweet?text=Strengthening%20the%20Release%20Process%20for%20Quarkiverse%20and%20SmallRye&url=https://quarkus.io/blog/quarkiverse-and-smallrye-new-release-process/&via=quarkusio&related=quarkusio" rel="nofollow" target="_blank" title="Share on X">
     <i class="fa-brands fa-square-x-twitter fa-xl"></i>
   </a>
   <a class="share-facebook" href="https://facebook.com/sharer.php?u=https://quarkus.io/blog/quarkiverse-and-smallrye-new-release-process/" rel="nofollow" target="_blank" title="Share on Facebook">
@@ -550,7 +550,7 @@ The new release process simply wouldn’t have been possible without his reactiv
   <a class="share-reddit" href="http://www.reddit.com/submit?url=https://quarkus.io/blog/quarkiverse-and-smallrye-new-release-process/" onclick="window.open(this.href, 'pop-up', 'left=20,top=20,width=900,height=500,toolbar=1,resizable=0'); return false;" title="Share on Reddit" >
     <i class="fa-brands fa-square-reddit fa-xl"></i>
   </a>
-  <a class="share-email" href="/cdn-cgi/l/email-protection#e1de9294838b848295dcb29593848f869589848f888f86c1958984c1b3848d84809284c1b1938e82849292c1878e93c1b09480938a889784939284c1808f85c1b28c808d8db39884c7808c91da838e8598dcb29593848f869589848f888f86c1958984c1b3848d84809284c1b1938e82849292c1878e93c1b09480938a889784939284c1808f85c1b28c808d8db39884c18995959192dbcece909480938a9492cf888ece838d8e86ce909480938a889784939284cc808f85cc928c808d8d939884cc8f8496cc93848d84809284cc91938e82849292ce" title="Share via Email">
+  <a class="share-email" href="/cdn-cgi/l/email-protection#dee1adabbcb4bbbdaae38daaacbbb0b9aab6bbb0b7b0b9fbeceeaab6bbfbecee8cbbb2bbbfadbbfbecee8eacb1bdbbadadfbeceeb8b1acfbecee8fabbfacb5b7a8bbacadbbfbeceebfb0bafbecee8db3bfb2b28ca7bbf8bfb3aee5bcb1baa7e38daaacbbb0b9aab6bbb0b7b0b9fbeceeaab6bbfbecee8cbbb2bbbfadbbfbecee8eacb1bdbbadadfbeceeb8b1acfbecee8fabbfacb5b7a8bbacadbbfbeceebfb0bafbecee8db3bfb2b28ca7bbfbeceeb6aaaaaeade4f1f1afabbfacb5abadf0b7b1f1bcb2b1b9f1afabbfacb5b7a8bbacadbbf3bfb0baf3adb3bfb2b2aca7bbf3b0bba9f3acbbb2bbbfadbbf3aeacb1bdbbadadf1" title="Share via Email">
     <i class="fa-solid fa-envelope fa-xl"></i>
   </a>
 </div>

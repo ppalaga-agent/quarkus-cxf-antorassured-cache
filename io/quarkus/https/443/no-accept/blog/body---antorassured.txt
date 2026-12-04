@@ -42,7 +42,7 @@
     <link rel="shortcut icon" type="image/png" href="/favicon.ico" >
     <link rel="stylesheet" href="/guides/stylesheet/config.css" />
     <script type="module" src="/static/bundle/app-UNQQD6ED.js"></script>
-      <link rel="stylesheet" href="/static/bundle/app-63KZGM2H.css" />
+      <link rel="stylesheet" href="/static/bundle/app-ZVWIIDQN.css" />
     <link rel="stylesheet" href="https://use.fontawesome.com/releases/v6.5.2/css/all.css" crossorigin="anonymous">
     <link rel="alternate" type="application/rss+xml"  href="/feed.xml" title="Quarkus - Supersonic Subatomic Java">
 
@@ -179,6 +179,123 @@
         <div class="blog-list-item grid-wrapper">
           <div class="grid__item width-12-12">
             <div class="post-title">
+              <a href="/blog/quarkus-native-and-desktop-experiments/">Stress-testing native image and Quarkus Desktop ... by building silly games</a>
+            </div>
+            <div class="post-date small">
+              December 03, 2026 
+                <span class="tags">tags:<a href="/blog/tag/performance">#performance</a><a href="/blog/tag/native">#native</a><a href="/blog/tag/demos">#demos</a><a href="/blog/tag/graalvm">#graalvm</a><a href="/blog/tag/games">#games</a></span>
+            </div>
+          </div>
+          <div class="grid__item width-12-12 byline-wrapper">
+            <div class="byline">
+                  <img loading="lazy" class="headshot" src="https://www.gravatar.com/avatar/44cbcba2dc44254f2ef292469b896363" alt="Holly Cummins avatar">
+                <a href="/author/hcummins">Holly Cummins</a>
+            </div>
+          </div>
+          <div class="grid__item width-12-12">
+              <p>It turns out you can run 900 Quarkus GUI applications on a laptop. But should you?</p>
+          </div>
+          <div class="grid__item width-8-12 read-more small"><a href="/blog/quarkus-native-and-desktop-experiments/">Read More &rsaquo;</a></div>
+          <div class="grid__item width-4-12 width-12-12-m share-post"><div class="share-page">
+  <a class="share-linkedin" href="https://www.linkedin.com/shareArticle?mini=true&url=https://quarkus.io/blog/quarkus-native-and-desktop-experiments/&title=Stress-testing%20native%20image%20and%20Quarkus%20Desktop%20...%20by%20building%20silly%20games" rel="nofollow" target="_blank" title="Share on LinkedIn">
+    <i class="fa-brands fa-linkedin fa-xl"></i>
+  </a>
+  <a class="share-x" href="https://x.com/intent/tweet?text=Stress-testing%20native%20image%20and%20Quarkus%20Desktop%20...%20by%20building%20silly%20games&url=https://quarkus.io/blog/quarkus-native-and-desktop-experiments/&via=quarkusio&related=quarkusio" rel="nofollow" target="_blank" title="Share on X">
+    <i class="fa-brands fa-square-x-twitter fa-xl"></i>
+  </a>
+  <a class="share-facebook" href="https://facebook.com/sharer.php?u=https://quarkus.io/blog/quarkus-native-and-desktop-experiments/" rel="nofollow" target="_blank" title="Share on Facebook">
+    <i class="fa-brands fa-square-facebook fa-xl"></i>
+  </a>
+  <a class="share-reddit" href="http://www.reddit.com/submit?url=https://quarkus.io/blog/quarkus-native-and-desktop-experiments/" onclick="window.open(this.href, 'pop-up', 'left=20,top=20,width=900,height=500,toolbar=1,resizable=0'); return false;" title="Share on Reddit" >
+    <i class="fa-brands fa-square-reddit fa-xl"></i>
+  </a>
+  <a class="share-email" href="/cdn-cgi/l/email-protection#ccf3bfb9aea6a9afb8f19fb8bea9bfbfe1b8a9bfb8a5a2abe9fefca2adb8a5baa9e9fefca5a1adaba9e9fefcada2a8e9fefc9db9adbea7b9bfe9fefc88a9bfa7b8a3bce9fefce2e2e2e9fefcaeb5e9fefcaeb9a5a0a8a5a2abe9fefcbfa5a0a0b5e9fefcabada1a9bfeaada1bcf7aea3a8b5f19fb8bea9bfbfe1b8a9bfb8a5a2abe9fefca2adb8a5baa9e9fefca5a1adaba9e9fefcada2a8e9fefc9db9adbea7b9bfe9fefc88a9bfa7b8a3bce9fefce2e2e2e9fefcaeb5e9fefcaeb9a5a0a8a5a2abe9fefcbfa5a0a0b5e9fefcabada1a9bfe9fefca4b8b8bcbff6e3e3bdb9adbea7b9bfe2a5a3e3aea0a3abe3bdb9adbea7b9bfe1a2adb8a5baa9e1ada2a8e1a8a9bfa7b8a3bce1a9b4bca9bea5a1a9a2b8bfe3" title="Share via Email">
+    <i class="fa-solid fa-envelope fa-xl"></i>
+  </a>
+</div>
+</div>
+        </div>
+        <div class="blog-list-item grid-wrapper">
+          <div class="grid__item width-12-12">
+            <div class="post-title">
+              <a href="/blog/quarkus-3-33-5-released/">Quarkus 3.33.5 released - LTS maintenance release</a>
+            </div>
+            <div class="post-date small">
+              December 02, 2026 
+                <span class="tags">tags:<a href="/blog/tag/release">#release</a></span>
+            </div>
+          </div>
+          <div class="grid__item width-12-12 byline-wrapper">
+            <div class="byline">
+                  <img loading="lazy" class="headshot" src="https://www.gravatar.com/avatar/165fddadd5535ca662008df08e8ad59b" alt="Jan Martiška avatar">
+                <a href="/author/jmartisk">Jan Martiška</a>
+            </div>
+          </div>
+          <div class="grid__item width-12-12">
+              <p>We released Quarkus 3.33.5, the next maintenance release for the 3.33 LTS stream.</p>
+          </div>
+          <div class="grid__item width-8-12 read-more small"><a href="/blog/quarkus-3-33-5-released/">Read More &rsaquo;</a></div>
+          <div class="grid__item width-4-12 width-12-12-m share-post"><div class="share-page">
+  <a class="share-linkedin" href="https://www.linkedin.com/shareArticle?mini=true&url=https://quarkus.io/blog/quarkus-3-33-5-released/&title=Quarkus%203.33.5%20released%20-%20LTS%20maintenance%20release" rel="nofollow" target="_blank" title="Share on LinkedIn">
+    <i class="fa-brands fa-linkedin fa-xl"></i>
+  </a>
+  <a class="share-x" href="https://x.com/intent/tweet?text=Quarkus%203.33.5%20released%20-%20LTS%20maintenance%20release&url=https://quarkus.io/blog/quarkus-3-33-5-released/&via=quarkusio&related=quarkusio" rel="nofollow" target="_blank" title="Share on X">
+    <i class="fa-brands fa-square-x-twitter fa-xl"></i>
+  </a>
+  <a class="share-facebook" href="https://facebook.com/sharer.php?u=https://quarkus.io/blog/quarkus-3-33-5-released/" rel="nofollow" target="_blank" title="Share on Facebook">
+    <i class="fa-brands fa-square-facebook fa-xl"></i>
+  </a>
+  <a class="share-reddit" href="http://www.reddit.com/submit?url=https://quarkus.io/blog/quarkus-3-33-5-released/" onclick="window.open(this.href, 'pop-up', 'left=20,top=20,width=900,height=500,toolbar=1,resizable=0'); return false;" title="Share on Reddit" >
+    <i class="fa-brands fa-square-reddit fa-xl"></i>
+  </a>
+  <a class="share-email" href="/cdn-cgi/l/email-protection#8ab5f9ffe8e0efe9feb7dbffebf8e1fff9afb8bab9a4b9b9a4bfafb8baf8efe6efebf9efeeafb8baa7afb8bac6ded9afb8bae7ebe3e4feefe4ebe4e9efafb8baf8efe6efebf9efacebe7fab1e8e5eef3b7dbffebf8e1fff9afb8bab9a4b9b9a4bfafb8baf8efe6efebf9efeeafb8baa7afb8bac6ded9afb8bae7ebe3e4feefe4ebe4e9efafb8baf8efe6efebf9efafb8bae2fefefaf9b0a5a5fbffebf8e1fff9a4e3e5a5e8e6e5eda5fbffebf8e1fff9a7b9a7b9b9a7bfa7f8efe6efebf9efeea5" title="Share via Email">
+    <i class="fa-solid fa-envelope fa-xl"></i>
+  </a>
+</div>
+</div>
+        </div>
+        <div class="blog-list-item grid-wrapper">
+          <div class="grid__item width-12-12">
+            <div class="post-title">
+              <a href="/blog/quarkus-3-40-2-released/">Quarkus 3.40.2 released - LTS maintenance release</a>
+            </div>
+            <div class="post-date small">
+              December 02, 2026 
+                <span class="tags">tags:<a href="/blog/tag/release">#release</a></span>
+            </div>
+          </div>
+          <div class="grid__item width-12-12 byline-wrapper">
+            <div class="byline">
+                  <img loading="lazy" class="headshot" src="https://www.gravatar.com/avatar/165fddadd5535ca662008df08e8ad59b" alt="Jan Martiška avatar">
+                <a href="/author/jmartisk">Jan Martiška</a>
+            </div>
+          </div>
+          <div class="grid__item width-12-12">
+              <p>We released Quarkus 3.40.2, the next maintenance release for the 3.40 LTS stream.</p>
+          </div>
+          <div class="grid__item width-8-12 read-more small"><a href="/blog/quarkus-3-40-2-released/">Read More &rsaquo;</a></div>
+          <div class="grid__item width-4-12 width-12-12-m share-post"><div class="share-page">
+  <a class="share-linkedin" href="https://www.linkedin.com/shareArticle?mini=true&url=https://quarkus.io/blog/quarkus-3-40-2-released/&title=Quarkus%203.40.2%20released%20-%20LTS%20maintenance%20release" rel="nofollow" target="_blank" title="Share on LinkedIn">
+    <i class="fa-brands fa-linkedin fa-xl"></i>
+  </a>
+  <a class="share-x" href="https://x.com/intent/tweet?text=Quarkus%203.40.2%20released%20-%20LTS%20maintenance%20release&url=https://quarkus.io/blog/quarkus-3-40-2-released/&via=quarkusio&related=quarkusio" rel="nofollow" target="_blank" title="Share on X">
+    <i class="fa-brands fa-square-x-twitter fa-xl"></i>
+  </a>
+  <a class="share-facebook" href="https://facebook.com/sharer.php?u=https://quarkus.io/blog/quarkus-3-40-2-released/" rel="nofollow" target="_blank" title="Share on Facebook">
+    <i class="fa-brands fa-square-facebook fa-xl"></i>
+  </a>
+  <a class="share-reddit" href="http://www.reddit.com/submit?url=https://quarkus.io/blog/quarkus-3-40-2-released/" onclick="window.open(this.href, 'pop-up', 'left=20,top=20,width=900,height=500,toolbar=1,resizable=0'); return false;" title="Share on Reddit" >
+    <i class="fa-brands fa-square-reddit fa-xl"></i>
+  </a>
+  <a class="share-email" href="/cdn-cgi/l/email-protection#e5da9690878f808691d8b49084978e9096c0d7d5d6cbd1d5cbd7c0d7d59780898084968081c0d7d5c8c0d7d5a9b1b6c0d7d588848c8b91808b848b8680c0d7d597808980849680c3848895de878a819cd8b49084978e9096c0d7d5d6cbd1d5cbd7c0d7d59780898084968081c0d7d5c8c0d7d5a9b1b6c0d7d588848c8b91808b848b8680c0d7d597808980849680c0d7d58d91919596dfcaca949084978e9096cb8c8aca87898a82ca949084978e9096c8d6c8d1d5c8d7c89780898084968081ca" title="Share via Email">
+    <i class="fa-solid fa-envelope fa-xl"></i>
+  </a>
+</div>
+</div>
+        </div>
+        <div class="blog-list-item grid-wrapper">
+          <div class="grid__item width-12-12">
+            <div class="post-title">
               <a href="/blog/quarkus-jms/">Quarkus JMS: typed destinations, listeners and XA without the boilerplate</a>
             </div>
             <div class="post-date small">
@@ -197,10 +314,10 @@
           </div>
           <div class="grid__item width-8-12 read-more small"><a href="/blog/quarkus-jms/">Read More &rsaquo;</a></div>
           <div class="grid__item width-4-12 width-12-12-m share-post"><div class="share-page">
-  <a class="share-linkedin" href="https://www.linkedin.com/shareArticle?mini=true&url=https://quarkus.io/blog/quarkus-jms/&title=Quarkus JMS: typed destinations, listeners and XA without the boilerplate" rel="nofollow" target="_blank" title="Share on LinkedIn">
+  <a class="share-linkedin" href="https://www.linkedin.com/shareArticle?mini=true&url=https://quarkus.io/blog/quarkus-jms/&title=Quarkus%20JMS%3A%20typed%20destinations%2C%20listeners%20and%20XA%20without%20the%20boilerplate" rel="nofollow" target="_blank" title="Share on LinkedIn">
     <i class="fa-brands fa-linkedin fa-xl"></i>
   </a>
-  <a class="share-x" href="https://x.com/intent/tweet?text=Quarkus JMS: typed destinations, listeners and XA without the boilerplate&url=https://quarkus.io/blog/quarkus-jms/&via=quarkusio&related=quarkusio" rel="nofollow" target="_blank" title="Share on X">
+  <a class="share-x" href="https://x.com/intent/tweet?text=Quarkus%20JMS%3A%20typed%20destinations%2C%20listeners%20and%20XA%20without%20the%20boilerplate&url=https://quarkus.io/blog/quarkus-jms/&via=quarkusio&related=quarkusio" rel="nofollow" target="_blank" title="Share on X">
     <i class="fa-brands fa-square-x-twitter fa-xl"></i>
   </a>
   <a class="share-facebook" href="https://facebook.com/sharer.php?u=https://quarkus.io/blog/quarkus-jms/" rel="nofollow" target="_blank" title="Share on Facebook">
@@ -209,7 +326,7 @@
   <a class="share-reddit" href="http://www.reddit.com/submit?url=https://quarkus.io/blog/quarkus-jms/" onclick="window.open(this.href, 'pop-up', 'left=20,top=20,width=900,height=500,toolbar=1,resizable=0'); return false;" title="Share on Reddit" >
     <i class="fa-brands fa-square-reddit fa-xl"></i>
   </a>
-  <a class="share-email" href="/cdn-cgi/l/email-protection#0a35797f68606f697e375b7f6b78617f792a404759302a7e737a6f6e2a6e6f797e63646b7e63656479262a6663797e6f646f78792a6b646e2a524b2a7d637e62657f7e2a7e626f2a686563666f787a666b7e6f2c6b677a3168656e73375b7f6b78617f792a404759302a7e737a6f6e2a6e6f797e63646b7e63656479262a6663797e6f646f78792a6b646e2a524b2a7d637e62657f7e2a7e626f2a686563666f787a666b7e6f2a627e7e7a793025257b7f6b78617f79246365256866656d257b7f6b78617f792760677925" title="Share via Email">
+  <a class="share-email" href="/cdn-cgi/l/email-protection#d3eca0a6b1b9b6b0a7ee82a6b2a1b8a6a0f6e1e3999e80f6e092f6e1e3a7aaa3b6b7f6e1e3b7b6a0a7babdb2a7babcbda0f6e190f6e1e3bfbaa0a7b6bdb6a1a0f6e1e3b2bdb7f6e1e38b92f6e1e3a4baa7bbbca6a7f6e1e3a7bbb6f6e1e3b1bcbabfb6a1a3bfb2a7b6f5b2bea3e8b1bcb7aaee82a6b2a1b8a6a0f6e1e3999e80f6e092f6e1e3a7aaa3b6b7f6e1e3b7b6a0a7babdb2a7babcbda0f6e190f6e1e3bfbaa0a7b6bdb6a1a0f6e1e3b2bdb7f6e1e38b92f6e1e3a4baa7bbbca6a7f6e1e3a7bbb6f6e1e3b1bcbabfb6a1a3bfb2a7b6f6e1e3bba7a7a3a0e9fcfca2a6b2a1b8a6a0fdbabcfcb1bfbcb4fca2a6b2a1b8a6a0feb9bea0fc" title="Share via Email">
     <i class="fa-solid fa-envelope fa-xl"></i>
   </a>
 </div>
@@ -236,10 +353,10 @@
           </div>
           <div class="grid__item width-8-12 read-more small"><a href="/blog/context-compaction/">Read More &rsaquo;</a></div>
           <div class="grid__item width-4-12 width-12-12-m share-post"><div class="share-page">
-  <a class="share-linkedin" href="https://www.linkedin.com/shareArticle?mini=true&url=https://quarkus.io/blog/context-compaction/&title=Context compaction in Quarkus LangChain4j: eight strategies, one outage" rel="nofollow" target="_blank" title="Share on LinkedIn">
+  <a class="share-linkedin" href="https://www.linkedin.com/shareArticle?mini=true&url=https://quarkus.io/blog/context-compaction/&title=Context%20compaction%20in%20Quarkus%20LangChain4j%3A%20eight%20strategies%2C%20one%20outage" rel="nofollow" target="_blank" title="Share on LinkedIn">
     <i class="fa-brands fa-linkedin fa-xl"></i>
   </a>
-  <a class="share-x" href="https://x.com/intent/tweet?text=Context compaction in Quarkus LangChain4j: eight strategies, one outage&url=https://quarkus.io/blog/context-compaction/&via=quarkusio&related=quarkusio" rel="nofollow" target="_blank" title="Share on X">
+  <a class="share-x" href="https://x.com/intent/tweet?text=Context%20compaction%20in%20Quarkus%20LangChain4j%3A%20eight%20strategies%2C%20one%20outage&url=https://quarkus.io/blog/context-compaction/&via=quarkusio&related=quarkusio" rel="nofollow" target="_blank" title="Share on X">
     <i class="fa-brands fa-square-x-twitter fa-xl"></i>
   </a>
   <a class="share-facebook" href="https://facebook.com/sharer.php?u=https://quarkus.io/blog/context-compaction/" rel="nofollow" target="_blank" title="Share on Facebook">
@@ -248,7 +365,46 @@
   <a class="share-reddit" href="http://www.reddit.com/submit?url=https://quarkus.io/blog/context-compaction/" onclick="window.open(this.href, 'pop-up', 'left=20,top=20,width=900,height=500,toolbar=1,resizable=0'); return false;" title="Share on Reddit" >
     <i class="fa-brands fa-square-reddit fa-xl"></i>
   </a>
-  <a class="share-email" href="/cdn-cgi/l/email-protection#9ca3efe9fef6f9ffe8a1dff3f2e8f9e4e8bcfff3f1ecfdffe8f5f3f2bcf5f2bccde9fdeef7e9efbcd0fdf2fbdff4fdf5f2a8f6a6bcf9f5fbf4e8bcefe8eefde8f9fbf5f9efb0bcf3f2f9bcf3e9e8fdfbf9bafdf1eca7fef3f8e5a1dff3f2e8f9e4e8bcfff3f1ecfdffe8f5f3f2bcf5f2bccde9fdeef7e9efbcd0fdf2fbdff4fdf5f2a8f6a6bcf9f5fbf4e8bcefe8eefde8f9fbf5f9efb0bcf3f2f9bcf3e9e8fdfbf9bcf4e8e8ecefa6b3b3ede9fdeef7e9efb2f5f3b3fef0f3fbb3fff3f2e8f9e4e8b1fff3f1ecfdffe8f5f3f2b3" title="Share via Email">
+  <a class="share-email" href="/cdn-cgi/l/email-protection#7e410d0b1c141b1d0a433d11100a1b060a5b4c4e1d11130e1f1d0a1711105b4c4e17105b4c4e2f0b1f0c150b0d5b4c4e321f10193d161f17104a145b4d3f5b4c4e1b1719160a5b4c4e0d0a0c1f0a1b19171b0d5b4c3d5b4c4e11101b5b4c4e110b0a1f191b581f130e451c111a07433d11100a1b060a5b4c4e1d11130e1f1d0a1711105b4c4e17105b4c4e2f0b1f0c150b0d5b4c4e321f10193d161f17104a145b4d3f5b4c4e1b1719160a5b4c4e0d0a0c1f0a1b19171b0d5b4c3d5b4c4e11101b5b4c4e110b0a1f191b5b4c4e160a0a0e0d4451510f0b1f0c150b0d501711511c121119511d11100a1b060a531d11130e1f1d0a17111051" title="Share via Email">
+    <i class="fa-solid fa-envelope fa-xl"></i>
+  </a>
+</div>
+</div>
+        </div>
+        <div class="blog-list-item grid-wrapper">
+          <div class="grid__item width-12-12">
+            <div class="post-title">
+              <a href="/blog/quarkus-insights-270-whats-new-in-quarkus-4-ask-us-anything/">Quarkus Insights #270: What's new in Quarkus 4? Ask us anything</a>
+            </div>
+            <div class="post-date small">
+              November 30, 2026 
+                <span class="tags">tags:<a href="/blog/tag/quarkus-insights">#quarkus-insights</a></span>
+            </div>
+          </div>
+          <div class="grid__item width-12-12 byline-wrapper">
+            <div class="byline">
+                  <img loading="lazy" class="headshot" src="https://www.gravatar.com/avatar/79a19dd43fbe2d3767ec71aba84d5ed0" alt="James Cobb avatar">
+                <a href="/author/jcobb">James Cobb</a>
+            </div>
+          </div>
+          <div class="grid__item width-12-12">
+              <p>Clement Escoffier, Julien Ponge, Georgios Andrianakis, and Sanne Grinovero join hosts Holly Cummins and Eric Deandrea for an ask-me-anything session celebrating the release of Quarkus 4, covering Netty 4.2 and Vert.x 5, Jackson 3, Hibernate 8, Native Image crypto performance, io_uring, Dev UI with MCP, the new release cadence, and the roadmap ahead.</p>
+          </div>
+          <div class="grid__item width-8-12 read-more small"><a href="/blog/quarkus-insights-270-whats-new-in-quarkus-4-ask-us-anything/">Read More &rsaquo;</a></div>
+          <div class="grid__item width-4-12 width-12-12-m share-post"><div class="share-page">
+  <a class="share-linkedin" href="https://www.linkedin.com/shareArticle?mini=true&url=https://quarkus.io/blog/quarkus-insights-270-whats-new-in-quarkus-4-ask-us-anything/&title=Quarkus%20Insights%20%23270%3A%20What%27s%20new%20in%20Quarkus%204%3F%20Ask%20us%20anything" rel="nofollow" target="_blank" title="Share on LinkedIn">
+    <i class="fa-brands fa-linkedin fa-xl"></i>
+  </a>
+  <a class="share-x" href="https://x.com/intent/tweet?text=Quarkus%20Insights%20%23270%3A%20What%27s%20new%20in%20Quarkus%204%3F%20Ask%20us%20anything&url=https://quarkus.io/blog/quarkus-insights-270-whats-new-in-quarkus-4-ask-us-anything/&via=quarkusio&related=quarkusio" rel="nofollow" target="_blank" title="Share on X">
+    <i class="fa-brands fa-square-x-twitter fa-xl"></i>
+  </a>
+  <a class="share-facebook" href="https://facebook.com/sharer.php?u=https://quarkus.io/blog/quarkus-insights-270-whats-new-in-quarkus-4-ask-us-anything/" rel="nofollow" target="_blank" title="Share on Facebook">
+    <i class="fa-brands fa-square-facebook fa-xl"></i>
+  </a>
+  <a class="share-reddit" href="http://www.reddit.com/submit?url=https://quarkus.io/blog/quarkus-insights-270-whats-new-in-quarkus-4-ask-us-anything/" onclick="window.open(this.href, 'pop-up', 'left=20,top=20,width=900,height=500,toolbar=1,resizable=0'); return false;" title="Share on Reddit" >
+    <i class="fa-brands fa-square-reddit fa-xl"></i>
+  </a>
+  <a class="share-email" href="/cdn-cgi/l/email-protection#704f0305121a1513044d210511021b0503554240391e03191718040355424055424342474055433155424027181104554247035542401e1507554240191e554240210511021b05035542404455433655424031031b5542400503554240111e090418191e1756111d004b121f14094d210511021b0503554240391e03191718040355424055424342474055433155424027181104554247035542401e1507554240191e554240210511021b05035542404455433655424031031b5542400503554240111e090418191e1755424018040400034a5f5f010511021b05035e191f5f121c1f175f010511021b05035d191e0319171804035d4247405d07181104035d1e15075d191e5d010511021b05035d445d11031b5d05035d111e090418191e175f" title="Share via Email">
     <i class="fa-solid fa-envelope fa-xl"></i>
   </a>
 </div>
@@ -275,10 +431,10 @@
           </div>
           <div class="grid__item width-8-12 read-more small"><a href="/blog/quarkus-4-0-released/">Read More &rsaquo;</a></div>
           <div class="grid__item width-4-12 width-12-12-m share-post"><div class="share-page">
-  <a class="share-linkedin" href="https://www.linkedin.com/shareArticle?mini=true&url=https://quarkus.io/blog/quarkus-4-0-released/&title=Quarkus 4.0, our new major release, is here!" rel="nofollow" target="_blank" title="Share on LinkedIn">
+  <a class="share-linkedin" href="https://www.linkedin.com/shareArticle?mini=true&url=https://quarkus.io/blog/quarkus-4-0-released/&title=Quarkus%204.0%2C%20our%20new%20major%20release%2C%20is%20here%21" rel="nofollow" target="_blank" title="Share on LinkedIn">
     <i class="fa-brands fa-linkedin fa-xl"></i>
   </a>
-  <a class="share-x" href="https://x.com/intent/tweet?text=Quarkus 4.0, our new major release, is here!&url=https://quarkus.io/blog/quarkus-4-0-released/&via=quarkusio&related=quarkusio" rel="nofollow" target="_blank" title="Share on X">
+  <a class="share-x" href="https://x.com/intent/tweet?text=Quarkus%204.0%2C%20our%20new%20major%20release%2C%20is%20here%21&url=https://quarkus.io/blog/quarkus-4-0-released/&via=quarkusio&related=quarkusio" rel="nofollow" target="_blank" title="Share on X">
     <i class="fa-brands fa-square-x-twitter fa-xl"></i>
   </a>
   <a class="share-facebook" href="https://facebook.com/sharer.php?u=https://quarkus.io/blog/quarkus-4-0-released/" rel="nofollow" target="_blank" title="Share on Facebook">
@@ -287,7 +443,7 @@
   <a class="share-reddit" href="http://www.reddit.com/submit?url=https://quarkus.io/blog/quarkus-4-0-released/" onclick="window.open(this.href, 'pop-up', 'left=20,top=20,width=900,height=500,toolbar=1,resizable=0'); return false;" title="Share on Reddit" >
     <i class="fa-brands fa-square-reddit fa-xl"></i>
   </a>
-  <a class="share-email" href="/cdn-cgi/l/email-protection#f9c68a8c9b939c9a8dc4a88c988b928c8ad9cdd7c9d5d9968c8bd9979c8ed9949893968bd98b9c959c988a9cd5d9908ad9919c8b9cd8df989489c29b969d80c4a88c988b928c8ad9cdd7c9d5d9968c8bd9979c8ed9949893968bd98b9c959c988a9cd5d9908ad9919c8b9cd8d9918d8d898ac3d6d6888c988b928c8ad79096d69b95969ed6888c988b928c8ad4cdd4c9d48b9c959c988a9c9dd6" title="Share via Email">
+  <a class="share-email" href="/cdn-cgi/l/email-protection#59662a2c3b333c3a2d64082c382b322c2a7c6b696d77697c6b1a7c6b69362c2b7c6b69373c2e7c6b69343833362b7c6b692b3c353c382a3c7c6b1a7c6b69302a7c6b69313c2b3c7c6b687f383429623b363d2064082c382b322c2a7c6b696d77697c6b1a7c6b69362c2b7c6b69373c2e7c6b69343833362b7c6b692b3c353c382a3c7c6b1a7c6b69302a7c6b69313c2b3c7c6b687c6b69312d2d292a637676282c382b322c2a773036763b35363e76282c382b322c2a746d7469742b3c353c382a3c3d76" title="Share via Email">
     <i class="fa-solid fa-envelope fa-xl"></i>
   </a>
 </div>
@@ -314,10 +470,10 @@
           </div>
           <div class="grid__item width-8-12 read-more small"><a href="/blog/quarkus-insights-269-ai-assisted-migration-tools-for-quarkus/">Read More &rsaquo;</a></div>
           <div class="grid__item width-4-12 width-12-12-m share-post"><div class="share-page">
-  <a class="share-linkedin" href="https://www.linkedin.com/shareArticle?mini=true&url=https://quarkus.io/blog/quarkus-insights-269-ai-assisted-migration-tools-for-quarkus/&title=Quarkus Insights #269: AI-assisted migration tools for Quarkus" rel="nofollow" target="_blank" title="Share on LinkedIn">
+  <a class="share-linkedin" href="https://www.linkedin.com/shareArticle?mini=true&url=https://quarkus.io/blog/quarkus-insights-269-ai-assisted-migration-tools-for-quarkus/&title=Quarkus%20Insights%20%23269%3A%20AI-assisted%20migration%20tools%20for%20Quarkus" rel="nofollow" target="_blank" title="Share on LinkedIn">
     <i class="fa-brands fa-linkedin fa-xl"></i>
   </a>
-  <a class="share-x" href="https://x.com/intent/tweet?text=Quarkus Insights #269: AI-assisted migration tools for Quarkus&url=https://quarkus.io/blog/quarkus-insights-269-ai-assisted-migration-tools-for-quarkus/&via=quarkusio&related=quarkusio" rel="nofollow" target="_blank" title="Share on X">
+  <a class="share-x" href="https://x.com/intent/tweet?text=Quarkus%20Insights%20%23269%3A%20AI-assisted%20migration%20tools%20for%20Quarkus&url=https://quarkus.io/blog/quarkus-insights-269-ai-assisted-migration-tools-for-quarkus/&via=quarkusio&related=quarkusio" rel="nofollow" target="_blank" title="Share on X">
     <i class="fa-brands fa-square-x-twitter fa-xl"></i>
   </a>
   <a class="share-facebook" href="https://facebook.com/sharer.php?u=https://quarkus.io/blog/quarkus-insights-269-ai-assisted-migration-tools-for-quarkus/" rel="nofollow" target="_blank" title="Share on Facebook">
@@ -326,7 +482,7 @@
   <a class="share-reddit" href="http://www.reddit.com/submit?url=https://quarkus.io/blog/quarkus-insights-269-ai-assisted-migration-tools-for-quarkus/" onclick="window.open(this.href, 'pop-up', 'left=20,top=20,width=900,height=500,toolbar=1,resizable=0'); return false;" title="Share on Reddit" >
     <i class="fa-brands fa-square-reddit fa-xl"></i>
   </a>
-  <a class="share-email" href="/cdn-cgi/l/email-protection#fcc38f899e96999f88c1ad899d8e97898fdcb5928f959b94888fdcdfcecac5c6dcbdb5d19d8f8f958f889998dc91959b8e9d88959392dc889393908fdc9a938edcad899d8e97898fda9d918cc79e939885c1ad899d8e97898fdcb5928f959b94888fdcdfcecac5c6dcbdb5d19d8f8f958f889998dc91959b8e9d88959392dc889393908fdc9a938edcad899d8e97898fdc9488888c8fc6d3d38d899d8e97898fd29593d39e90939bd38d899d8e97898fd195928f959b94888fd1cecac5d19d95d19d8f8f958f889998d191959b8e9d88959392d1889393908fd19a938ed18d899d8e97898fd3" title="Share via Email">
+  <a class="share-email" href="/cdn-cgi/l/email-protection#f6c98583949c939582cba78397849d8385d3c4c6bf98859f919e8285d3c4c6d3c4c5c4c0cfd3c5b7d3c4c6b7bfdb9785859f85829392d3c4c69b9f918497829f9998d3c4c68299999a85d3c4c6909984d3c4c6a78397849d8385d0979b86cd9499928fcba78397849d8385d3c4c6bf98859f919e8285d3c4c6d3c4c5c4c0cfd3c5b7d3c4c6b7bfdb9785859f85829392d3c4c69b9f918497829f9998d3c4c68299999a85d3c4c6909984d3c4c6a78397849d8385d3c4c69e82828685ccd9d9878397849d8385d89f99d9949a9991d9878397849d8385db9f98859f919e8285dbc4c0cfdb979fdb9785859f85829392db9b9f918497829f9998db8299999a85db909984db878397849d8385d9" title="Share via Email">
     <i class="fa-solid fa-envelope fa-xl"></i>
   </a>
 </div>
@@ -353,10 +509,10 @@
           </div>
           <div class="grid__item width-8-12 read-more small"><a href="/blog/java4shell/">Read More &rsaquo;</a></div>
           <div class="grid__item width-4-12 width-12-12-m share-post"><div class="share-page">
-  <a class="share-linkedin" href="https://www.linkedin.com/shareArticle?mini=true&url=https://quarkus.io/blog/java4shell/&title=Java4Shell (CVE-2026-114938): Status and mitigation for Quarkus users" rel="nofollow" target="_blank" title="Share on LinkedIn">
+  <a class="share-linkedin" href="https://www.linkedin.com/shareArticle?mini=true&url=https://quarkus.io/blog/java4shell/&title=Java4Shell%20%28CVE-2026-114938%29%3A%20Status%20and%20mitigation%20for%20Quarkus%20users" rel="nofollow" target="_blank" title="Share on LinkedIn">
     <i class="fa-brands fa-linkedin fa-xl"></i>
   </a>
-  <a class="share-x" href="https://x.com/intent/tweet?text=Java4Shell (CVE-2026-114938): Status and mitigation for Quarkus users&url=https://quarkus.io/blog/java4shell/&via=quarkusio&related=quarkusio" rel="nofollow" target="_blank" title="Share on X">
+  <a class="share-x" href="https://x.com/intent/tweet?text=Java4Shell%20%28CVE-2026-114938%29%3A%20Status%20and%20mitigation%20for%20Quarkus%20users&url=https://quarkus.io/blog/java4shell/&via=quarkusio&related=quarkusio" rel="nofollow" target="_blank" title="Share on X">
     <i class="fa-brands fa-square-x-twitter fa-xl"></i>
   </a>
   <a class="share-facebook" href="https://facebook.com/sharer.php?u=https://quarkus.io/blog/java4shell/" rel="nofollow" target="_blank" title="Share on Facebook">
@@ -365,7 +521,7 @@
   <a class="share-reddit" href="http://www.reddit.com/submit?url=https://quarkus.io/blog/java4shell/" onclick="window.open(this.href, 'pop-up', 'left=20,top=20,width=900,height=500,toolbar=1,resizable=0'); return false;" title="Share on Reddit" >
     <i class="fa-brands fa-square-reddit fa-xl"></i>
   </a>
-  <a class="share-email" href="/cdn-cgi/l/email-protection#457a3630272f202631780f24332471162d202929656d0613006877757773687474717c767d6c7f6516312431303665242b2165282c312c2224312c2a2b65232a3765143024372e3036653036203736632428357e272a213c780f24332471162d202929656d0613006877757773687474717c767d6c7f6516312431303665242b2165282c312c2224312c2a2b65232a3765143024372e3036653036203736652d313135367f6a6a343024372e30366b2c2a6a27292a226a2f24332471362d2029296a" title="Share via Email">
+  <a class="share-email" href="/cdn-cgi/l/email-protection#211e5254434b4442551c6b405740157249444d4d0413110413196277640c131113170c101015181219041318041260041311725540555452041311404f450413114c485548464055484e4f041311474e53041311705440534a5452041311545244535207404c511a434e45581c6b405740157249444d4d0413110413196277640c131113170c101015181219041318041260041311725540555452041311404f450413114c485548464055484e4f041311474e53041311705440534a5452041311545244535204131149555551521b0e0e505440534a54520f484e0e434d4e460e4b405740155249444d4d0e" title="Share via Email">
     <i class="fa-solid fa-envelope fa-xl"></i>
   </a>
 </div>
@@ -392,10 +548,10 @@
           </div>
           <div class="grid__item width-8-12 read-more small"><a href="/blog/quarkus-newsletter-74/">Read More &rsaquo;</a></div>
           <div class="grid__item width-4-12 width-12-12-m share-post"><div class="share-page">
-  <a class="share-linkedin" href="https://www.linkedin.com/shareArticle?mini=true&url=https://quarkus.io/blog/quarkus-newsletter-74/&title=Quarkus Newsletter #74 - November" rel="nofollow" target="_blank" title="Share on LinkedIn">
+  <a class="share-linkedin" href="https://www.linkedin.com/shareArticle?mini=true&url=https://quarkus.io/blog/quarkus-newsletter-74/&title=Quarkus%20Newsletter%20%2374%20-%20November" rel="nofollow" target="_blank" title="Share on LinkedIn">
     <i class="fa-brands fa-linkedin fa-xl"></i>
   </a>
-  <a class="share-x" href="https://x.com/intent/tweet?text=Quarkus Newsletter #74 - November&url=https://quarkus.io/blog/quarkus-newsletter-74/&via=quarkusio&related=quarkusio" rel="nofollow" target="_blank" title="Share on X">
+  <a class="share-x" href="https://x.com/intent/tweet?text=Quarkus%20Newsletter%20%2374%20-%20November&url=https://quarkus.io/blog/quarkus-newsletter-74/&via=quarkusio&related=quarkusio" rel="nofollow" target="_blank" title="Share on X">
     <i class="fa-brands fa-square-x-twitter fa-xl"></i>
   </a>
   <a class="share-facebook" href="https://facebook.com/sharer.php?u=https://quarkus.io/blog/quarkus-newsletter-74/" rel="nofollow" target="_blank" title="Share on Facebook">
@@ -404,163 +560,7 @@
   <a class="share-reddit" href="http://www.reddit.com/submit?url=https://quarkus.io/blog/quarkus-newsletter-74/" onclick="window.open(this.href, 'pop-up', 'left=20,top=20,width=900,height=500,toolbar=1,resizable=0'); return false;" title="Share on Reddit" >
     <i class="fa-brands fa-square-reddit fa-xl"></i>
   </a>
-  <a class="share-email" href="/cdn-cgi/l/email-protection#18276b6d7a727d7b6c25496d796a736d6b38567d6f6b747d6c6c7d6a383b2f2c38353856776e7d757a7d6a3e797568237a777c6125496d796a736d6b38567d6f6b747d6c6c7d6a383b2f2c38353856776e7d757a7d6a38706c6c686b223737696d796a736d6b367177377a74777f37696d796a736d6b35767d6f6b747d6c6c7d6a352f2c37" title="Share via Email">
-    <i class="fa-solid fa-envelope fa-xl"></i>
-  </a>
-</div>
-</div>
-        </div>
-        <div class="blog-list-item grid-wrapper">
-          <div class="grid__item width-12-12">
-            <div class="post-title">
-              <a href="/blog/ai-root-cause-analysis-deep-dive/">AI Root Cause Analysis: Architecture, Testing, and Evaluation</a>
-            </div>
-            <div class="post-date small">
-              November 17, 2026 
-                <span class="tags">tags:<a href="/blog/tag/ai">#ai</a><a href="/blog/tag/extension">#extension</a><a href="/blog/tag/development-tips">#development-tips</a></span>
-            </div>
-          </div>
-          <div class="grid__item width-12-12 byline-wrapper">
-            <div class="byline">
-                  <img loading="lazy" class="headshot" src="https://www.gravatar.com/avatar/99ae6aa3882f030befcb609768c778d1" alt="Ales Justin avatar">
-                <a href="/author/alesj">Ales Justin</a>
-            </div>
-          </div>
-          <div class="grid__item width-12-12">
-              <p>A deep dive into the architecture, analysis pipeline, data filtering, and chaos engineering + LLM-as-judge evaluation framework behind AI Root Cause Analysis.</p>
-          </div>
-          <div class="grid__item width-8-12 read-more small"><a href="/blog/ai-root-cause-analysis-deep-dive/">Read More &rsaquo;</a></div>
-          <div class="grid__item width-4-12 width-12-12-m share-post"><div class="share-page">
-  <a class="share-linkedin" href="https://www.linkedin.com/shareArticle?mini=true&url=https://quarkus.io/blog/ai-root-cause-analysis-deep-dive/&title=AI Root Cause Analysis: Architecture, Testing, and Evaluation" rel="nofollow" target="_blank" title="Share on LinkedIn">
-    <i class="fa-brands fa-linkedin fa-xl"></i>
-  </a>
-  <a class="share-x" href="https://x.com/intent/tweet?text=AI Root Cause Analysis: Architecture, Testing, and Evaluation&url=https://quarkus.io/blog/ai-root-cause-analysis-deep-dive/&via=quarkusio&related=quarkusio" rel="nofollow" target="_blank" title="Share on X">
-    <i class="fa-brands fa-square-x-twitter fa-xl"></i>
-  </a>
-  <a class="share-facebook" href="https://facebook.com/sharer.php?u=https://quarkus.io/blog/ai-root-cause-analysis-deep-dive/" rel="nofollow" target="_blank" title="Share on Facebook">
-    <i class="fa-brands fa-square-facebook fa-xl"></i>
-  </a>
-  <a class="share-reddit" href="http://www.reddit.com/submit?url=https://quarkus.io/blog/ai-root-cause-analysis-deep-dive/" onclick="window.open(this.href, 'pop-up', 'left=20,top=20,width=900,height=500,toolbar=1,resizable=0'); return false;" title="Share on Reddit" >
-    <i class="fa-brands fa-square-reddit fa-xl"></i>
-  </a>
-  <a class="share-email" href="/cdn-cgi/l/email-protection#d9e6aaacbbb3bcbaade49890f98bb6b6adf99ab8acaabcf998b7b8b5a0aab0aae3f998abbab1b0adbcbaadacabbcf5f98dbcaaadb0b7bef5f9b8b7bdf99cafb8b5acb8adb0b6b7ffb8b4a9e2bbb6bda0e49890f98bb6b6adf99ab8acaabcf998b7b8b5a0aab0aae3f998abbab1b0adbcbaadacabbcf5f98dbcaaadb0b7bef5f9b8b7bdf99cafb8b5acb8adb0b6b7f9b1adada9aae3f6f6a8acb8abb2acaaf7b0b6f6bbb5b6bef6b8b0f4abb6b6adf4bab8acaabcf4b8b7b8b5a0aab0aaf4bdbcbca9f4bdb0afbcf6" title="Share via Email">
-    <i class="fa-solid fa-envelope fa-xl"></i>
-  </a>
-</div>
-</div>
-        </div>
-        <div class="blog-list-item grid-wrapper">
-          <div class="grid__item width-12-12">
-            <div class="post-title">
-              <a href="/blog/quarkus-insights-268-secure-ai-agents-with-quarkus-langchain4j/">Quarkus Insights #268: Secure AI agents with Quarkus LangChain4j</a>
-            </div>
-            <div class="post-date small">
-              November 16, 2026 
-                <span class="tags">tags:<a href="/blog/tag/quarkus-insights">#quarkus-insights</a></span>
-            </div>
-          </div>
-          <div class="grid__item width-12-12 byline-wrapper">
-            <div class="byline">
-                  <img loading="lazy" class="headshot" src="https://www.gravatar.com/avatar/79a19dd43fbe2d3767ec71aba84d5ed0" alt="James Cobb avatar">
-                <a href="/author/jcobb">James Cobb</a>
-            </div>
-          </div>
-          <div class="grid__item width-12-12">
-              <p>Willem Jan Glerum and Sergey Beryozkin join host Eric Deandrea to explore securing AI agents with Quarkus LangChain4j, covering input and output guardrails, canary tokens for system prompt protection, OAuth 2.1 and OIDC token exchange for Model Context Protocol (MCP), step-up MFA authentication, and SPIFFE workload identity federation for zero-trust architectures.</p>
-          </div>
-          <div class="grid__item width-8-12 read-more small"><a href="/blog/quarkus-insights-268-secure-ai-agents-with-quarkus-langchain4j/">Read More &rsaquo;</a></div>
-          <div class="grid__item width-4-12 width-12-12-m share-post"><div class="share-page">
-  <a class="share-linkedin" href="https://www.linkedin.com/shareArticle?mini=true&url=https://quarkus.io/blog/quarkus-insights-268-secure-ai-agents-with-quarkus-langchain4j/&title=Quarkus Insights #268: Secure AI agents with Quarkus LangChain4j" rel="nofollow" target="_blank" title="Share on LinkedIn">
-    <i class="fa-brands fa-linkedin fa-xl"></i>
-  </a>
-  <a class="share-x" href="https://x.com/intent/tweet?text=Quarkus Insights #268: Secure AI agents with Quarkus LangChain4j&url=https://quarkus.io/blog/quarkus-insights-268-secure-ai-agents-with-quarkus-langchain4j/&via=quarkusio&related=quarkusio" rel="nofollow" target="_blank" title="Share on X">
-    <i class="fa-brands fa-square-x-twitter fa-xl"></i>
-  </a>
-  <a class="share-facebook" href="https://facebook.com/sharer.php?u=https://quarkus.io/blog/quarkus-insights-268-secure-ai-agents-with-quarkus-langchain4j/" rel="nofollow" target="_blank" title="Share on Facebook">
-    <i class="fa-brands fa-square-facebook fa-xl"></i>
-  </a>
-  <a class="share-reddit" href="http://www.reddit.com/submit?url=https://quarkus.io/blog/quarkus-insights-268-secure-ai-agents-with-quarkus-langchain4j/" onclick="window.open(this.href, 'pop-up', 'left=20,top=20,width=900,height=500,toolbar=1,resizable=0'); return false;" title="Share on Reddit" >
-    <i class="fa-brands fa-square-reddit fa-xl"></i>
-  </a>
-  <a class="share-email" href="/cdn-cgi/l/email-protection#83bcf0f6e1e9e6e0f7bed2f6e2f1e8f6f0a3caedf0eae4ebf7f0a3a0b1b5bbb9a3d0e6e0f6f1e6a3c2caa3e2e4e6edf7f0a3f4eaf7eba3d2f6e2f1e8f6f0a3cfe2ede4c0ebe2eaedb7e9a5e2eef3b8e1ece7fabed2f6e2f1e8f6f0a3caedf0eae4ebf7f0a3a0b1b5bbb9a3d0e6e0f6f1e6a3c2caa3e2e4e6edf7f0a3f4eaf7eba3d2f6e2f1e8f6f0a3cfe2ede4c0ebe2eaedb7e9a3ebf7f7f3f0b9acacf2f6e2f1e8f6f0adeaecace1efece4acf2f6e2f1e8f6f0aeeaedf0eae4ebf7f0aeb1b5bbaef0e6e0f6f1e6aee2eaaee2e4e6edf7f0aef4eaf7ebaef2f6e2f1e8f6f0aeefe2ede4e0ebe2eaedb7e9ac" title="Share via Email">
-    <i class="fa-solid fa-envelope fa-xl"></i>
-  </a>
-</div>
-</div>
-        </div>
-        <div class="blog-list-item grid-wrapper">
-          <div class="grid__item width-12-12">
-            <div class="post-title">
-              <a href="/blog/quarkus-resiliency-testing/">Break your dependencies on purpose: introducing Quarkus Resiliency Testing</a>
-            </div>
-            <div class="post-date small">
-              November 12, 2026 
-                <span class="tags">tags:<a href="/blog/tag/extension">#extension</a><a href="/blog/tag/testing">#testing</a><a href="/blog/tag/dev-ui">#dev-ui</a><a href="/blog/tag/agents">#agents</a></span>
-            </div>
-          </div>
-          <div class="grid__item width-12-12 byline-wrapper">
-            <div class="byline">
-                  <img loading="lazy" class="headshot" src="https://www.gravatar.com/avatar/dd57c2732aea5fe7eb686d17cfe14b44" alt="Georgios Andrianakis avatar">
-                <a href="/author/geoand">Georgios Andrianakis</a>
-            </div>
-          </div>
-          <div class="grid__item width-12-12">
-              <p>An inventory service that hangs, a payment response that disappears, a database that stops answering: turn production failure scenarios into repeatable tests with Quarkus Resiliency Testing.</p>
-          </div>
-          <div class="grid__item width-8-12 read-more small"><a href="/blog/quarkus-resiliency-testing/">Read More &rsaquo;</a></div>
-          <div class="grid__item width-4-12 width-12-12-m share-post"><div class="share-page">
-  <a class="share-linkedin" href="https://www.linkedin.com/shareArticle?mini=true&url=https://quarkus.io/blog/quarkus-resiliency-testing/&title=Break your dependencies on purpose: introducing Quarkus Resiliency Testing" rel="nofollow" target="_blank" title="Share on LinkedIn">
-    <i class="fa-brands fa-linkedin fa-xl"></i>
-  </a>
-  <a class="share-x" href="https://x.com/intent/tweet?text=Break your dependencies on purpose: introducing Quarkus Resiliency Testing&url=https://quarkus.io/blog/quarkus-resiliency-testing/&via=quarkusio&related=quarkusio" rel="nofollow" target="_blank" title="Share on X">
-    <i class="fa-brands fa-square-x-twitter fa-xl"></i>
-  </a>
-  <a class="share-facebook" href="https://facebook.com/sharer.php?u=https://quarkus.io/blog/quarkus-resiliency-testing/" rel="nofollow" target="_blank" title="Share on Facebook">
-    <i class="fa-brands fa-square-facebook fa-xl"></i>
-  </a>
-  <a class="share-reddit" href="http://www.reddit.com/submit?url=https://quarkus.io/blog/quarkus-resiliency-testing/" onclick="window.open(this.href, 'pop-up', 'left=20,top=20,width=900,height=500,toolbar=1,resizable=0'); return false;" title="Share on Reddit" >
-    <i class="fa-brands fa-square-reddit fa-xl"></i>
-  </a>
-  <a class="share-email" href="/cdn-cgi/l/email-protection#c2fdb1b7a0a8a7a1b6ff80b0a7a3a9e2bbadb7b0e2a6a7b2a7aca6a7aca1aba7b1e2adace2b2b7b0b2adb1a7f8e2abacb6b0ada6b7a1abaca5e293b7a3b0a9b7b1e290a7b1abaeaba7aca1bbe296a7b1b6abaca5e4a3afb2f9a0ada6bbff80b0a7a3a9e2bbadb7b0e2a6a7b2a7aca6a7aca1aba7b1e2adace2b2b7b0b2adb1a7f8e2abacb6b0ada6b7a1abaca5e293b7a3b0a9b7b1e290a7b1abaeaba7aca1bbe296a7b1b6abaca5e2aab6b6b2b1f8ededb3b7a3b0a9b7b1ecabadeda0aeada5edb3b7a3b0a9b7b1efb0a7b1abaeaba7aca1bbefb6a7b1b6abaca5ed" title="Share via Email">
-    <i class="fa-solid fa-envelope fa-xl"></i>
-  </a>
-</div>
-</div>
-        </div>
-        <div class="blog-list-item grid-wrapper">
-          <div class="grid__item width-12-12">
-            <div class="post-title">
-              <a href="/blog/ai-root-cause-analysis/">AI Root Cause Analysis: LLM-Powered Root-Cause Analysis for Distributed Systems</a>
-            </div>
-            <div class="post-date small">
-              November 10, 2026 
-                <span class="tags">tags:<a href="/blog/tag/ai">#ai</a><a href="/blog/tag/extension">#extension</a><a href="/blog/tag/development-tips">#development-tips</a></span>
-            </div>
-          </div>
-          <div class="grid__item width-12-12 byline-wrapper">
-            <div class="byline">
-                  <img loading="lazy" class="headshot" src="https://www.gravatar.com/avatar/99ae6aa3882f030befcb609768c778d1" alt="Ales Justin avatar">
-                <a href="/author/alesj">Ales Justin</a>
-            </div>
-          </div>
-          <div class="grid__item width-12-12">
-              <p>An open-source Quarkus application that connects to your Grafana LGTM stack via MCP, feeds correlated traces, logs, and metrics to an LLM, and returns actionable root-cause analysis in seconds.</p>
-          </div>
-          <div class="grid__item width-8-12 read-more small"><a href="/blog/ai-root-cause-analysis/">Read More &rsaquo;</a></div>
-          <div class="grid__item width-4-12 width-12-12-m share-post"><div class="share-page">
-  <a class="share-linkedin" href="https://www.linkedin.com/shareArticle?mini=true&url=https://quarkus.io/blog/ai-root-cause-analysis/&title=AI Root Cause Analysis: LLM-Powered Root-Cause Analysis for Distributed Systems" rel="nofollow" target="_blank" title="Share on LinkedIn">
-    <i class="fa-brands fa-linkedin fa-xl"></i>
-  </a>
-  <a class="share-x" href="https://x.com/intent/tweet?text=AI Root Cause Analysis: LLM-Powered Root-Cause Analysis for Distributed Systems&url=https://quarkus.io/blog/ai-root-cause-analysis/&via=quarkusio&related=quarkusio" rel="nofollow" target="_blank" title="Share on X">
-    <i class="fa-brands fa-square-x-twitter fa-xl"></i>
-  </a>
-  <a class="share-facebook" href="https://facebook.com/sharer.php?u=https://quarkus.io/blog/ai-root-cause-analysis/" rel="nofollow" target="_blank" title="Share on Facebook">
-    <i class="fa-brands fa-square-facebook fa-xl"></i>
-  </a>
-  <a class="share-reddit" href="http://www.reddit.com/submit?url=https://quarkus.io/blog/ai-root-cause-analysis/" onclick="window.open(this.href, 'pop-up', 'left=20,top=20,width=900,height=500,toolbar=1,resizable=0'); return false;" title="Share on Reddit" >
-    <i class="fa-brands fa-square-reddit fa-xl"></i>
-  </a>
-  <a class="share-email" href="/cdn-cgi/l/email-protection#4b74383e29212e283f760a026b1924243f6b082a3e382e6b0a252a2732382238716b070706661b243c2e392e2f6b1924243f66082a3e382e6b0a252a27323822386b2d24396b0f22383f3922293e3f2e2f6b1832383f2e26386d2a263b7029242f32760a026b1924243f6b082a3e382e6b0a252a2732382238716b070706661b243c2e392e2f6b1924243f66082a3e382e6b0a252a27323822386b2d24396b0f22383f3922293e3f2e2f6b1832383f2e26386b233f3f3b387164643a3e2a39203e38652224642927242c642a22663924243f66282a3e382e662a252a273238223864" title="Share via Email">
+  <a class="share-email" href="/cdn-cgi/l/email-protection#07387472656d6264733a567266756c7274223537496270746b627373627522353722353430332235372a223537496871626a65627521666a773c6568637e3a567266756c7274223537496270746b627373627522353722353430332235372a223537496871626a6562752235376f737377743d2828767266756c7274296e6828656b686028767266756c72742a696270746b62737362752a303328" title="Share via Email">
     <i class="fa-solid fa-envelope fa-xl"></i>
   </a>
 </div>
@@ -619,6 +619,7 @@
      <a href="/blog/tag/database">database</a><br/>
      <a href="/blog/tag/debezium">debezium</a><br/>
      <a href="/blog/tag/debugger">debugger</a><br/>
+     <a href="/blog/tag/demos">demos</a><br/>
      <a href="/blog/tag/dev-ui">dev-ui</a><br/>
      <a href="/blog/tag/developer-experience">developer-experience</a><br/>
      <a href="/blog/tag/development">development</a><br/>
@@ -633,6 +634,7 @@
      <a href="/blog/tag/feature">feature</a><br/>
      <a href="/blog/tag/framework">framework</a><br/>
      <a href="/blog/tag/frontend">frontend</a><br/>
+     <a href="/blog/tag/games">games</a><br/>
      <a href="/blog/tag/gc">gc</a><br/>
      <a href="/blog/tag/gemini">gemini</a><br/>
      <a href="/blog/tag/gitlab">gitlab</a><br/>
