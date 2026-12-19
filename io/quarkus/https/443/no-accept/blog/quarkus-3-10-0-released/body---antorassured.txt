@@ -225,7 +225,7 @@ if you are looking for an extended support cycle, you are encouraged to stay on 
 </ul>
 </div>
 <div class="sect1">
-<h2 id="_update">Update</h2>
+<h2 id="_update"><a class="anchor" href="#_update"></a>Update</h2>
 <div class="sectionbody">
 <div class="paragraph">
 <p>To update to Quarkus 3.10, we recommend updating to the latest version of the Quarkus CLI and run:</p>
@@ -249,10 +249,10 @@ Once you upgraded to 3.0, also have a look at the <a href="https://github.com/qu
 </div>
 </div>
 <div class="sect1">
-<h2 id="_whats_new">What&#8217;s new?</h2>
+<h2 id="_whats_new"><a class="anchor" href="#_whats_new"></a>What&#8217;s new?</h2>
 <div class="sectionbody">
 <div class="sect2">
-<h3 id="_hibernate_search_standalone_pojo_mapper">Hibernate Search standalone POJO Mapper</h3>
+<h3 id="_hibernate_search_standalone_pojo_mapper"><a class="anchor" href="#_hibernate_search_standalone_pojo_mapper"></a>Hibernate Search standalone POJO Mapper</h3>
 <div class="paragraph">
 <p>Hibernate Search has been part of the Quarkus ecosystem for a long time but until now we only supported the Hibernate ORM integration.</p>
 </div>
@@ -273,7 +273,7 @@ please consult the <a href="https://docs.jboss.org/hibernate/stable/search/refer
 </div>
 </div>
 <div class="sect2">
-<h3 id="_flyway_10">Flyway 10</h3>
+<h3 id="_flyway_10"><a class="anchor" href="#_flyway_10"></a>Flyway 10</h3>
 <div class="paragraph">
 <p>We are a bit late to the party as we encountered some incompatibility with native executables and the new Flyway 10 but Quarkus 3.10 comes with an upgrade to Flyway 10, more precisely 10.10.</p>
 </div>
@@ -283,7 +283,7 @@ have a look at the <a href="https://github.com/quarkusio/quarkus/wiki/Migration-
 </div>
 </div>
 <div class="sect2">
-<h3 id="_changes_to_quarkus_package_config">Changes to <code>quarkus.package.*</code> config</h3>
+<h3 id="_changes_to_quarkus_package_config"><a class="anchor" href="#_changes_to_quarkus_package_config"></a>Changes to <code>quarkus.package.*</code> config</h3>
 <div class="paragraph">
 <p>The <code>quarkus.package.*</code> config was refactored.</p>
 </div>
@@ -297,7 +297,7 @@ They will be dropped in a (relatively distant) future version.</p>
 </div>
 </div>
 <div class="sect2">
-<h3 id="_security_enhancements">Security enhancements</h3>
+<h3 id="_security_enhancements"><a class="anchor" href="#_security_enhancements"></a>Security enhancements</h3>
 <div class="paragraph">
 <p>This new version comes with several improvements related to security:</p>
 </div>
@@ -324,7 +324,7 @@ They will be dropped in a (relatively distant) future version.</p>
 </div>
 </div>
 <div class="sect1">
-<h2 id="_quarkus_cxf">Quarkus CXF</h2>
+<h2 id="_quarkus_cxf"><a class="anchor" href="#_quarkus_cxf"></a>Quarkus CXF</h2>
 <div class="sectionbody">
 <div class="paragraph">
 <p>Quarkus CXF 3.10.0 was released and is now available in <a href="https://code.quarkus.io/?extension-search=origin:platform%20quarkus-cxf">Quarkus Platform 3.10</a>.
@@ -333,7 +333,7 @@ Check <a href="https://docs.quarkiverse.io/quarkus-cxf/dev/release-notes/3.10.0.
 </div>
 </div>
 <div class="sect1">
-<h2 id="_full_changelog">Full changelog</h2>
+<h2 id="_full_changelog"><a class="anchor" href="#_full_changelog"></a>Full changelog</h2>
 <div class="sectionbody">
 <div class="paragraph">
 <p>You can get the full changelog of <a href="https://github.com/quarkusio/quarkus/releases/tag/3.10.0.CR1">3.10.0.CR1</a> and <a href="https://github.com/quarkusio/quarkus/releases/tag/3.10.0">3.10.0</a> on GitHub.</p>
@@ -341,7 +341,7 @@ Check <a href="https://docs.quarkiverse.io/quarkus-cxf/dev/release-notes/3.10.0.
 </div>
 </div>
 <div class="sect1">
-<h2 id="_contributors">Contributors</h2>
+<h2 id="_contributors"><a class="anchor" href="#_contributors"></a>Contributors</h2>
 <div class="sectionbody">
 <div class="paragraph">
 <p>The Quarkus community is growing and has now <a href="https://github.com/quarkusio/quarkus/graphs/contributors">940 contributors</a>.
@@ -353,7 +353,7 @@ Many many thanks to each and everyone of them.</p>
 </div>
 </div>
 <div class="sect1">
-<h2 id="_come_join_us">Come Join Us</h2>
+<h2 id="_come_join_us"><a class="anchor" href="#_come_join_us"></a>Come Join Us</h2>
 <div class="sectionbody">
 <div class="paragraph">
 <p>We value your feedback a lot so please report bugs, ask for improvements&#8230;&#8203; Let&#8217;s build something great together!</p>
@@ -392,7 +392,7 @@ Many many thanks to each and everyone of them.</p>
   <a class="share-reddit" href="http://www.reddit.com/submit?url=https://quarkus.io/blog/quarkus-3-10-0-released/" onclick="window.open(this.href, 'pop-up', 'left=20,top=20,width=900,height=500,toolbar=1,resizable=0'); return false;" title="Share on Reddit" >
     <i class="fa-brands fa-square-reddit fa-xl"></i>
   </a>
-  <a class="share-email" href="/cdn-cgi/l/email-protection#a09fd3d5c2cac5c3d49df1d5c1d2cbd5d3859290938e91908592908d859290e8c9c2c5d2cec1d4c5859290f3c5c1d2c3c8859290d3d4c1cec4c1cccfcec5859290f0efeaef859290cdc1d0d0c5d28592e3859290e6ccd9d7c1d985929091908592e3859290d3c5c3d5d2c9d4d9859290c5cec8c1cec3c5cdc5ced4d386c1cdd09bc2cfc4d99df1d5c1d2cbd5d3859290938e91908592908d859290e8c9c2c5d2cec1d4c5859290f3c5c1d2c3c8859290d3d4c1cec4c1cccfcec5859290f0efeaef859290cdc1d0d0c5d28592e3859290e6ccd9d7c1d985929091908592e3859290d3c5c3d5d2c9d4d9859290c5cec8c1cec3c5cdc5ced4d3859290c8d4d4d0d39a8f8fd1d5c1d2cbd5d38ec9cf8fc2cccfc78fd1d5c1d2cbd5d38d938d91908d908dd2c5ccc5c1d3c5c48f" title="Share via Email">
+  <a class="share-email" href="/cdn-cgi/l/email-protection#c5fab6b0a7afa0a6b1f894b0a4b7aeb0b6e0f7f5f6ebf4f5e0f7f5e8e0f7f58daca7a0b7aba4b1a0e0f7f596a0a4b7a6ade0f7f5b6b1a4aba1a4a9aaaba0e0f7f5958a8f8ae0f7f5a8a4b5b5a0b7e0f786e0f7f583a9bcb2a4bce0f7f5f4f5e0f786e0f7f5b6a0a6b0b7acb1bce0f7f5a0abada4aba6a0a8a0abb1b6e3a4a8b5fea7aaa1bcf894b0a4b7aeb0b6e0f7f5f6ebf4f5e0f7f5e8e0f7f58daca7a0b7aba4b1a0e0f7f596a0a4b7a6ade0f7f5b6b1a4aba1a4a9aaaba0e0f7f5958a8f8ae0f7f5a8a4b5b5a0b7e0f786e0f7f583a9bcb2a4bce0f7f5f4f5e0f786e0f7f5b6a0a6b0b7acb1bce0f7f5a0abada4aba6a0a8a0abb1b6e0f7f5adb1b1b5b6ffeaeab4b0a4b7aeb0b6ebacaaeaa7a9aaa2eab4b0a4b7aeb0b6e8f6e8f4f5e8f5e8b7a0a9a0a4b6a0a1ea" title="Share via Email">
     <i class="fa-solid fa-envelope fa-xl"></i>
   </a>
 </div>

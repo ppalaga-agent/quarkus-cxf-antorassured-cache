@@ -212,7 +212,7 @@
 </ul>
 </div>
 <div class="sect1">
-<h2 id="_update">Update</h2>
+<h2 id="_update"><a class="anchor" href="#_update"></a>Update</h2>
 <div class="sectionbody">
 <div class="paragraph">
 <p>To update to Quarkus 3.37, we recommend updating to the latest version of the Quarkus CLI and run:</p>
@@ -231,10 +231,10 @@
 </div>
 </div>
 <div class="sect1">
-<h2 id="_whats_new">What&#8217;s new?</h2>
+<h2 id="_whats_new"><a class="anchor" href="#_whats_new"></a>What&#8217;s new?</h2>
 <div class="sectionbody">
 <div class="sect2">
-<h3 id="_extension_based_modularity">Extension-based modularity</h3>
+<h3 id="_extension_based_modularity"><a class="anchor" href="#_extension_based_modularity"></a>Extension-based modularity</h3>
 <div class="paragraph">
 <p>Quarkus 3.37 introduces the new <code>quarkus-jlink</code> extension, which produces a jlink-ed modular application using <a href="https://docs.oracle.com/en/java/javase/21/docs/specs/man/jlink.html">jlink</a>.</p>
 </div>
@@ -254,7 +254,7 @@ As this is still experimental, we welcome your feedback!</p>
 </div>
 </div>
 <div class="sect2">
-<h3 id="_hibernate_orm_7_4_hibernate_reactive_3_4_hibernate_search_8_4">Hibernate ORM 7.4, Hibernate Reactive 3.4, Hibernate Search 8.4</h3>
+<h3 id="_hibernate_orm_7_4_hibernate_reactive_3_4_hibernate_search_8_4"><a class="anchor" href="#_hibernate_orm_7_4_hibernate_reactive_3_4_hibernate_search_8_4"></a>Hibernate ORM 7.4, Hibernate Reactive 3.4, Hibernate Search 8.4</h3>
 <div class="paragraph">
 <p>Quarkus 3.37 upgrades Hibernate ORM from 7.3 to 7.4, Hibernate Reactive from 3.3 to 3.4, and Hibernate Search from 8.3 to 8.4.</p>
 </div>
@@ -271,7 +271,7 @@ Please refer to the <a href="https://docs.hibernate.org/orm/7.4/migration-guide/
 </div>
 </div>
 <div class="sect2">
-<h3 id="_jackson_reflection_free_serializers_enabled_by_default">Jackson reflection-free serializers enabled by default</h3>
+<h3 id="_jackson_reflection_free_serializers_enabled_by_default"><a class="anchor" href="#_jackson_reflection_free_serializers_enabled_by_default"></a>Jackson reflection-free serializers enabled by default</h3>
 <div class="paragraph">
 <p>Jackson&#8217;s reflection-free serializers are now enabled by default in Quarkus.
 This improves serialization performance by avoiding reflection-based serialization.</p>
@@ -289,21 +289,21 @@ This improves serialization performance by avoiding reflection-based serializati
 </div>
 </div>
 <div class="sect2">
-<h3 id="_streamed_response_metadata_in_rest_client">Streamed response metadata in REST Client</h3>
+<h3 id="_streamed_response_metadata_in_rest_client"><a class="anchor" href="#_streamed_response_metadata_in_rest_client"></a>Streamed response metadata in REST Client</h3>
 <div class="paragraph">
 <p>The REST Client introduces <code>RestMultiResponse</code>, which allows extraction of status codes and HTTP headers from streamed responses.
 Previously, getting response metadata from a streamed response required falling back to the Vert.x HTTP Client directly.</p>
 </div>
 </div>
 <div class="sect2">
-<h3 id="_new_quarkus_rest_data_hibernate_types_extension">New <code>quarkus-rest-data-hibernate-types</code> extension</h3>
+<h3 id="_new_quarkus_rest_data_hibernate_types_extension"><a class="anchor" href="#_new_quarkus_rest_data_hibernate_types_extension"></a>New <code>quarkus-rest-data-hibernate-types</code> extension</h3>
 <div class="paragraph">
 <p>A new <code>quarkus-rest-data-hibernate-types</code> extension has been added.
 It is automatically included as a conditional dependency when both <code>quarkus-rest-jackson</code> and <code>quarkus-data-hibernate</code> are part of the application, providing better integration between the REST layer and Hibernate ORM data types.</p>
 </div>
 </div>
 <div class="sect2">
-<h3 id="_platform_updates">Platform updates</h3>
+<h3 id="_platform_updates"><a class="anchor" href="#_platform_updates"></a>Platform updates</h3>
 <div class="paragraph">
 <p>Various Platform components were upgraded including:</p>
 </div>
@@ -330,7 +330,7 @@ It is automatically included as a conditional dependency when both <code>quarkus
 </div>
 </div>
 <div class="sect1">
-<h2 id="_full_changelog">Full changelog</h2>
+<h2 id="_full_changelog"><a class="anchor" href="#_full_changelog"></a>Full changelog</h2>
 <div class="sectionbody">
 <div class="paragraph">
 <p>You can get the full changelog of <a href="https://github.com/quarkusio/quarkus/releases/tag/3.37.0.CR1">3.37.0.CR1</a> and <a href="https://github.com/quarkusio/quarkus/releases/tag/3.37.0">3.37.0</a> on GitHub.</p>
@@ -338,7 +338,7 @@ It is automatically included as a conditional dependency when both <code>quarkus
 </div>
 </div>
 <div class="sect1">
-<h2 id="_contributors">Contributors</h2>
+<h2 id="_contributors"><a class="anchor" href="#_contributors"></a>Contributors</h2>
 <div class="sectionbody">
 <div class="paragraph">
 <p>The Quarkus community is growing and has now <a href="https://github.com/quarkusio/quarkus/graphs/contributors">1203</a> contributors.
@@ -350,7 +350,7 @@ Many many thanks to each and everyone of them.</p>
 </div>
 </div>
 <div class="sect1">
-<h2 id="_come_join_us">Come Join Us</h2>
+<h2 id="_come_join_us"><a class="anchor" href="#_come_join_us"></a>Come Join Us</h2>
 <div class="sectionbody">
 <div class="paragraph">
 <p>We value your feedback a lot so please report bugs, ask for improvements&#8230;&#8203; Let&#8217;s build something great together!</p>
@@ -389,7 +389,7 @@ Many many thanks to each and everyone of them.</p>
   <a class="share-reddit" href="http://www.reddit.com/submit?url=https://quarkus.io/blog/quarkus-3-37-released/" onclick="window.open(this.href, 'pop-up', 'left=20,top=20,width=900,height=500,toolbar=1,resizable=0'); return false;" title="Share on Reddit" >
     <i class="fa-brands fa-square-reddit fa-xl"></i>
   </a>
-  <a class="share-email" href="/cdn-cgi/l/email-protection#635c101601090600175e32160211081610465153504d50544651534e465153261b17060d100a0c0d4e01021006074651530e0c07160f02110a171a4651204651532b0a0106110d0217064651532c312e465153544d5746512046515329020008100c0d4651531106050f0600170a0c0d4e051106064651531006110a020f0a19061110465120465153020d074651530e0c110645020e1358010c071a5e32160211081610465153504d50544651534e465153261b17060d100a0c0d4e01021006074651530e0c07160f02110a171a4651204651532b0a0106110d0217064651532c312e465153544d5746512046515329020008100c0d4651531106050f0600170a0c0d4e051106064651531006110a020f0a19061110465120465153020d074651530e0c11064651530b17171310594c4c121602110816104d0a0c4c010f0c044c121602110816104e504e50544e11060f06021006074c" title="Share via Email">
+  <a class="share-email" href="/cdn-cgi/l/email-protection#724d010710181711064f23071300190701574042415c41455740425f574042370a06171c011b1d1c5f10130117165740421f1d16071e13001b060b5740315740423a1b1017001c1306175740423d203f574042455c4657403157404238131119011d1c5740420017141e1711061b1d1c5f140017175740420117001b131e1b08170001574031574042131c165740421f1d001754131f0249101d160b4f23071300190701574042415c41455740425f574042370a06171c011b1d1c5f10130117165740421f1d16071e13001b060b5740315740423a1b1017001c1306175740423d203f574042455c4657403157404238131119011d1c5740420017141e1711061b1d1c5f140017175740420117001b131e1b08170001574031574042131c165740421f1d00175740421a06060201485d5d030713001907015c1b1d5d101e1d155d030713001907015f415f41455f00171e17130117165d" title="Share via Email">
     <i class="fa-solid fa-envelope fa-xl"></i>
   </a>
 </div>
