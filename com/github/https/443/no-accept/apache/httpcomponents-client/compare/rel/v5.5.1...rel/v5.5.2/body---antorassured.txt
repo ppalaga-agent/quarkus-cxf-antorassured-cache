@@ -84,13 +84,13 @@
   <meta name="route-pattern" content="/:user_id/:repository/compare/:range" data-turbo-transient>
   <meta name="route-controller" content="compare" data-turbo-transient>
   <meta name="route-action" content="show" data-turbo-transient>
-  <meta name="fetch-nonce" content="v2:031f30ff-cdd2-c0b7-a796-e4e110daa96a">
+  <meta name="fetch-nonce" content="v2:8feb8f91-3c72-14a7-774c-e738d1b778c8">
 
     
   <meta name="current-catalog-service-hash" content="ae870bc5e265a340912cde392f23dad3671a0a881730ffdadd82f2f57d81641b">
 
 
-  <meta name="request-id" content="9008:3D6A1E:CB8EE7:EAD801:6B2E44E9" data-pjax-transient="true"/><meta name="html-safe-nonce" content="d7fe90ea7c72d3f0f7501e046b47ad306f7413db6ad438ea0ecf36f4574c61a6" data-pjax-transient="true"/><meta name="visitor-payload" content="eyJyZWZlcnJlciI6IiIsInJlcXVlc3RfaWQiOiI5MDA4OjNENkExRTpDQjhFRTc6RUFEODAxOjZCMkU0NEU5IiwidmlzaXRvcl9pZCI6IjM4NjQ2OTkwNDYwNDI5NDQ3MTkiLCJyZWdpb25fZWRnZSI6ImlhZCIsInJlZ2lvbl9yZW5kZXIiOiJpYWQifQ==" data-pjax-transient="true"/><meta name="visitor-hmac" content="2277f7cfdb99e96a9fde85271866364c412a17a9e2a4db433f7904743eecdae6" data-pjax-transient="true"/>
+  <meta name="request-id" content="2800:342F8B:5DD6937:6CAA5EE:6B30E50C" data-pjax-transient="true"/><meta name="html-safe-nonce" content="8ef931fc14443b5407d43f9dc27fca8723df82743787df4e4a6761dcc511b9e7" data-pjax-transient="true"/><meta name="visitor-payload" content="eyJyZWZlcnJlciI6IiIsInJlcXVlc3RfaWQiOiIyODAwOjM0MkY4Qjo1REQ2OTM3OjZDQUE1RUU6NkIzMEU1MEMiLCJ2aXNpdG9yX2lkIjoiMzQ1MDYxMTQ4NjU3NTA5Mjk3NyIsInJlZ2lvbl9lZGdlIjoiaWFkIiwicmVnaW9uX3JlbmRlciI6ImlhZCJ9" data-pjax-transient="true"/><meta name="visitor-hmac" content="4eacbcd08fb6f267eb52cc72cb736afd4cfb1dbbb60fb9509069c821f3af8c36" data-pjax-transient="true"/>
 
 
     <meta name="hovercard-subject-tag" content="repository:206402" data-turbo-transient>
@@ -269,10 +269,10 @@
           <span class="js-stale-session-flash-signed-out" hidden>You signed out in another tab or window. <a class="Link--inTextBlock" href="">Reload</a> to refresh your session.</span>
           <span class="js-stale-session-flash-switched" hidden>You switched accounts on another tab or window. <a class="Link--inTextBlock" href="">Reload</a> to refresh your session.</span>
 
-    <button id="icon-button-9df0bb05-6d16-4cce-8d3e-f65fb75730f3" aria-labelledby="tooltip-d4cb18bc-55a2-49f7-b31b-e8dd75582075" type="button" data-view-component="true" class="Button Button--iconOnly Button--invisible Button--medium flash-close js-flash-close">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-x Button-visual">
+    <button id="icon-button-29004e1c-c19f-45a1-a964-4fd61d4f0c43" aria-labelledby="tooltip-63837819-8229-46c5-9a36-3632d47450fa" type="button" data-view-component="true" class="Button Button--iconOnly Button--invisible Button--medium flash-close js-flash-close">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-x Button-visual">
     <path d="M3.72 3.72a.75.75 0 0 1 1.06 0L8 6.94l3.22-3.22a.749.749 0 0 1 1.275.326.749.749 0 0 1-.215.734L9.06 8l3.22 3.22a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215L8 9.06l-3.22 3.22a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042L6.94 8 3.72 4.78a.75.75 0 0 1 0-1.06Z"></path>
 </svg>
-</button><tool-tip id="tooltip-d4cb18bc-55a2-49f7-b31b-e8dd75582075" for="icon-button-9df0bb05-6d16-4cce-8d3e-f65fb75730f3" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Dismiss alert</tool-tip>
+</button><tool-tip id="tooltip-63837819-8229-46c5-9a36-3632d47450fa" for="icon-button-29004e1c-c19f-45a1-a964-4fd61d4f0c43" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Dismiss alert</tool-tip>
 
 
   
@@ -377,8 +377,8 @@
   data-react-profiling="false"
 >
   
-  <script type="application/json" data-target="react-partial.embeddedData">{"props":{"contextRegion":{"crumbs":[{"crumb_type":"organization","label":"apache","is_root":false,"href":"/apache"},{"crumb_type":"repository","label":"httpcomponents-client","is_root":false,"href":"/apache/httpcomponents-client"}],"localNavigation":[{"id":"code","icon":"code","label":"Code","href":"/apache/httpcomponents-client","selectedLinks":["repo_source","repo_downloads","repo_commits","repo_releases","repo_tags","repo_branches","repo_packages","repo_deployments","repo_attestations"],"popoverTarget":false,"commandId":"repositories:go-to-code","reactNav":{"appTarget":"code-view","anchor":"code-view-repo-link"},"turboNav":{"frame":"repo-content-turbo-frame"}},{"id":"issues","icon":"issue-opened","label":"Issues","href":"/apache/httpcomponents-client/issues","selectedLinks":["repo_issues","repo_labels","repo_milestones"],"count":9,"popoverTarget":false,"commandId":"repositories:go-to-issues","reactNav":{"appTarget":"repo","anchor":null},"turboNav":{"frame":"repo-content-turbo-frame"}},{"id":"pull-requests","icon":"git-pull-request","label":"Pull requests","href":"/apache/httpcomponents-client/pulls","selectedLinks":["repo_pulls","checks"],"count":10,"popoverTarget":false,"commandId":"repositories:go-to-pull-requests","reactNav":{"appTarget":null,"anchor":null},"turboNav":{"frame":"repo-content-turbo-frame"}},{"id":"actions","icon":"play","label":"Actions","href":"/apache/httpcomponents-client/actions","selectedLinks":["repo_actions"],"popoverTarget":false,"commandId":"repositories:go-to-actions","reactNav":{"appTarget":"repo","anchor":null},"turboNav":{"frame":"repo-content-turbo-frame"}},{"id":"security-and-quality","icon":"shield","label":"Security and quality","href":"/apache/httpcomponents-client/security","selectedLinks":["security","overview","alerts","policy","token_scanning","code_scanning"],"count":0,"popoverTarget":false,"commandId":"repositories:go-to-security","reactNav":{"appTarget":null,"anchor":null},"turboNav":{"frame":"repo-content-turbo-frame"}},{"id":"insights","icon":"graph","label":"Insights","href":"/apache/httpcomponents-client/insights","selectedLinks":["repo_graphs","repo_contributors","dependency_graph","dependabot_updates","pulse","people","community"],"popoverTarget":false,"commandId":"repositories:go-to-insights","reactNav":{"appTarget":null,"anchor":null},"turboNav":{"frame":"repo-content-turbo-frame"}}],"localNavigationUpdateChannel":null,"selectedLink":null,"currentPath":"/apache/httpcomponents-client/compare/rel/v5.5.1...rel/v5.5.2"},"owner":null,"headerLogo":{"href":"/","aria-label":"Homepage "},"notifications":{"indicatorMode":"disabled","websocketChannel":null,"fetchIndicatorSrc":"/notifications/indicator","fetchIndicatorEnabled":false},"issues":{"href":"/issues"},"pulls":{"href":"/pulls"},"contributedRepos":{"href":"/repos"},"copilot":{"show":false,"showAgentsButton":false,"showRelaunchAnnouncement":false,"licenseGrantNudge":null,"copilotChatUrl":null,"copilotApiUrl":"https://api.githubcopilot.com"},"search":{"show":true,"showCommandPalette":false,"isSearchPage":false,"isJumpToSearch":false,"searchContext":{"scope":"repo:apache/httpcomponents-client","current_repo_name":"httpcomponents-client","current_repo_nwo":"apache/httpcomponents-client","current_repo_org":"apache","user_id":"apache"}},"commandPalette":null,"enterpriseBar":{"show":false},"globalTransactionalMessage":[],"ipmNudgeDelivery":null,"payloadsUrl":"/_global-navigation/payloads.json?can_toggle_site_admin_and_employee_status=0\u0026is_admin_mode_on=0\u0026is_ui_opted_out=0\u0026show_ui_opt_out=0\u0026v=9","contextRegionUrl":null}}</script>
-  <div data-target="react-partial.reactRoot"><header aria-label="Global navigation menu" data-telemetry-action="global.header.region" data-component="Stack" class="GlobalNav appHeader__6OmbvL prc-Stack-Stack-UQ9k6" data-gap="none" data-direction="vertical" data-align="stretch" data-wrap="nowrap" data-justify="start" data-padding="none"><div data-component="Stack" class="prc-Stack-Stack-UQ9k6" data-direction="horizontal" data-align="center" data-wrap="nowrap" data-justify="center" data-padding="none"><div data-testid="top-nav-center" data-component="Stack" class="center__f1ujjY withLocalNavigation__FzpnU6 loggedOut__--dPuC prc-Stack-Stack-UQ9k6" data-gap="condensed" data-direction="horizontal" data-align="stretch" data-wrap="nowrap" data-justify="start" data-padding="normal"><span hidden="" data-crumbs-take-phone-room=""></span><nav class="contextRegion__Wb1-GR prc-Breadcrumbs-BreadcrumbsBase-3Gb-B" aria-label="Breadcrumbs" data-overflow="menu" data-variant="normal" data-component="Breadcrumbs"><ol class="prc-Breadcrumbs-BreadcrumbsList-BKjpe"><li class="prc-Breadcrumbs-ItemWrapper-k0NLn" data-index="0"><a class="contextCrumb__Q8nET8 prc-Breadcrumbs-Item-jcraJ" data-component="Breadcrumbs.Item" href="/apache" data-discover="true"><span class="">apache</span></a></li><li class="prc-Breadcrumbs-ItemWrapper-k0NLn" data-index="1"><a class="contextCrumb__Q8nET8 prc-Breadcrumbs-Item-jcraJ" data-component="Breadcrumbs.Item" href="/apache/httpcomponents-client" data-discover="true"><span class="contextCrumbLast__l2P28s">httpcomponents-client</span></a></li></ol></nav></div><div data-testid="top-nav-right" data-component="Stack" class="right__5m36ST withLocalNavigation__FzpnU6 rightWithResponsiveCreateButton__JePGAt prc-Stack-Stack-UQ9k6" data-gap="condensed" data-direction="horizontal" data-align="center" data-wrap="nowrap" data-justify="start" data-padding="normal"></div></div><h2 class="prc-src-InternalVisuallyHidden-2YaI6">Repository navigation</h2><nav class="prc-components-UnderlineWrapper-eT-Yj prc-UnderlineNav-UnderlineWrapper-GWONT LocalNavigation__QHRW7C" aria-label="Repository" data-variant="inset" data-overflow-mode="wrap" data-hide-icons-breakpoint="medium"><ul class="prc-UnderlineNav-ItemsList-oj8gN prc-components-UnderlineItemList-xKlKC" role="list"><li role="presentation" aria-hidden="true" class="prc-UnderlineNav-WrapSpacer--aLgz"></li><li class="prc-UnderlineNav-UnderlineNavItem-syRjR"><a aria-current="page" data-tab-item="code" data-react-nav="code-view" data-react-nav-anchor="code-view-repo-link" data-turbo-frame="repo-content-turbo-frame" class="prc-components-UnderlineItem-7fP-n" href="/apache/httpcomponents-client" data-discover="true"><span data-component="icon"><svg data-component="Octicon" aria-hidden="true" focusable="false" class="octicon octicon-code" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" display="inline-block" overflow="visible" style="vertical-align:text-bottom"><path d="m11.28 3.22 4.25 4.25a.75.75 0 0 1 0 1.06l-4.25 4.25a.749.749 0 0 1-1.275-.326.749.749 0 0 1 .215-.734L13.94 8l-3.72-3.72a.749.749 0 0 1 .326-1.275.749.749 0 0 1 .734.215Zm-6.56 0a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042L2.06 8l3.72 3.72a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215L.47 8.53a.75.75 0 0 1 0-1.06Z"></path></svg></span><span data-component="text" data-content="Code">Code</span></a></li><li class="prc-UnderlineNav-UnderlineNavItem-syRjR"><a data-tab-item="issues" data-react-nav="repo" data-turbo-frame="repo-content-turbo-frame" class="prc-components-UnderlineItem-7fP-n" href="/apache/httpcomponents-client/issues" data-discover="true"><span data-component="icon"><svg data-component="Octicon" aria-hidden="true" focusable="false" class="octicon octicon-issue-opened" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" display="inline-block" overflow="visible" style="vertical-align:text-bottom"><path d="M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z"></path><path d="M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z"></path></svg></span><span data-component="text" data-content="Issues">Issues</span><span data-component="counter"><span aria-hidden="true" data-variant="secondary" data-component="CounterLabel" class="prc-CounterLabel-CounterLabel-X-kRU">9</span><span class="prc-VisuallyHidden-VisuallyHidden-Q0qSB"> (<!-- -->9<!-- -->)</span></span></a></li><li class="prc-UnderlineNav-UnderlineNavItem-syRjR"><a data-tab-item="pull-requests" data-turbo-frame="repo-content-turbo-frame" class="prc-components-UnderlineItem-7fP-n" href="/apache/httpcomponents-client/pulls" data-discover="true"><span data-component="icon"><svg data-component="Octicon" aria-hidden="true" focusable="false" class="octicon octicon-git-pull-request" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" display="inline-block" overflow="visible" style="vertical-align:text-bottom"><path d="M1.5 3.25a2.25 2.25 0 1 1 3 2.122v5.256a2.251 2.251 0 1 1-1.5 0V5.372A2.25 2.25 0 0 1 1.5 3.25Zm5.677-.177L9.573.677A.25.25 0 0 1 10 .854V2.5h1A2.5 2.5 0 0 1 13.5 5v5.628a2.251 2.251 0 1 1-1.5 0V5a1 1 0 0 0-1-1h-1v1.646a.25.25 0 0 1-.427.177L7.177 3.427a.25.25 0 0 1 0-.354ZM3.75 2.5a.75.75 0 1 0 0 1.5.75.75 0 0 0 0-1.5Zm0 9.5a.75.75 0 1 0 0 1.5.75.75 0 0 0 0-1.5Zm8.25.75a.75.75 0 1 0 1.5 0 .75.75 0 0 0-1.5 0Z"></path></svg></span><span data-component="text" data-content="Pull requests">Pull requests</span><span data-component="counter"><span aria-hidden="true" data-variant="secondary" data-component="CounterLabel" class="prc-CounterLabel-CounterLabel-X-kRU">10</span><span class="prc-VisuallyHidden-VisuallyHidden-Q0qSB"> (<!-- -->10<!-- -->)</span></span></a></li><li class="prc-UnderlineNav-UnderlineNavItem-syRjR"><a data-tab-item="actions" data-react-nav="repo" data-turbo-frame="repo-content-turbo-frame" class="prc-components-UnderlineItem-7fP-n" href="/apache/httpcomponents-client/actions" data-discover="true"><span data-component="icon"><svg data-component="Octicon" aria-hidden="true" focusable="false" class="octicon octicon-play" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" display="inline-block" overflow="visible" style="vertical-align:text-bottom"><path d="M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Zm4.879-2.773 4.264 2.559a.25.25 0 0 1 0 .428l-4.264 2.559A.25.25 0 0 1 6 10.559V5.442a.25.25 0 0 1 .379-.215Z"></path></svg></span><span data-component="text" data-content="Actions">Actions</span></a></li><li class="prc-UnderlineNav-UnderlineNavItem-syRjR"><a data-tab-item="security-and-quality" data-turbo-frame="repo-content-turbo-frame" class="prc-components-UnderlineItem-7fP-n" href="/apache/httpcomponents-client/security" data-discover="true"><span data-component="icon"><svg data-component="Octicon" aria-hidden="true" focusable="false" class="octicon octicon-shield" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" display="inline-block" overflow="visible" style="vertical-align:text-bottom"><path d="M7.467.133a1.748 1.748 0 0 1 1.066 0l5.25 1.68A1.75 1.75 0 0 1 15 3.48V7c0 1.566-.32 3.182-1.303 4.682-.983 1.498-2.585 2.813-5.032 3.855a1.697 1.697 0 0 1-1.33 0c-2.447-1.042-4.049-2.357-5.032-3.855C1.32 10.182 1 8.566 1 7V3.48a1.75 1.75 0 0 1 1.217-1.667Zm.61 1.429a.25.25 0 0 0-.153 0l-5.25 1.68a.25.25 0 0 0-.174.238V7c0 1.358.275 2.666 1.057 3.86.784 1.194 2.121 2.34 4.366 3.297a.196.196 0 0 0 .154 0c2.245-.956 3.582-2.104 4.366-3.298C13.225 9.666 13.5 8.36 13.5 7V3.48a.251.251 0 0 0-.174-.237l-5.25-1.68ZM8.75 4.75v3a.75.75 0 0 1-1.5 0v-3a.75.75 0 0 1 1.5 0ZM9 10.5a1 1 0 1 1-2 0 1 1 0 0 1 2 0Z"></path></svg></span><span data-component="text" data-content="Security and quality">Security and quality</span></a></li><li class="prc-UnderlineNav-UnderlineNavItem-syRjR"><a data-tab-item="insights" data-turbo-frame="repo-content-turbo-frame" class="prc-components-UnderlineItem-7fP-n" href="/apache/httpcomponents-client/insights" data-discover="true"><span data-component="icon"><svg data-component="Octicon" aria-hidden="true" focusable="false" class="octicon octicon-graph" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" display="inline-block" overflow="visible" style="vertical-align:text-bottom"><path d="M1.5 1.75V13.5h13.75a.75.75 0 0 1 0 1.5H.75a.75.75 0 0 1-.75-.75V1.75a.75.75 0 0 1 1.5 0Zm14.28 2.53-5.25 5.25a.75.75 0 0 1-1.06 0L7 7.06 4.28 9.78a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042l3.25-3.25a.75.75 0 0 1 1.06 0L10 7.94l4.72-4.72a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042Z"></path></svg></span><span data-component="text" data-content="Insights">Insights</span></a></li></ul><div class="prc-UnderlineNav-MoreButtonContainer-Dnrq6"><div class="prc-UnderlineNav-MoreButtonDivider-dN0a-"></div><button data-component="overflow-menu-button" type="button" aria-haspopup="true" aria-expanded="false" tabindex="0" class="prc-Button-ButtonBase-9n-Xk prc-UnderlineNav-MoreButton-Y8soj" data-loading="false" data-size="medium" data-variant="invisible" id="_R_2ktp_"><span data-component="buttonContent" data-align="center" class="prc-Button-ButtonContent-Iohp5"><span data-component="text" class="prc-Button-Label-FWkx3"><span>More<span class="prc-src-InternalVisuallyHidden-2YaI6"> items</span></span></span></span><span data-component="trailingAction" class="prc-Button-Visual-YNt2F prc-Button-VisualWrap-E4cnq"><svg data-component="Octicon" aria-hidden="true" focusable="false" class="octicon octicon-triangle-down" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" display="inline-block" overflow="visible" style="vertical-align:text-bottom"><path d="m4.427 7.427 3.396 3.396a.25.25 0 0 0 .354 0l3.396-3.396A.25.25 0 0 0 11.396 7H4.604a.25.25 0 0 0-.177.427Z"></path></svg></span></button></div></nav><div class="d-none"></div></header></div>
+  <script type="application/json" data-target="react-partial.embeddedData">{"props":{"contextRegion":{"crumbs":[{"crumb_type":"organization","label":"apache","is_root":false,"href":"/apache"},{"crumb_type":"repository","label":"httpcomponents-client","is_root":false,"href":"/apache/httpcomponents-client"}],"localNavigation":[{"id":"code","icon":"code","label":"Code","href":"/apache/httpcomponents-client","selectedLinks":["repo_source","repo_downloads","repo_commits","repo_releases","repo_tags","repo_branches","repo_packages","repo_deployments","repo_attestations"],"popoverTarget":false,"commandId":"repositories:go-to-code","reactNav":{"appTarget":"code-view","anchor":"code-view-repo-link"},"turboNav":{"frame":"repo-content-turbo-frame"}},{"id":"issues","icon":"issue-opened","label":"Issues","href":"/apache/httpcomponents-client/issues","selectedLinks":["repo_issues","repo_labels","repo_milestones"],"count":10,"popoverTarget":false,"commandId":"repositories:go-to-issues","reactNav":{"appTarget":"repo","anchor":null},"turboNav":{"frame":"repo-content-turbo-frame"}},{"id":"pull-requests","icon":"git-pull-request","label":"Pull requests","href":"/apache/httpcomponents-client/pulls","selectedLinks":["repo_pulls","checks"],"count":11,"popoverTarget":false,"commandId":"repositories:go-to-pull-requests","reactNav":{"appTarget":null,"anchor":null},"turboNav":{"frame":"repo-content-turbo-frame"}},{"id":"actions","icon":"play","label":"Actions","href":"/apache/httpcomponents-client/actions","selectedLinks":["repo_actions"],"popoverTarget":false,"commandId":"repositories:go-to-actions","reactNav":{"appTarget":"repo","anchor":null},"turboNav":{"frame":"repo-content-turbo-frame"}},{"id":"security-and-quality","icon":"shield","label":"Security and quality","href":"/apache/httpcomponents-client/security","selectedLinks":["security","overview","alerts","policy","token_scanning","code_scanning"],"count":0,"popoverTarget":false,"commandId":"repositories:go-to-security","reactNav":{"appTarget":null,"anchor":null},"turboNav":{"frame":"repo-content-turbo-frame"}},{"id":"insights","icon":"graph","label":"Insights","href":"/apache/httpcomponents-client/insights","selectedLinks":["repo_graphs","repo_contributors","dependency_graph","dependabot_updates","pulse","people","community"],"popoverTarget":false,"commandId":"repositories:go-to-insights","reactNav":{"appTarget":null,"anchor":null},"turboNav":{"frame":"repo-content-turbo-frame"}}],"localNavigationUpdateChannel":null,"selectedLink":null,"currentPath":"/apache/httpcomponents-client/compare/rel/v5.5.1...rel/v5.5.2"},"owner":null,"headerLogo":{"href":"/","aria-label":"Homepage "},"notifications":{"indicatorMode":"disabled","websocketChannel":null,"fetchIndicatorSrc":"/notifications/indicator","fetchIndicatorEnabled":false},"issues":{"href":"/issues"},"pulls":{"href":"/pulls"},"contributedRepos":{"href":"/repos"},"copilot":{"show":false,"showAgentsButton":false,"showRelaunchAnnouncement":false,"licenseGrantNudge":null,"copilotChatUrl":null,"copilotApiUrl":"https://api.githubcopilot.com"},"search":{"show":true,"showCommandPalette":false,"isSearchPage":false,"isJumpToSearch":false,"searchContext":{"scope":"repo:apache/httpcomponents-client","current_repo_name":"httpcomponents-client","current_repo_nwo":"apache/httpcomponents-client","current_repo_org":"apache","user_id":"apache"}},"commandPalette":null,"enterpriseBar":{"show":false},"globalTransactionalMessage":[],"ipmNudgeDelivery":null,"payloadsUrl":"/_global-navigation/payloads.json?can_toggle_site_admin_and_employee_status=0\u0026is_admin_mode_on=0\u0026is_ui_opted_out=0\u0026show_ui_opt_out=0\u0026v=9","contextRegionUrl":null}}</script>
+  <div data-target="react-partial.reactRoot"><header aria-label="Global navigation menu" data-telemetry-action="global.header.region" data-component="Stack" class="GlobalNav appHeader__6OmbvL prc-Stack-Stack-UQ9k6" data-gap="none" data-direction="vertical" data-align="stretch" data-wrap="nowrap" data-justify="start" data-padding="none"><div data-component="Stack" class="prc-Stack-Stack-UQ9k6" data-direction="horizontal" data-align="center" data-wrap="nowrap" data-justify="center" data-padding="none"><div data-testid="top-nav-center" data-component="Stack" class="center__f1ujjY withLocalNavigation__FzpnU6 loggedOut__--dPuC prc-Stack-Stack-UQ9k6" data-gap="condensed" data-direction="horizontal" data-align="stretch" data-wrap="nowrap" data-justify="start" data-padding="normal"><span hidden="" data-crumbs-take-phone-room=""></span><nav class="contextRegion__Wb1-GR prc-Breadcrumbs-BreadcrumbsBase-3Gb-B" aria-label="Breadcrumbs" data-overflow="menu" data-variant="normal" data-component="Breadcrumbs"><ol class="prc-Breadcrumbs-BreadcrumbsList-BKjpe"><li class="prc-Breadcrumbs-ItemWrapper-k0NLn" data-index="0"><a class="contextCrumb__Q8nET8 prc-Breadcrumbs-Item-jcraJ" data-component="Breadcrumbs.Item" href="/apache" data-discover="true"><span class="">apache</span></a></li><li class="prc-Breadcrumbs-ItemWrapper-k0NLn" data-index="1"><a class="contextCrumb__Q8nET8 prc-Breadcrumbs-Item-jcraJ" data-component="Breadcrumbs.Item" href="/apache/httpcomponents-client" data-discover="true"><span class="contextCrumbLast__l2P28s">httpcomponents-client</span></a></li></ol></nav></div><div data-testid="top-nav-right" data-component="Stack" class="right__5m36ST withLocalNavigation__FzpnU6 rightWithResponsiveCreateButton__JePGAt prc-Stack-Stack-UQ9k6" data-gap="condensed" data-direction="horizontal" data-align="center" data-wrap="nowrap" data-justify="start" data-padding="normal"></div></div><h2 class="prc-src-InternalVisuallyHidden-2YaI6">Repository navigation</h2><nav class="prc-components-UnderlineWrapper-eT-Yj prc-UnderlineNav-UnderlineWrapper-GWONT LocalNavigation__QHRW7C" aria-label="Repository" data-variant="inset" data-overflow-mode="wrap" data-hide-icons-breakpoint="medium"><ul class="prc-UnderlineNav-ItemsList-oj8gN prc-components-UnderlineItemList-xKlKC" role="list"><li role="presentation" aria-hidden="true" class="prc-UnderlineNav-WrapSpacer--aLgz"></li><li class="prc-UnderlineNav-UnderlineNavItem-syRjR"><a aria-current="page" data-tab-item="code" data-react-nav="code-view" data-react-nav-anchor="code-view-repo-link" data-turbo-frame="repo-content-turbo-frame" class="prc-components-UnderlineItem-7fP-n" href="/apache/httpcomponents-client" data-discover="true"><span data-component="icon"><svg data-component="Octicon" aria-hidden="true" focusable="false" class="octicon octicon-code" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" display="inline-block" overflow="visible" style="vertical-align:text-bottom"><path d="m11.28 3.22 4.25 4.25a.75.75 0 0 1 0 1.06l-4.25 4.25a.749.749 0 0 1-1.275-.326.749.749 0 0 1 .215-.734L13.94 8l-3.72-3.72a.749.749 0 0 1 .326-1.275.749.749 0 0 1 .734.215Zm-6.56 0a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042L2.06 8l3.72 3.72a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215L.47 8.53a.75.75 0 0 1 0-1.06Z"></path></svg></span><span data-component="text" data-content="Code">Code</span></a></li><li class="prc-UnderlineNav-UnderlineNavItem-syRjR"><a data-tab-item="issues" data-react-nav="repo" data-turbo-frame="repo-content-turbo-frame" class="prc-components-UnderlineItem-7fP-n" href="/apache/httpcomponents-client/issues" data-discover="true"><span data-component="icon"><svg data-component="Octicon" aria-hidden="true" focusable="false" class="octicon octicon-issue-opened" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" display="inline-block" overflow="visible" style="vertical-align:text-bottom"><path d="M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z"></path><path d="M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z"></path></svg></span><span data-component="text" data-content="Issues">Issues</span><span data-component="counter"><span aria-hidden="true" data-variant="secondary" data-component="CounterLabel" class="prc-CounterLabel-CounterLabel-X-kRU">10</span><span class="prc-VisuallyHidden-VisuallyHidden-Q0qSB"> (<!-- -->10<!-- -->)</span></span></a></li><li class="prc-UnderlineNav-UnderlineNavItem-syRjR"><a data-tab-item="pull-requests" data-turbo-frame="repo-content-turbo-frame" class="prc-components-UnderlineItem-7fP-n" href="/apache/httpcomponents-client/pulls" data-discover="true"><span data-component="icon"><svg data-component="Octicon" aria-hidden="true" focusable="false" class="octicon octicon-git-pull-request" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" display="inline-block" overflow="visible" style="vertical-align:text-bottom"><path d="M1.5 3.25a2.25 2.25 0 1 1 3 2.122v5.256a2.251 2.251 0 1 1-1.5 0V5.372A2.25 2.25 0 0 1 1.5 3.25Zm5.677-.177L9.573.677A.25.25 0 0 1 10 .854V2.5h1A2.5 2.5 0 0 1 13.5 5v5.628a2.251 2.251 0 1 1-1.5 0V5a1 1 0 0 0-1-1h-1v1.646a.25.25 0 0 1-.427.177L7.177 3.427a.25.25 0 0 1 0-.354ZM3.75 2.5a.75.75 0 1 0 0 1.5.75.75 0 0 0 0-1.5Zm0 9.5a.75.75 0 1 0 0 1.5.75.75 0 0 0 0-1.5Zm8.25.75a.75.75 0 1 0 1.5 0 .75.75 0 0 0-1.5 0Z"></path></svg></span><span data-component="text" data-content="Pull requests">Pull requests</span><span data-component="counter"><span aria-hidden="true" data-variant="secondary" data-component="CounterLabel" class="prc-CounterLabel-CounterLabel-X-kRU">11</span><span class="prc-VisuallyHidden-VisuallyHidden-Q0qSB"> (<!-- -->11<!-- -->)</span></span></a></li><li class="prc-UnderlineNav-UnderlineNavItem-syRjR"><a data-tab-item="actions" data-react-nav="repo" data-turbo-frame="repo-content-turbo-frame" class="prc-components-UnderlineItem-7fP-n" href="/apache/httpcomponents-client/actions" data-discover="true"><span data-component="icon"><svg data-component="Octicon" aria-hidden="true" focusable="false" class="octicon octicon-play" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" display="inline-block" overflow="visible" style="vertical-align:text-bottom"><path d="M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Zm4.879-2.773 4.264 2.559a.25.25 0 0 1 0 .428l-4.264 2.559A.25.25 0 0 1 6 10.559V5.442a.25.25 0 0 1 .379-.215Z"></path></svg></span><span data-component="text" data-content="Actions">Actions</span></a></li><li class="prc-UnderlineNav-UnderlineNavItem-syRjR"><a data-tab-item="security-and-quality" data-turbo-frame="repo-content-turbo-frame" class="prc-components-UnderlineItem-7fP-n" href="/apache/httpcomponents-client/security" data-discover="true"><span data-component="icon"><svg data-component="Octicon" aria-hidden="true" focusable="false" class="octicon octicon-shield" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" display="inline-block" overflow="visible" style="vertical-align:text-bottom"><path d="M7.467.133a1.748 1.748 0 0 1 1.066 0l5.25 1.68A1.75 1.75 0 0 1 15 3.48V7c0 1.566-.32 3.182-1.303 4.682-.983 1.498-2.585 2.813-5.032 3.855a1.697 1.697 0 0 1-1.33 0c-2.447-1.042-4.049-2.357-5.032-3.855C1.32 10.182 1 8.566 1 7V3.48a1.75 1.75 0 0 1 1.217-1.667Zm.61 1.429a.25.25 0 0 0-.153 0l-5.25 1.68a.25.25 0 0 0-.174.238V7c0 1.358.275 2.666 1.057 3.86.784 1.194 2.121 2.34 4.366 3.297a.196.196 0 0 0 .154 0c2.245-.956 3.582-2.104 4.366-3.298C13.225 9.666 13.5 8.36 13.5 7V3.48a.251.251 0 0 0-.174-.237l-5.25-1.68ZM8.75 4.75v3a.75.75 0 0 1-1.5 0v-3a.75.75 0 0 1 1.5 0ZM9 10.5a1 1 0 1 1-2 0 1 1 0 0 1 2 0Z"></path></svg></span><span data-component="text" data-content="Security and quality">Security and quality</span></a></li><li class="prc-UnderlineNav-UnderlineNavItem-syRjR"><a data-tab-item="insights" data-turbo-frame="repo-content-turbo-frame" class="prc-components-UnderlineItem-7fP-n" href="/apache/httpcomponents-client/insights" data-discover="true"><span data-component="icon"><svg data-component="Octicon" aria-hidden="true" focusable="false" class="octicon octicon-graph" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" display="inline-block" overflow="visible" style="vertical-align:text-bottom"><path d="M1.5 1.75V13.5h13.75a.75.75 0 0 1 0 1.5H.75a.75.75 0 0 1-.75-.75V1.75a.75.75 0 0 1 1.5 0Zm14.28 2.53-5.25 5.25a.75.75 0 0 1-1.06 0L7 7.06 4.28 9.78a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042l3.25-3.25a.75.75 0 0 1 1.06 0L10 7.94l4.72-4.72a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042Z"></path></svg></span><span data-component="text" data-content="Insights">Insights</span></a></li></ul><div class="prc-UnderlineNav-MoreButtonContainer-Dnrq6"><div class="prc-UnderlineNav-MoreButtonDivider-dN0a-"></div><button data-component="overflow-menu-button" type="button" aria-haspopup="true" aria-expanded="false" tabindex="0" class="prc-Button-ButtonBase-9n-Xk prc-UnderlineNav-MoreButton-Y8soj" data-loading="false" data-size="medium" data-variant="invisible" id="_R_2ktp_"><span data-component="buttonContent" data-align="center" class="prc-Button-ButtonContent-Iohp5"><span data-component="text" class="prc-Button-Label-FWkx3"><span>More<span class="prc-src-InternalVisuallyHidden-2YaI6"> items</span></span></span></span><span data-component="trailingAction" class="prc-Button-Visual-YNt2F prc-Button-VisualWrap-E4cnq"><svg data-component="Octicon" aria-hidden="true" focusable="false" class="octicon octicon-triangle-down" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" display="inline-block" overflow="visible" style="vertical-align:text-bottom"><path d="m4.427 7.427 3.396 3.396a.25.25 0 0 0 .354 0l3.396-3.396A.25.25 0 0 0 11.396 7H4.604a.25.25 0 0 0-.177.427Z"></path></svg></span></button></div></nav><div class="d-none"></div></header></div>
 </react-partial>
 
 
@@ -431,7 +431,7 @@
 </summary>
 
   <details-menu class="select-menu-modal position-absolute" style="z-index: 99;" data-pjax src="/apache/httpcomponents-client/compare/repository-list?range=rel%2Fv5.5.1...rel%2Fv5.5.2&amp;repository=httpcomponents-client&amp;selected=apache%2Fhttpcomponents-client&amp;type=base&amp;user_id=apache" preload>
-    <include-fragment data-nonce="v2:031f30ff-cdd2-c0b7-a796-e4e110daa96a" data-view-component="true">
+    <include-fragment data-nonce="v2:8feb8f91-3c72-14a7-774c-e738d1b778c8" data-view-component="true">
   
       <div class="select-menu-blankslate select-menu-error" style="text-wrap: balance;">
         Failed to load repositories. Confirm that selected base ref is valid, then try again.
@@ -639,7 +639,7 @@
 </summary>
 
   <details-menu class="select-menu-modal position-absolute" style="z-index: 99;" data-pjax src="/apache/httpcomponents-client/compare/repository-list?range=rel%2Fv5.5.1...rel%2Fv5.5.2&amp;repository=httpcomponents-client&amp;selected=apache%2Fhttpcomponents-client&amp;type=head&amp;user_id=apache" preload>
-    <include-fragment data-nonce="v2:031f30ff-cdd2-c0b7-a796-e4e110daa96a" data-view-component="true">
+    <include-fragment data-nonce="v2:8feb8f91-3c72-14a7-774c-e738d1b778c8" data-view-component="true">
   
       <div class="select-menu-blankslate select-menu-error" style="text-wrap: balance;">
         Failed to load repositories. Confirm that selected head ref is valid, then try again.
@@ -873,7 +873,7 @@
   <div data-view-component="true" class="TimelineItem-body">      <h3 class="f5 text-normal color-fg-muted" >Commits on Sep 27, 2025</h3>
         <ol class="tmp-mt-3 list-style-none Box Box--condensed tmp-ml-n6 tmp-ml-sm-0 position-relative" >
             <li class="Box-row Box-row--focus-gray mt-0 d-flex js-commits-list-item js-navigation-item"
-    data-channel="eyJjIjoicmVwbzoyMDY0MDI6Y29tbWl0Ojg0NGYxNTZhODBhZDkxNGY1YWVjNWEwMGRiNjc3YjZmNTY1ZWEwZTYiLCJ0IjoxNzk4MTk0NDEwfQ==--61e091795af49cfcc294485e20f1b1b62eeb0c552245563b40376413315aaa8c"
+    data-channel="eyJjIjoicmVwbzoyMDY0MDI6Y29tbWl0Ojg0NGYxNTZhODBhZDkxNGY1YWVjNWEwMGRiNjc3YjZmNTY1ZWEwZTYiLCJ0IjoxNzk4MzY2NDc3fQ==--4eb3b569846b8fff3909d3000efc908b85ae7b687880058158b6fdc29975eb70"
     data-url="/apache/httpcomponents-client/commits/844f156a80ad914f5aec5a00db677b6f565ea0e6/commits_list_item"
     
     
@@ -920,22 +920,22 @@
 
     <action-menu data-select-variant="none" data-view-component="true" class="d-flex d-sm-none">
   <focus-group direction="vertical" mnemonics retain>
-    <button id="action-menu-e44c1d2f-0645-4db4-9b9a-b7b083254e7e-button" popovertarget="action-menu-e44c1d2f-0645-4db4-9b9a-b7b083254e7e-overlay" aria-controls="action-menu-e44c1d2f-0645-4db4-9b9a-b7b083254e7e-list" aria-haspopup="true" aria-labelledby="tooltip-95dc8149-2125-41df-896a-c53bbeffaeac" type="button" data-view-component="true" class="Button Button--iconOnly Button--invisible Button--small">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-kebab-horizontal Button-visual">
+    <button id="action-menu-ea8117ae-d8f1-4106-afd8-fef1ee81ba92-button" popovertarget="action-menu-ea8117ae-d8f1-4106-afd8-fef1ee81ba92-overlay" aria-controls="action-menu-ea8117ae-d8f1-4106-afd8-fef1ee81ba92-list" aria-haspopup="true" aria-labelledby="tooltip-4f4f294e-2295-4f09-9c90-c9953670fd8e" type="button" data-view-component="true" class="Button Button--iconOnly Button--invisible Button--small">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-kebab-horizontal Button-visual">
     <path d="M8 9a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3ZM1.5 9a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Zm13 0a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z"></path>
 </svg>
-</button><tool-tip id="tooltip-95dc8149-2125-41df-896a-c53bbeffaeac" for="action-menu-e44c1d2f-0645-4db4-9b9a-b7b083254e7e-button" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Configuration menu</tool-tip>
+</button><tool-tip id="tooltip-4f4f294e-2295-4f09-9c90-c9953670fd8e" for="action-menu-ea8117ae-d8f1-4106-afd8-fef1ee81ba92-button" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Configuration menu</tool-tip>
 
 
-<anchored-position data-target="action-menu.overlay" id="action-menu-e44c1d2f-0645-4db4-9b9a-b7b083254e7e-overlay" anchor="action-menu-e44c1d2f-0645-4db4-9b9a-b7b083254e7e-button" align="start" side="outside-bottom" anchor-offset="normal" popover="auto" data-view-component="true">
+<anchored-position data-target="action-menu.overlay" id="action-menu-ea8117ae-d8f1-4106-afd8-fef1ee81ba92-overlay" anchor="action-menu-ea8117ae-d8f1-4106-afd8-fef1ee81ba92-button" align="start" side="outside-bottom" anchor-offset="normal" popover="auto" data-view-component="true">
   <div data-view-component="true" class="Overlay Overlay--size-auto">
     
       <div data-view-component="true" class="Overlay-body Overlay-body--paddingNone">          <action-list>
   <div data-view-component="true">
-    <ul aria-labelledby="action-menu-e44c1d2f-0645-4db4-9b9a-b7b083254e7e-button" id="action-menu-e44c1d2f-0645-4db4-9b9a-b7b083254e7e-list" role="menu" data-view-component="true" class="ActionListWrap--inset ActionListWrap">
+    <ul aria-labelledby="action-menu-ea8117ae-d8f1-4106-afd8-fef1ee81ba92-button" id="action-menu-ea8117ae-d8f1-4106-afd8-fef1ee81ba92-list" role="menu" data-view-component="true" class="ActionListWrap--inset ActionListWrap">
                 <li data-targets="action-list.items" role="none" data-view-component="true" class="ActionListItem">
     
     
-    <a tabindex="-1" id="item-b9e15d88-7674-4222-91cd-c6bb7404a77a" href="/apache/httpcomponents-client/commit/844f156a80ad914f5aec5a00db677b6f565ea0e6" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
+    <a tabindex="-1" id="item-a08a756e-ae35-4ed5-ba65-efd2de3a1ede" href="/apache/httpcomponents-client/commit/844f156a80ad914f5aec5a00db677b6f565ea0e6" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
         <span class="ActionListItem-visual ActionListItem-visual--leading">
           <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-git-commit">
     <path d="M11.93 8.5a4.002 4.002 0 0 1-7.86 0H.75a.75.75 0 0 1 0-1.5h3.32a4.002 4.002 0 0 1 7.86 0h3.32a.75.75 0 0 1 0 1.5Zm-1.43-.75a2.5 2.5 0 1 0-5 0 2.5 2.5 0 0 0 5 0Z"></path>
@@ -951,7 +951,7 @@
                 <li data-targets="action-list.items" role="none" data-view-component="true" class="ActionListItem">
     
     
-    <clipboard-copy value="844f156a80ad914f5aec5a00db677b6f565ea0e6" tabindex="-1" id="item-0f44697f-8cae-4881-9157-b6cc1bbcbb79" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
+    <clipboard-copy value="844f156a80ad914f5aec5a00db677b6f565ea0e6" tabindex="-1" id="item-62d1637c-4124-4ded-bc52-9452786de2e2" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
         <span class="ActionListItem-visual ActionListItem-visual--leading">
           <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-copy">
     <path d="M0 6.75C0 5.784.784 5 1.75 5h1.5a.75.75 0 0 1 0 1.5h-1.5a.25.25 0 0 0-.25.25v7.5c0 .138.112.25.25.25h7.5a.25.25 0 0 0 .25-.25v-1.5a.75.75 0 0 1 1.5 0v1.5A1.75 1.75 0 0 1 9.25 16h-7.5A1.75 1.75 0 0 1 0 14.25Z"></path><path d="M5 1.75C5 .784 5.784 0 6.75 0h7.5C15.216 0 16 .784 16 1.75v7.5A1.75 1.75 0 0 1 14.25 11h-7.5A1.75 1.75 0 0 1 5 9.25Zm1.75-.25a.25.25 0 0 0-.25.25v7.5c0 .138.112.25.25.25h7.5a.25.25 0 0 0 .25-.25v-7.5a.25.25 0 0 0-.25-.25Z"></path>
@@ -967,7 +967,7 @@
                 <li data-targets="action-list.items" role="none" data-view-component="true" class="ActionListItem">
     
     
-    <a tabindex="-1" id="item-999f8305-5584-4b23-94bb-642c9d05953c" href="/apache/httpcomponents-client/tree/844f156a80ad914f5aec5a00db677b6f565ea0e6" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
+    <a tabindex="-1" id="item-4e218ccc-e3bd-4147-a13c-804e5f304331" href="/apache/httpcomponents-client/tree/844f156a80ad914f5aec5a00db677b6f565ea0e6" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
         <span class="ActionListItem-visual ActionListItem-visual--leading">
           <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-code">
     <path d="m11.28 3.22 4.25 4.25a.75.75 0 0 1 0 1.06l-4.25 4.25a.749.749 0 0 1-1.275-.326.749.749 0 0 1 .215-.734L13.94 8l-3.72-3.72a.749.749 0 0 1 .326-1.275.749.749 0 0 1 .734.215Zm-6.56 0a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042L2.06 8l3.72 3.72a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215L.47 8.53a.75.75 0 0 1 0-1.06Z"></path>
@@ -999,23 +999,23 @@
     <path d="M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z"></path>
 </svg>
 </clipboard-copy>  <div aria-live="polite" aria-atomic="true" class="sr-only" data-clipboard-copy-feedback></div>
-</span><tool-tip id="tooltip-83aa6b21-9d21-4070-866f-cfaaa272dce8" for="copy-commit-844f156a80ad914f5aec5a00db677b6f565ea0e6" popover="manual" data-direction="s" data-type="description" data-view-component="true" class="sr-only position-absolute">Copy the full SHA</tool-tip>
+</span><tool-tip id="tooltip-ffae0ca2-7fcc-450e-a2db-59d7c9f07ce2" for="copy-commit-844f156a80ad914f5aec5a00db677b6f565ea0e6" popover="manual" data-direction="s" data-type="description" data-view-component="true" class="sr-only position-absolute">Copy the full SHA</tool-tip>
 
     </div>
     <div>
       <a id="commit-details-844f156a80ad914f5aec5a00db677b6f565ea0e6" href="/apache/httpcomponents-client/commit/844f156a80ad914f5aec5a00db677b6f565ea0e6" data-view-component="true" class="Button--secondary Button--small Button text-mono f6">  <span class="Button-content">
     <span class="Button-label">844f156</span>
   </span>
-</a><tool-tip id="tooltip-f738667c-316b-4288-afbe-1daffa338ab3" for="commit-details-844f156a80ad914f5aec5a00db677b6f565ea0e6" popover="manual" data-direction="s" data-type="description" data-view-component="true" class="sr-only position-absolute">View commit details</tool-tip>
+</a><tool-tip id="tooltip-72ec7de5-06f6-4c4f-892c-6d993ba279a3" for="commit-details-844f156a80ad914f5aec5a00db677b6f565ea0e6" popover="manual" data-direction="s" data-type="description" data-view-component="true" class="sr-only position-absolute">View commit details</tool-tip>
 
     </div>
 </div>
     <div data-view-component="true" class="ButtonGroup d-none d-sm-flex">
     <div>
-      <a id="history-link-844f156a80ad914f5aec5a00db677b6f565ea0e6" href="/apache/httpcomponents-client/tree/844f156a80ad914f5aec5a00db677b6f565ea0e6" aria-labelledby="tooltip-16532f22-bca2-4ee3-bf39-7f09b6cd45d9" data-view-component="true" class="Button Button--iconOnly Button--secondary Button--small">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-code Button-visual">
+      <a id="history-link-844f156a80ad914f5aec5a00db677b6f565ea0e6" href="/apache/httpcomponents-client/tree/844f156a80ad914f5aec5a00db677b6f565ea0e6" aria-labelledby="tooltip-713e388a-4554-4665-854b-2e9ed7cc46cd" data-view-component="true" class="Button Button--iconOnly Button--secondary Button--small">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-code Button-visual">
     <path d="m11.28 3.22 4.25 4.25a.75.75 0 0 1 0 1.06l-4.25 4.25a.749.749 0 0 1-1.275-.326.749.749 0 0 1 .215-.734L13.94 8l-3.72-3.72a.749.749 0 0 1 .326-1.275.749.749 0 0 1 .734.215Zm-6.56 0a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042L2.06 8l3.72 3.72a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215L.47 8.53a.75.75 0 0 1 0-1.06Z"></path>
 </svg>
-</a><tool-tip id="tooltip-16532f22-bca2-4ee3-bf39-7f09b6cd45d9" for="history-link-844f156a80ad914f5aec5a00db677b6f565ea0e6" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Browse the repository at this point in the history</tool-tip>
+</a><tool-tip id="tooltip-713e388a-4554-4665-854b-2e9ed7cc46cd" for="history-link-844f156a80ad914f5aec5a00db677b6f565ea0e6" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Browse the repository at this point in the history</tool-tip>
 
     </div>
 </div>  </div>
@@ -1031,7 +1031,7 @@
   <div data-view-component="true" class="TimelineItem-body">      <h3 class="f5 text-normal color-fg-muted" >Commits on Oct 21, 2025</h3>
         <ol class="tmp-mt-3 list-style-none Box Box--condensed tmp-ml-n6 tmp-ml-sm-0 position-relative" >
             <li class="Box-row Box-row--focus-gray mt-0 d-flex js-commits-list-item js-navigation-item"
-    data-channel="eyJjIjoicmVwbzoyMDY0MDI6Y29tbWl0OmViMmE4MzFjZWI5ODk5MzBmOTg0YTljMjJiM2NlNWVhNzkyZWJlNWIiLCJ0IjoxNzk4MTk0NDEwfQ==--8dd107a2b832540a00e2f80a95dd0d71dea37d283eeb12dd1cd946ef8f304dd9"
+    data-channel="eyJjIjoicmVwbzoyMDY0MDI6Y29tbWl0OmViMmE4MzFjZWI5ODk5MzBmOTg0YTljMjJiM2NlNWVhNzkyZWJlNWIiLCJ0IjoxNzk4MzY2NDc3fQ==--4612b4370ee4b1bca65be173f0a2014ad5adf6a39c9a9ee51aee6fdb644aada6"
     data-url="/apache/httpcomponents-client/commits/eb2a831ceb989930f984a9c22b3ce5ea792ebe5b/commits_list_item"
     
     
@@ -1086,22 +1086,22 @@
 
     <action-menu data-select-variant="none" data-view-component="true" class="d-flex d-sm-none">
   <focus-group direction="vertical" mnemonics retain>
-    <button id="action-menu-5fc76bd1-8a33-42b3-af18-77c1375f70af-button" popovertarget="action-menu-5fc76bd1-8a33-42b3-af18-77c1375f70af-overlay" aria-controls="action-menu-5fc76bd1-8a33-42b3-af18-77c1375f70af-list" aria-haspopup="true" aria-labelledby="tooltip-5187a282-8c2a-4b16-a3bf-245480d16966" type="button" data-view-component="true" class="Button Button--iconOnly Button--invisible Button--small">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-kebab-horizontal Button-visual">
+    <button id="action-menu-680f135d-c176-4abe-9222-3c7cecc47409-button" popovertarget="action-menu-680f135d-c176-4abe-9222-3c7cecc47409-overlay" aria-controls="action-menu-680f135d-c176-4abe-9222-3c7cecc47409-list" aria-haspopup="true" aria-labelledby="tooltip-2c2f9be2-ee63-4a9a-b3e9-b060bdcc02a6" type="button" data-view-component="true" class="Button Button--iconOnly Button--invisible Button--small">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-kebab-horizontal Button-visual">
     <path d="M8 9a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3ZM1.5 9a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Zm13 0a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z"></path>
 </svg>
-</button><tool-tip id="tooltip-5187a282-8c2a-4b16-a3bf-245480d16966" for="action-menu-5fc76bd1-8a33-42b3-af18-77c1375f70af-button" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Configuration menu</tool-tip>
+</button><tool-tip id="tooltip-2c2f9be2-ee63-4a9a-b3e9-b060bdcc02a6" for="action-menu-680f135d-c176-4abe-9222-3c7cecc47409-button" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Configuration menu</tool-tip>
 
 
-<anchored-position data-target="action-menu.overlay" id="action-menu-5fc76bd1-8a33-42b3-af18-77c1375f70af-overlay" anchor="action-menu-5fc76bd1-8a33-42b3-af18-77c1375f70af-button" align="start" side="outside-bottom" anchor-offset="normal" popover="auto" data-view-component="true">
+<anchored-position data-target="action-menu.overlay" id="action-menu-680f135d-c176-4abe-9222-3c7cecc47409-overlay" anchor="action-menu-680f135d-c176-4abe-9222-3c7cecc47409-button" align="start" side="outside-bottom" anchor-offset="normal" popover="auto" data-view-component="true">
   <div data-view-component="true" class="Overlay Overlay--size-auto">
     
       <div data-view-component="true" class="Overlay-body Overlay-body--paddingNone">          <action-list>
   <div data-view-component="true">
-    <ul aria-labelledby="action-menu-5fc76bd1-8a33-42b3-af18-77c1375f70af-button" id="action-menu-5fc76bd1-8a33-42b3-af18-77c1375f70af-list" role="menu" data-view-component="true" class="ActionListWrap--inset ActionListWrap">
+    <ul aria-labelledby="action-menu-680f135d-c176-4abe-9222-3c7cecc47409-button" id="action-menu-680f135d-c176-4abe-9222-3c7cecc47409-list" role="menu" data-view-component="true" class="ActionListWrap--inset ActionListWrap">
                 <li data-targets="action-list.items" role="none" data-view-component="true" class="ActionListItem">
     
     
-    <a tabindex="-1" id="item-8d8334de-a677-4b3f-aa24-0eacbbbae203" href="/apache/httpcomponents-client/commit/eb2a831ceb989930f984a9c22b3ce5ea792ebe5b" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
+    <a tabindex="-1" id="item-5f5a07ae-b7c1-42c6-930a-e8e681fe1298" href="/apache/httpcomponents-client/commit/eb2a831ceb989930f984a9c22b3ce5ea792ebe5b" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
         <span class="ActionListItem-visual ActionListItem-visual--leading">
           <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-git-commit">
     <path d="M11.93 8.5a4.002 4.002 0 0 1-7.86 0H.75a.75.75 0 0 1 0-1.5h3.32a4.002 4.002 0 0 1 7.86 0h3.32a.75.75 0 0 1 0 1.5Zm-1.43-.75a2.5 2.5 0 1 0-5 0 2.5 2.5 0 0 0 5 0Z"></path>
@@ -1117,7 +1117,7 @@
                 <li data-targets="action-list.items" role="none" data-view-component="true" class="ActionListItem">
     
     
-    <clipboard-copy value="eb2a831ceb989930f984a9c22b3ce5ea792ebe5b" tabindex="-1" id="item-b773def3-2178-4e15-9c34-9acd0e198554" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
+    <clipboard-copy value="eb2a831ceb989930f984a9c22b3ce5ea792ebe5b" tabindex="-1" id="item-fe7262f2-1b6d-4f22-ae6e-8b218a552a9b" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
         <span class="ActionListItem-visual ActionListItem-visual--leading">
           <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-copy">
     <path d="M0 6.75C0 5.784.784 5 1.75 5h1.5a.75.75 0 0 1 0 1.5h-1.5a.25.25 0 0 0-.25.25v7.5c0 .138.112.25.25.25h7.5a.25.25 0 0 0 .25-.25v-1.5a.75.75 0 0 1 1.5 0v1.5A1.75 1.75 0 0 1 9.25 16h-7.5A1.75 1.75 0 0 1 0 14.25Z"></path><path d="M5 1.75C5 .784 5.784 0 6.75 0h7.5C15.216 0 16 .784 16 1.75v7.5A1.75 1.75 0 0 1 14.25 11h-7.5A1.75 1.75 0 0 1 5 9.25Zm1.75-.25a.25.25 0 0 0-.25.25v7.5c0 .138.112.25.25.25h7.5a.25.25 0 0 0 .25-.25v-7.5a.25.25 0 0 0-.25-.25Z"></path>
@@ -1133,7 +1133,7 @@
                 <li data-targets="action-list.items" role="none" data-view-component="true" class="ActionListItem">
     
     
-    <a tabindex="-1" id="item-c809ef3d-f922-4109-bb22-bb7c6faaedcc" href="/apache/httpcomponents-client/tree/eb2a831ceb989930f984a9c22b3ce5ea792ebe5b" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
+    <a tabindex="-1" id="item-d50eadb8-fd19-4632-a4d5-b16b822bba69" href="/apache/httpcomponents-client/tree/eb2a831ceb989930f984a9c22b3ce5ea792ebe5b" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
         <span class="ActionListItem-visual ActionListItem-visual--leading">
           <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-code">
     <path d="m11.28 3.22 4.25 4.25a.75.75 0 0 1 0 1.06l-4.25 4.25a.749.749 0 0 1-1.275-.326.749.749 0 0 1 .215-.734L13.94 8l-3.72-3.72a.749.749 0 0 1 .326-1.275.749.749 0 0 1 .734.215Zm-6.56 0a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042L2.06 8l3.72 3.72a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215L.47 8.53a.75.75 0 0 1 0-1.06Z"></path>
@@ -1165,23 +1165,23 @@
     <path d="M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z"></path>
 </svg>
 </clipboard-copy>  <div aria-live="polite" aria-atomic="true" class="sr-only" data-clipboard-copy-feedback></div>
-</span><tool-tip id="tooltip-a201d473-ac67-442b-adaa-7d3e6f036bfd" for="copy-commit-eb2a831ceb989930f984a9c22b3ce5ea792ebe5b" popover="manual" data-direction="s" data-type="description" data-view-component="true" class="sr-only position-absolute">Copy the full SHA</tool-tip>
+</span><tool-tip id="tooltip-b2d74ee4-58bd-484b-9a60-8efe58eeb0df" for="copy-commit-eb2a831ceb989930f984a9c22b3ce5ea792ebe5b" popover="manual" data-direction="s" data-type="description" data-view-component="true" class="sr-only position-absolute">Copy the full SHA</tool-tip>
 
     </div>
     <div>
       <a id="commit-details-eb2a831ceb989930f984a9c22b3ce5ea792ebe5b" href="/apache/httpcomponents-client/commit/eb2a831ceb989930f984a9c22b3ce5ea792ebe5b" data-view-component="true" class="Button--secondary Button--small Button text-mono f6">  <span class="Button-content">
     <span class="Button-label">eb2a831</span>
   </span>
-</a><tool-tip id="tooltip-2ba51b5f-1f22-4964-832a-d065d3a29cb9" for="commit-details-eb2a831ceb989930f984a9c22b3ce5ea792ebe5b" popover="manual" data-direction="s" data-type="description" data-view-component="true" class="sr-only position-absolute">View commit details</tool-tip>
+</a><tool-tip id="tooltip-b0c48734-b5ec-4431-b137-0b950781253f" for="commit-details-eb2a831ceb989930f984a9c22b3ce5ea792ebe5b" popover="manual" data-direction="s" data-type="description" data-view-component="true" class="sr-only position-absolute">View commit details</tool-tip>
 
     </div>
 </div>
     <div data-view-component="true" class="ButtonGroup d-none d-sm-flex">
     <div>
-      <a id="history-link-eb2a831ceb989930f984a9c22b3ce5ea792ebe5b" href="/apache/httpcomponents-client/tree/eb2a831ceb989930f984a9c22b3ce5ea792ebe5b" aria-labelledby="tooltip-ca0f43d7-aea0-426d-8179-6706103c27f5" data-view-component="true" class="Button Button--iconOnly Button--secondary Button--small">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-code Button-visual">
+      <a id="history-link-eb2a831ceb989930f984a9c22b3ce5ea792ebe5b" href="/apache/httpcomponents-client/tree/eb2a831ceb989930f984a9c22b3ce5ea792ebe5b" aria-labelledby="tooltip-c5bda026-fbf4-43bd-865c-6a869abdde73" data-view-component="true" class="Button Button--iconOnly Button--secondary Button--small">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-code Button-visual">
     <path d="m11.28 3.22 4.25 4.25a.75.75 0 0 1 0 1.06l-4.25 4.25a.749.749 0 0 1-1.275-.326.749.749 0 0 1 .215-.734L13.94 8l-3.72-3.72a.749.749 0 0 1 .326-1.275.749.749 0 0 1 .734.215Zm-6.56 0a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042L2.06 8l3.72 3.72a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215L.47 8.53a.75.75 0 0 1 0-1.06Z"></path>
 </svg>
-</a><tool-tip id="tooltip-ca0f43d7-aea0-426d-8179-6706103c27f5" for="history-link-eb2a831ceb989930f984a9c22b3ce5ea792ebe5b" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Browse the repository at this point in the history</tool-tip>
+</a><tool-tip id="tooltip-c5bda026-fbf4-43bd-865c-6a869abdde73" for="history-link-eb2a831ceb989930f984a9c22b3ce5ea792ebe5b" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Browse the repository at this point in the history</tool-tip>
 
     </div>
 </div>  </div>
@@ -1197,7 +1197,7 @@
   <div data-view-component="true" class="TimelineItem-body">      <h3 class="f5 text-normal color-fg-muted" >Commits on Dec 14, 2025</h3>
         <ol class="tmp-mt-3 list-style-none Box Box--condensed tmp-ml-n6 tmp-ml-sm-0 position-relative" >
             <li class="Box-row Box-row--focus-gray mt-0 d-flex js-commits-list-item js-navigation-item"
-    data-channel="eyJjIjoicmVwbzoyMDY0MDI6Y29tbWl0OjljODNhOGU0M2ZiODI0NjczNTFhNmQxNmIxYWU3OGUwZjYzMjA4NzMiLCJ0IjoxNzk4MTk0NDEwfQ==--f19a0737b5d3c5d8ee0f0c1c58914ab567dad9f6b06dc3afc54918bb9d3c4c7d"
+    data-channel="eyJjIjoicmVwbzoyMDY0MDI6Y29tbWl0OjljODNhOGU0M2ZiODI0NjczNTFhNmQxNmIxYWU3OGUwZjYzMjA4NzMiLCJ0IjoxNzk4MzY2NDc3fQ==--aee1c841895ce947470c10e1bb3bb6284fcd39d04825a11d62d97c58d858c03e"
     data-url="/apache/httpcomponents-client/commits/9c83a8e43fb82467351a6d16b1ae78e0f6320873/commits_list_item"
     
     
@@ -1244,22 +1244,22 @@
 
     <action-menu data-select-variant="none" data-view-component="true" class="d-flex d-sm-none">
   <focus-group direction="vertical" mnemonics retain>
-    <button id="action-menu-fd4742b8-81cf-42bd-9bc3-144b1414438f-button" popovertarget="action-menu-fd4742b8-81cf-42bd-9bc3-144b1414438f-overlay" aria-controls="action-menu-fd4742b8-81cf-42bd-9bc3-144b1414438f-list" aria-haspopup="true" aria-labelledby="tooltip-9c426986-3081-4b7b-ada3-26aa9179fae3" type="button" data-view-component="true" class="Button Button--iconOnly Button--invisible Button--small">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-kebab-horizontal Button-visual">
+    <button id="action-menu-ed9189d1-9fd9-4eaa-8b87-05c8f38c51b9-button" popovertarget="action-menu-ed9189d1-9fd9-4eaa-8b87-05c8f38c51b9-overlay" aria-controls="action-menu-ed9189d1-9fd9-4eaa-8b87-05c8f38c51b9-list" aria-haspopup="true" aria-labelledby="tooltip-47885c30-1800-4401-9269-669b61624c3a" type="button" data-view-component="true" class="Button Button--iconOnly Button--invisible Button--small">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-kebab-horizontal Button-visual">
     <path d="M8 9a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3ZM1.5 9a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Zm13 0a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z"></path>
 </svg>
-</button><tool-tip id="tooltip-9c426986-3081-4b7b-ada3-26aa9179fae3" for="action-menu-fd4742b8-81cf-42bd-9bc3-144b1414438f-button" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Configuration menu</tool-tip>
+</button><tool-tip id="tooltip-47885c30-1800-4401-9269-669b61624c3a" for="action-menu-ed9189d1-9fd9-4eaa-8b87-05c8f38c51b9-button" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Configuration menu</tool-tip>
 
 
-<anchored-position data-target="action-menu.overlay" id="action-menu-fd4742b8-81cf-42bd-9bc3-144b1414438f-overlay" anchor="action-menu-fd4742b8-81cf-42bd-9bc3-144b1414438f-button" align="start" side="outside-bottom" anchor-offset="normal" popover="auto" data-view-component="true">
+<anchored-position data-target="action-menu.overlay" id="action-menu-ed9189d1-9fd9-4eaa-8b87-05c8f38c51b9-overlay" anchor="action-menu-ed9189d1-9fd9-4eaa-8b87-05c8f38c51b9-button" align="start" side="outside-bottom" anchor-offset="normal" popover="auto" data-view-component="true">
   <div data-view-component="true" class="Overlay Overlay--size-auto">
     
       <div data-view-component="true" class="Overlay-body Overlay-body--paddingNone">          <action-list>
   <div data-view-component="true">
-    <ul aria-labelledby="action-menu-fd4742b8-81cf-42bd-9bc3-144b1414438f-button" id="action-menu-fd4742b8-81cf-42bd-9bc3-144b1414438f-list" role="menu" data-view-component="true" class="ActionListWrap--inset ActionListWrap">
+    <ul aria-labelledby="action-menu-ed9189d1-9fd9-4eaa-8b87-05c8f38c51b9-button" id="action-menu-ed9189d1-9fd9-4eaa-8b87-05c8f38c51b9-list" role="menu" data-view-component="true" class="ActionListWrap--inset ActionListWrap">
                 <li data-targets="action-list.items" role="none" data-view-component="true" class="ActionListItem">
     
     
-    <a tabindex="-1" id="item-5010535d-0281-4d19-a43f-0eec5482f2e3" href="/apache/httpcomponents-client/commit/9c83a8e43fb82467351a6d16b1ae78e0f6320873" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
+    <a tabindex="-1" id="item-cba9a193-3692-4dba-9901-b594885a3fcf" href="/apache/httpcomponents-client/commit/9c83a8e43fb82467351a6d16b1ae78e0f6320873" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
         <span class="ActionListItem-visual ActionListItem-visual--leading">
           <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-git-commit">
     <path d="M11.93 8.5a4.002 4.002 0 0 1-7.86 0H.75a.75.75 0 0 1 0-1.5h3.32a4.002 4.002 0 0 1 7.86 0h3.32a.75.75 0 0 1 0 1.5Zm-1.43-.75a2.5 2.5 0 1 0-5 0 2.5 2.5 0 0 0 5 0Z"></path>
@@ -1275,7 +1275,7 @@
                 <li data-targets="action-list.items" role="none" data-view-component="true" class="ActionListItem">
     
     
-    <clipboard-copy value="9c83a8e43fb82467351a6d16b1ae78e0f6320873" tabindex="-1" id="item-29c6f89c-f45b-455f-831b-952b529b4159" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
+    <clipboard-copy value="9c83a8e43fb82467351a6d16b1ae78e0f6320873" tabindex="-1" id="item-e9a64160-7046-4f68-b517-4317efb7d1bc" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
         <span class="ActionListItem-visual ActionListItem-visual--leading">
           <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-copy">
     <path d="M0 6.75C0 5.784.784 5 1.75 5h1.5a.75.75 0 0 1 0 1.5h-1.5a.25.25 0 0 0-.25.25v7.5c0 .138.112.25.25.25h7.5a.25.25 0 0 0 .25-.25v-1.5a.75.75 0 0 1 1.5 0v1.5A1.75 1.75 0 0 1 9.25 16h-7.5A1.75 1.75 0 0 1 0 14.25Z"></path><path d="M5 1.75C5 .784 5.784 0 6.75 0h7.5C15.216 0 16 .784 16 1.75v7.5A1.75 1.75 0 0 1 14.25 11h-7.5A1.75 1.75 0 0 1 5 9.25Zm1.75-.25a.25.25 0 0 0-.25.25v7.5c0 .138.112.25.25.25h7.5a.25.25 0 0 0 .25-.25v-7.5a.25.25 0 0 0-.25-.25Z"></path>
@@ -1291,7 +1291,7 @@
                 <li data-targets="action-list.items" role="none" data-view-component="true" class="ActionListItem">
     
     
-    <a tabindex="-1" id="item-c85272c6-1748-40c7-819b-dc58abfe998d" href="/apache/httpcomponents-client/tree/9c83a8e43fb82467351a6d16b1ae78e0f6320873" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
+    <a tabindex="-1" id="item-1d43a929-9552-42c7-b11c-28d6e61494b8" href="/apache/httpcomponents-client/tree/9c83a8e43fb82467351a6d16b1ae78e0f6320873" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
         <span class="ActionListItem-visual ActionListItem-visual--leading">
           <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-code">
     <path d="m11.28 3.22 4.25 4.25a.75.75 0 0 1 0 1.06l-4.25 4.25a.749.749 0 0 1-1.275-.326.749.749 0 0 1 .215-.734L13.94 8l-3.72-3.72a.749.749 0 0 1 .326-1.275.749.749 0 0 1 .734.215Zm-6.56 0a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042L2.06 8l3.72 3.72a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215L.47 8.53a.75.75 0 0 1 0-1.06Z"></path>
@@ -1323,23 +1323,23 @@
     <path d="M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z"></path>
 </svg>
 </clipboard-copy>  <div aria-live="polite" aria-atomic="true" class="sr-only" data-clipboard-copy-feedback></div>
-</span><tool-tip id="tooltip-29b91c3c-2591-4cc9-9427-6a5251a80d66" for="copy-commit-9c83a8e43fb82467351a6d16b1ae78e0f6320873" popover="manual" data-direction="s" data-type="description" data-view-component="true" class="sr-only position-absolute">Copy the full SHA</tool-tip>
+</span><tool-tip id="tooltip-10f78d61-5256-418c-b985-6aea74cc6944" for="copy-commit-9c83a8e43fb82467351a6d16b1ae78e0f6320873" popover="manual" data-direction="s" data-type="description" data-view-component="true" class="sr-only position-absolute">Copy the full SHA</tool-tip>
 
     </div>
     <div>
       <a id="commit-details-9c83a8e43fb82467351a6d16b1ae78e0f6320873" href="/apache/httpcomponents-client/commit/9c83a8e43fb82467351a6d16b1ae78e0f6320873" data-view-component="true" class="Button--secondary Button--small Button text-mono f6">  <span class="Button-content">
     <span class="Button-label">9c83a8e</span>
   </span>
-</a><tool-tip id="tooltip-698336de-8a65-4065-98fa-416c8202fc2e" for="commit-details-9c83a8e43fb82467351a6d16b1ae78e0f6320873" popover="manual" data-direction="s" data-type="description" data-view-component="true" class="sr-only position-absolute">View commit details</tool-tip>
+</a><tool-tip id="tooltip-246ea412-0544-4e47-ab22-c80d30dc463b" for="commit-details-9c83a8e43fb82467351a6d16b1ae78e0f6320873" popover="manual" data-direction="s" data-type="description" data-view-component="true" class="sr-only position-absolute">View commit details</tool-tip>
 
     </div>
 </div>
     <div data-view-component="true" class="ButtonGroup d-none d-sm-flex">
     <div>
-      <a id="history-link-9c83a8e43fb82467351a6d16b1ae78e0f6320873" href="/apache/httpcomponents-client/tree/9c83a8e43fb82467351a6d16b1ae78e0f6320873" aria-labelledby="tooltip-fae782a7-e304-45b9-b993-87098cbc03d1" data-view-component="true" class="Button Button--iconOnly Button--secondary Button--small">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-code Button-visual">
+      <a id="history-link-9c83a8e43fb82467351a6d16b1ae78e0f6320873" href="/apache/httpcomponents-client/tree/9c83a8e43fb82467351a6d16b1ae78e0f6320873" aria-labelledby="tooltip-03e0bf41-0276-40e7-b3f4-844f3906b468" data-view-component="true" class="Button Button--iconOnly Button--secondary Button--small">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-code Button-visual">
     <path d="m11.28 3.22 4.25 4.25a.75.75 0 0 1 0 1.06l-4.25 4.25a.749.749 0 0 1-1.275-.326.749.749 0 0 1 .215-.734L13.94 8l-3.72-3.72a.749.749 0 0 1 .326-1.275.749.749 0 0 1 .734.215Zm-6.56 0a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042L2.06 8l3.72 3.72a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215L.47 8.53a.75.75 0 0 1 0-1.06Z"></path>
 </svg>
-</a><tool-tip id="tooltip-fae782a7-e304-45b9-b993-87098cbc03d1" for="history-link-9c83a8e43fb82467351a6d16b1ae78e0f6320873" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Browse the repository at this point in the history</tool-tip>
+</a><tool-tip id="tooltip-03e0bf41-0276-40e7-b3f4-844f3906b468" for="history-link-9c83a8e43fb82467351a6d16b1ae78e0f6320873" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Browse the repository at this point in the history</tool-tip>
 
     </div>
 </div>  </div>
@@ -1355,7 +1355,7 @@
   <div data-view-component="true" class="TimelineItem-body">      <h3 class="f5 text-normal color-fg-muted" >Commits on Dec 15, 2025</h3>
         <ol class="tmp-mt-3 list-style-none Box Box--condensed tmp-ml-n6 tmp-ml-sm-0 position-relative" >
             <li class="Box-row Box-row--focus-gray mt-0 d-flex js-commits-list-item js-navigation-item"
-    data-channel="eyJjIjoicmVwbzoyMDY0MDI6Y29tbWl0OjE1ZjlkNGY4M2YyZmMzZmM3NGFhZjFjNzM0MjY5NGI2ZmI5YmZjYmIiLCJ0IjoxNzk4MTk0NDEwfQ==--ad6a787f68ad0fe716c80e5dd221c9be0a82e16b68d99d88daa4acfc9281ebbf"
+    data-channel="eyJjIjoicmVwbzoyMDY0MDI6Y29tbWl0OjE1ZjlkNGY4M2YyZmMzZmM3NGFhZjFjNzM0MjY5NGI2ZmI5YmZjYmIiLCJ0IjoxNzk4MzY2NDc3fQ==--22bfe986cface22ba9e22d712e77cc1517f69dfeacfebbef447811cc19bc0978"
     data-url="/apache/httpcomponents-client/commits/15f9d4f83f2fc3fc74aaf1c7342694b6fb9bfcbb/commits_list_item"
     
     
@@ -1402,22 +1402,22 @@
 
     <action-menu data-select-variant="none" data-view-component="true" class="d-flex d-sm-none">
   <focus-group direction="vertical" mnemonics retain>
-    <button id="action-menu-0192acd9-e845-4a2d-baf7-c817740d3f7d-button" popovertarget="action-menu-0192acd9-e845-4a2d-baf7-c817740d3f7d-overlay" aria-controls="action-menu-0192acd9-e845-4a2d-baf7-c817740d3f7d-list" aria-haspopup="true" aria-labelledby="tooltip-abb03a87-3322-4de9-9028-d95918c3c732" type="button" data-view-component="true" class="Button Button--iconOnly Button--invisible Button--small">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-kebab-horizontal Button-visual">
+    <button id="action-menu-dc5b26ed-6b16-4cc6-ad98-ec64032a8690-button" popovertarget="action-menu-dc5b26ed-6b16-4cc6-ad98-ec64032a8690-overlay" aria-controls="action-menu-dc5b26ed-6b16-4cc6-ad98-ec64032a8690-list" aria-haspopup="true" aria-labelledby="tooltip-8541e3af-0e31-44a5-83ac-4a089aff5e02" type="button" data-view-component="true" class="Button Button--iconOnly Button--invisible Button--small">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-kebab-horizontal Button-visual">
     <path d="M8 9a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3ZM1.5 9a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Zm13 0a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z"></path>
 </svg>
-</button><tool-tip id="tooltip-abb03a87-3322-4de9-9028-d95918c3c732" for="action-menu-0192acd9-e845-4a2d-baf7-c817740d3f7d-button" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Configuration menu</tool-tip>
+</button><tool-tip id="tooltip-8541e3af-0e31-44a5-83ac-4a089aff5e02" for="action-menu-dc5b26ed-6b16-4cc6-ad98-ec64032a8690-button" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Configuration menu</tool-tip>
 
 
-<anchored-position data-target="action-menu.overlay" id="action-menu-0192acd9-e845-4a2d-baf7-c817740d3f7d-overlay" anchor="action-menu-0192acd9-e845-4a2d-baf7-c817740d3f7d-button" align="start" side="outside-bottom" anchor-offset="normal" popover="auto" data-view-component="true">
+<anchored-position data-target="action-menu.overlay" id="action-menu-dc5b26ed-6b16-4cc6-ad98-ec64032a8690-overlay" anchor="action-menu-dc5b26ed-6b16-4cc6-ad98-ec64032a8690-button" align="start" side="outside-bottom" anchor-offset="normal" popover="auto" data-view-component="true">
   <div data-view-component="true" class="Overlay Overlay--size-auto">
     
       <div data-view-component="true" class="Overlay-body Overlay-body--paddingNone">          <action-list>
   <div data-view-component="true">
-    <ul aria-labelledby="action-menu-0192acd9-e845-4a2d-baf7-c817740d3f7d-button" id="action-menu-0192acd9-e845-4a2d-baf7-c817740d3f7d-list" role="menu" data-view-component="true" class="ActionListWrap--inset ActionListWrap">
+    <ul aria-labelledby="action-menu-dc5b26ed-6b16-4cc6-ad98-ec64032a8690-button" id="action-menu-dc5b26ed-6b16-4cc6-ad98-ec64032a8690-list" role="menu" data-view-component="true" class="ActionListWrap--inset ActionListWrap">
                 <li data-targets="action-list.items" role="none" data-view-component="true" class="ActionListItem">
     
     
-    <a tabindex="-1" id="item-ed850ed6-c76f-4cc1-b4d1-c5e4c75590f7" href="/apache/httpcomponents-client/commit/15f9d4f83f2fc3fc74aaf1c7342694b6fb9bfcbb" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
+    <a tabindex="-1" id="item-09063023-ad2e-4ee1-b378-0eca5cf6ab82" href="/apache/httpcomponents-client/commit/15f9d4f83f2fc3fc74aaf1c7342694b6fb9bfcbb" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
         <span class="ActionListItem-visual ActionListItem-visual--leading">
           <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-git-commit">
     <path d="M11.93 8.5a4.002 4.002 0 0 1-7.86 0H.75a.75.75 0 0 1 0-1.5h3.32a4.002 4.002 0 0 1 7.86 0h3.32a.75.75 0 0 1 0 1.5Zm-1.43-.75a2.5 2.5 0 1 0-5 0 2.5 2.5 0 0 0 5 0Z"></path>
@@ -1433,7 +1433,7 @@
                 <li data-targets="action-list.items" role="none" data-view-component="true" class="ActionListItem">
     
     
-    <clipboard-copy value="15f9d4f83f2fc3fc74aaf1c7342694b6fb9bfcbb" tabindex="-1" id="item-aaf8640f-4e9a-40a0-995b-5e6494db99b8" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
+    <clipboard-copy value="15f9d4f83f2fc3fc74aaf1c7342694b6fb9bfcbb" tabindex="-1" id="item-3234ad2a-6727-449b-b379-6660328d5410" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
         <span class="ActionListItem-visual ActionListItem-visual--leading">
           <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-copy">
     <path d="M0 6.75C0 5.784.784 5 1.75 5h1.5a.75.75 0 0 1 0 1.5h-1.5a.25.25 0 0 0-.25.25v7.5c0 .138.112.25.25.25h7.5a.25.25 0 0 0 .25-.25v-1.5a.75.75 0 0 1 1.5 0v1.5A1.75 1.75 0 0 1 9.25 16h-7.5A1.75 1.75 0 0 1 0 14.25Z"></path><path d="M5 1.75C5 .784 5.784 0 6.75 0h7.5C15.216 0 16 .784 16 1.75v7.5A1.75 1.75 0 0 1 14.25 11h-7.5A1.75 1.75 0 0 1 5 9.25Zm1.75-.25a.25.25 0 0 0-.25.25v7.5c0 .138.112.25.25.25h7.5a.25.25 0 0 0 .25-.25v-7.5a.25.25 0 0 0-.25-.25Z"></path>
@@ -1449,7 +1449,7 @@
                 <li data-targets="action-list.items" role="none" data-view-component="true" class="ActionListItem">
     
     
-    <a tabindex="-1" id="item-da171a50-bf4b-4744-a1da-8da20690fe1f" href="/apache/httpcomponents-client/tree/15f9d4f83f2fc3fc74aaf1c7342694b6fb9bfcbb" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
+    <a tabindex="-1" id="item-053c73b9-c151-4e9d-8ed3-ad6ed29dfd06" href="/apache/httpcomponents-client/tree/15f9d4f83f2fc3fc74aaf1c7342694b6fb9bfcbb" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
         <span class="ActionListItem-visual ActionListItem-visual--leading">
           <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-code">
     <path d="m11.28 3.22 4.25 4.25a.75.75 0 0 1 0 1.06l-4.25 4.25a.749.749 0 0 1-1.275-.326.749.749 0 0 1 .215-.734L13.94 8l-3.72-3.72a.749.749 0 0 1 .326-1.275.749.749 0 0 1 .734.215Zm-6.56 0a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042L2.06 8l3.72 3.72a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215L.47 8.53a.75.75 0 0 1 0-1.06Z"></path>
@@ -1481,30 +1481,30 @@
     <path d="M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z"></path>
 </svg>
 </clipboard-copy>  <div aria-live="polite" aria-atomic="true" class="sr-only" data-clipboard-copy-feedback></div>
-</span><tool-tip id="tooltip-003f5a61-4750-460a-b91d-0eb29845f3ea" for="copy-commit-15f9d4f83f2fc3fc74aaf1c7342694b6fb9bfcbb" popover="manual" data-direction="s" data-type="description" data-view-component="true" class="sr-only position-absolute">Copy the full SHA</tool-tip>
+</span><tool-tip id="tooltip-a5c57331-de50-47b0-b681-488f6026e3aa" for="copy-commit-15f9d4f83f2fc3fc74aaf1c7342694b6fb9bfcbb" popover="manual" data-direction="s" data-type="description" data-view-component="true" class="sr-only position-absolute">Copy the full SHA</tool-tip>
 
     </div>
     <div>
       <a id="commit-details-15f9d4f83f2fc3fc74aaf1c7342694b6fb9bfcbb" href="/apache/httpcomponents-client/commit/15f9d4f83f2fc3fc74aaf1c7342694b6fb9bfcbb" data-view-component="true" class="Button--secondary Button--small Button text-mono f6">  <span class="Button-content">
     <span class="Button-label">15f9d4f</span>
   </span>
-</a><tool-tip id="tooltip-345c00e9-47e3-46cb-a3df-f60723536e31" for="commit-details-15f9d4f83f2fc3fc74aaf1c7342694b6fb9bfcbb" popover="manual" data-direction="s" data-type="description" data-view-component="true" class="sr-only position-absolute">View commit details</tool-tip>
+</a><tool-tip id="tooltip-0086c2f0-0641-459c-90d3-accb94720228" for="commit-details-15f9d4f83f2fc3fc74aaf1c7342694b6fb9bfcbb" popover="manual" data-direction="s" data-type="description" data-view-component="true" class="sr-only position-absolute">View commit details</tool-tip>
 
     </div>
 </div>
     <div data-view-component="true" class="ButtonGroup d-none d-sm-flex">
     <div>
-      <a id="history-link-15f9d4f83f2fc3fc74aaf1c7342694b6fb9bfcbb" href="/apache/httpcomponents-client/tree/15f9d4f83f2fc3fc74aaf1c7342694b6fb9bfcbb" aria-labelledby="tooltip-dd1309c9-d0c9-4a37-85e3-59dcdc9579c6" data-view-component="true" class="Button Button--iconOnly Button--secondary Button--small">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-code Button-visual">
+      <a id="history-link-15f9d4f83f2fc3fc74aaf1c7342694b6fb9bfcbb" href="/apache/httpcomponents-client/tree/15f9d4f83f2fc3fc74aaf1c7342694b6fb9bfcbb" aria-labelledby="tooltip-298562f8-a9d2-46e2-98c8-0382ef590769" data-view-component="true" class="Button Button--iconOnly Button--secondary Button--small">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-code Button-visual">
     <path d="m11.28 3.22 4.25 4.25a.75.75 0 0 1 0 1.06l-4.25 4.25a.749.749 0 0 1-1.275-.326.749.749 0 0 1 .215-.734L13.94 8l-3.72-3.72a.749.749 0 0 1 .326-1.275.749.749 0 0 1 .734.215Zm-6.56 0a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042L2.06 8l3.72 3.72a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215L.47 8.53a.75.75 0 0 1 0-1.06Z"></path>
 </svg>
-</a><tool-tip id="tooltip-dd1309c9-d0c9-4a37-85e3-59dcdc9579c6" for="history-link-15f9d4f83f2fc3fc74aaf1c7342694b6fb9bfcbb" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Browse the repository at this point in the history</tool-tip>
+</a><tool-tip id="tooltip-298562f8-a9d2-46e2-98c8-0382ef590769" for="history-link-15f9d4f83f2fc3fc74aaf1c7342694b6fb9bfcbb" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Browse the repository at this point in the history</tool-tip>
 
     </div>
 </div>  </div>
 </li>
 
             <li class="Box-row Box-row--focus-gray mt-0 d-flex js-commits-list-item js-navigation-item"
-    data-channel="eyJjIjoicmVwbzoyMDY0MDI6Y29tbWl0Ojg3ZDg2YTFjOTlkNzNjZDQ1ZjcxY2Q4OTgwOWZmYjdjZmNlYzZmZWIiLCJ0IjoxNzk4MTk0NDEwfQ==--6090f263dd54f6cf5d1d1c03fbcd8592d4a46a6858419d04ab1ddd99cf4de1a6"
+    data-channel="eyJjIjoicmVwbzoyMDY0MDI6Y29tbWl0Ojg3ZDg2YTFjOTlkNzNjZDQ1ZjcxY2Q4OTgwOWZmYjdjZmNlYzZmZWIiLCJ0IjoxNzk4MzY2NDc3fQ==--bec42e055dd57b7207e1cc9d8619d18dda2d077bd4bea8a8acf92a4a0b16a175"
     data-url="/apache/httpcomponents-client/commits/87d86a1c99d73cd45f71cd89809ffb7cfcec6feb/commits_list_item"
     
     
@@ -1555,22 +1555,22 @@
 
     <action-menu data-select-variant="none" data-view-component="true" class="d-flex d-sm-none">
   <focus-group direction="vertical" mnemonics retain>
-    <button id="action-menu-01c1515b-c6af-4d79-80c9-b6081b2f2c79-button" popovertarget="action-menu-01c1515b-c6af-4d79-80c9-b6081b2f2c79-overlay" aria-controls="action-menu-01c1515b-c6af-4d79-80c9-b6081b2f2c79-list" aria-haspopup="true" aria-labelledby="tooltip-fc335c7e-f5af-4d6b-99d9-f18bf19fce1a" type="button" data-view-component="true" class="Button Button--iconOnly Button--invisible Button--small">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-kebab-horizontal Button-visual">
+    <button id="action-menu-b06ac24e-ce39-4cff-994b-6e9027677f50-button" popovertarget="action-menu-b06ac24e-ce39-4cff-994b-6e9027677f50-overlay" aria-controls="action-menu-b06ac24e-ce39-4cff-994b-6e9027677f50-list" aria-haspopup="true" aria-labelledby="tooltip-592349db-2d90-4ceb-b1c0-4be7981adf8b" type="button" data-view-component="true" class="Button Button--iconOnly Button--invisible Button--small">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-kebab-horizontal Button-visual">
     <path d="M8 9a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3ZM1.5 9a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Zm13 0a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z"></path>
 </svg>
-</button><tool-tip id="tooltip-fc335c7e-f5af-4d6b-99d9-f18bf19fce1a" for="action-menu-01c1515b-c6af-4d79-80c9-b6081b2f2c79-button" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Configuration menu</tool-tip>
+</button><tool-tip id="tooltip-592349db-2d90-4ceb-b1c0-4be7981adf8b" for="action-menu-b06ac24e-ce39-4cff-994b-6e9027677f50-button" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Configuration menu</tool-tip>
 
 
-<anchored-position data-target="action-menu.overlay" id="action-menu-01c1515b-c6af-4d79-80c9-b6081b2f2c79-overlay" anchor="action-menu-01c1515b-c6af-4d79-80c9-b6081b2f2c79-button" align="start" side="outside-bottom" anchor-offset="normal" popover="auto" data-view-component="true">
+<anchored-position data-target="action-menu.overlay" id="action-menu-b06ac24e-ce39-4cff-994b-6e9027677f50-overlay" anchor="action-menu-b06ac24e-ce39-4cff-994b-6e9027677f50-button" align="start" side="outside-bottom" anchor-offset="normal" popover="auto" data-view-component="true">
   <div data-view-component="true" class="Overlay Overlay--size-auto">
     
       <div data-view-component="true" class="Overlay-body Overlay-body--paddingNone">          <action-list>
   <div data-view-component="true">
-    <ul aria-labelledby="action-menu-01c1515b-c6af-4d79-80c9-b6081b2f2c79-button" id="action-menu-01c1515b-c6af-4d79-80c9-b6081b2f2c79-list" role="menu" data-view-component="true" class="ActionListWrap--inset ActionListWrap">
+    <ul aria-labelledby="action-menu-b06ac24e-ce39-4cff-994b-6e9027677f50-button" id="action-menu-b06ac24e-ce39-4cff-994b-6e9027677f50-list" role="menu" data-view-component="true" class="ActionListWrap--inset ActionListWrap">
                 <li data-targets="action-list.items" role="none" data-view-component="true" class="ActionListItem">
     
     
-    <a tabindex="-1" id="item-1eaa940d-4406-4528-b06f-202478d861b9" href="/apache/httpcomponents-client/commit/87d86a1c99d73cd45f71cd89809ffb7cfcec6feb" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
+    <a tabindex="-1" id="item-79264ff7-0986-42fe-84e7-812dd2207f64" href="/apache/httpcomponents-client/commit/87d86a1c99d73cd45f71cd89809ffb7cfcec6feb" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
         <span class="ActionListItem-visual ActionListItem-visual--leading">
           <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-git-commit">
     <path d="M11.93 8.5a4.002 4.002 0 0 1-7.86 0H.75a.75.75 0 0 1 0-1.5h3.32a4.002 4.002 0 0 1 7.86 0h3.32a.75.75 0 0 1 0 1.5Zm-1.43-.75a2.5 2.5 0 1 0-5 0 2.5 2.5 0 0 0 5 0Z"></path>
@@ -1586,7 +1586,7 @@
                 <li data-targets="action-list.items" role="none" data-view-component="true" class="ActionListItem">
     
     
-    <clipboard-copy value="87d86a1c99d73cd45f71cd89809ffb7cfcec6feb" tabindex="-1" id="item-a97d59e0-637d-4255-a948-3d940685de68" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
+    <clipboard-copy value="87d86a1c99d73cd45f71cd89809ffb7cfcec6feb" tabindex="-1" id="item-90cbf1c3-6bec-4931-bc24-77408776174a" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
         <span class="ActionListItem-visual ActionListItem-visual--leading">
           <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-copy">
     <path d="M0 6.75C0 5.784.784 5 1.75 5h1.5a.75.75 0 0 1 0 1.5h-1.5a.25.25 0 0 0-.25.25v7.5c0 .138.112.25.25.25h7.5a.25.25 0 0 0 .25-.25v-1.5a.75.75 0 0 1 1.5 0v1.5A1.75 1.75 0 0 1 9.25 16h-7.5A1.75 1.75 0 0 1 0 14.25Z"></path><path d="M5 1.75C5 .784 5.784 0 6.75 0h7.5C15.216 0 16 .784 16 1.75v7.5A1.75 1.75 0 0 1 14.25 11h-7.5A1.75 1.75 0 0 1 5 9.25Zm1.75-.25a.25.25 0 0 0-.25.25v7.5c0 .138.112.25.25.25h7.5a.25.25 0 0 0 .25-.25v-7.5a.25.25 0 0 0-.25-.25Z"></path>
@@ -1602,7 +1602,7 @@
                 <li data-targets="action-list.items" role="none" data-view-component="true" class="ActionListItem">
     
     
-    <a tabindex="-1" id="item-d3185729-1f0c-4870-afe7-d5bccaa11a54" href="/apache/httpcomponents-client/tree/87d86a1c99d73cd45f71cd89809ffb7cfcec6feb" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
+    <a tabindex="-1" id="item-baca09b7-f97f-4af2-b495-135d76c16e06" href="/apache/httpcomponents-client/tree/87d86a1c99d73cd45f71cd89809ffb7cfcec6feb" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
         <span class="ActionListItem-visual ActionListItem-visual--leading">
           <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-code">
     <path d="m11.28 3.22 4.25 4.25a.75.75 0 0 1 0 1.06l-4.25 4.25a.749.749 0 0 1-1.275-.326.749.749 0 0 1 .215-.734L13.94 8l-3.72-3.72a.749.749 0 0 1 .326-1.275.749.749 0 0 1 .734.215Zm-6.56 0a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042L2.06 8l3.72 3.72a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215L.47 8.53a.75.75 0 0 1 0-1.06Z"></path>
@@ -1634,23 +1634,23 @@
     <path d="M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z"></path>
 </svg>
 </clipboard-copy>  <div aria-live="polite" aria-atomic="true" class="sr-only" data-clipboard-copy-feedback></div>
-</span><tool-tip id="tooltip-1061f8d8-6b16-4ec8-a77e-a24f55e4e3e5" for="copy-commit-87d86a1c99d73cd45f71cd89809ffb7cfcec6feb" popover="manual" data-direction="s" data-type="description" data-view-component="true" class="sr-only position-absolute">Copy the full SHA</tool-tip>
+</span><tool-tip id="tooltip-4b59bc02-7ed9-48e9-85a8-8f5925eb5278" for="copy-commit-87d86a1c99d73cd45f71cd89809ffb7cfcec6feb" popover="manual" data-direction="s" data-type="description" data-view-component="true" class="sr-only position-absolute">Copy the full SHA</tool-tip>
 
     </div>
     <div>
       <a id="commit-details-87d86a1c99d73cd45f71cd89809ffb7cfcec6feb" href="/apache/httpcomponents-client/commit/87d86a1c99d73cd45f71cd89809ffb7cfcec6feb" data-view-component="true" class="Button--secondary Button--small Button text-mono f6">  <span class="Button-content">
     <span class="Button-label">87d86a1</span>
   </span>
-</a><tool-tip id="tooltip-81652208-be50-449a-a426-74cbf6219402" for="commit-details-87d86a1c99d73cd45f71cd89809ffb7cfcec6feb" popover="manual" data-direction="s" data-type="description" data-view-component="true" class="sr-only position-absolute">View commit details</tool-tip>
+</a><tool-tip id="tooltip-ec68b8ae-e87a-4c63-a34e-d99d6dd62203" for="commit-details-87d86a1c99d73cd45f71cd89809ffb7cfcec6feb" popover="manual" data-direction="s" data-type="description" data-view-component="true" class="sr-only position-absolute">View commit details</tool-tip>
 
     </div>
 </div>
     <div data-view-component="true" class="ButtonGroup d-none d-sm-flex">
     <div>
-      <a id="history-link-87d86a1c99d73cd45f71cd89809ffb7cfcec6feb" href="/apache/httpcomponents-client/tree/87d86a1c99d73cd45f71cd89809ffb7cfcec6feb" aria-labelledby="tooltip-9a069342-165b-4acd-b725-9981c6412988" data-view-component="true" class="Button Button--iconOnly Button--secondary Button--small">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-code Button-visual">
+      <a id="history-link-87d86a1c99d73cd45f71cd89809ffb7cfcec6feb" href="/apache/httpcomponents-client/tree/87d86a1c99d73cd45f71cd89809ffb7cfcec6feb" aria-labelledby="tooltip-3b34efa2-d4ea-477c-b4bc-c76570ef0d25" data-view-component="true" class="Button Button--iconOnly Button--secondary Button--small">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-code Button-visual">
     <path d="m11.28 3.22 4.25 4.25a.75.75 0 0 1 0 1.06l-4.25 4.25a.749.749 0 0 1-1.275-.326.749.749 0 0 1 .215-.734L13.94 8l-3.72-3.72a.749.749 0 0 1 .326-1.275.749.749 0 0 1 .734.215Zm-6.56 0a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042L2.06 8l3.72 3.72a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215L.47 8.53a.75.75 0 0 1 0-1.06Z"></path>
 </svg>
-</a><tool-tip id="tooltip-9a069342-165b-4acd-b725-9981c6412988" for="history-link-87d86a1c99d73cd45f71cd89809ffb7cfcec6feb" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Browse the repository at this point in the history</tool-tip>
+</a><tool-tip id="tooltip-3b34efa2-d4ea-477c-b4bc-c76570ef0d25" for="history-link-87d86a1c99d73cd45f71cd89809ffb7cfcec6feb" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Browse the repository at this point in the history</tool-tip>
 
     </div>
 </div>  </div>
@@ -1666,7 +1666,7 @@
   <div data-view-component="true" class="TimelineItem-body">      <h3 class="f5 text-normal color-fg-muted" >Commits on Dec 16, 2025</h3>
         <ol class="tmp-mt-3 list-style-none Box Box--condensed tmp-ml-n6 tmp-ml-sm-0 position-relative" >
             <li class="Box-row Box-row--focus-gray mt-0 d-flex js-commits-list-item js-navigation-item"
-    data-channel="eyJjIjoicmVwbzoyMDY0MDI6Y29tbWl0OjY3YTI2NWVlZDRjNjQ4OGZiN2YxYjk5ZDY1YTY2ODgwZWQ4NjllZDEiLCJ0IjoxNzk4MTk0NDEwfQ==--bfdda920fc97bded5b3c999fa4242c6a7ec012a697ddee519971f84ddb56a01a"
+    data-channel="eyJjIjoicmVwbzoyMDY0MDI6Y29tbWl0OjY3YTI2NWVlZDRjNjQ4OGZiN2YxYjk5ZDY1YTY2ODgwZWQ4NjllZDEiLCJ0IjoxNzk4MzY2NDc3fQ==--777e44623b97bd0c95c26dfc8d1bdf6afc8b71e956a85fb0fd88959aa2519eb0"
     data-url="/apache/httpcomponents-client/commits/67a265eed4c6488fb7f1b99d65a66880ed869ed1/commits_list_item"
     
     
@@ -1713,22 +1713,22 @@
 
     <action-menu data-select-variant="none" data-view-component="true" class="d-flex d-sm-none">
   <focus-group direction="vertical" mnemonics retain>
-    <button id="action-menu-75350dba-b4be-4bcc-92c7-b0e4c6849d95-button" popovertarget="action-menu-75350dba-b4be-4bcc-92c7-b0e4c6849d95-overlay" aria-controls="action-menu-75350dba-b4be-4bcc-92c7-b0e4c6849d95-list" aria-haspopup="true" aria-labelledby="tooltip-0ddbda8c-ae71-4a48-b7c8-9ba6c6a55226" type="button" data-view-component="true" class="Button Button--iconOnly Button--invisible Button--small">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-kebab-horizontal Button-visual">
+    <button id="action-menu-cbcef139-f522-4352-b8b2-607f30a58d28-button" popovertarget="action-menu-cbcef139-f522-4352-b8b2-607f30a58d28-overlay" aria-controls="action-menu-cbcef139-f522-4352-b8b2-607f30a58d28-list" aria-haspopup="true" aria-labelledby="tooltip-4d44a2c0-0f52-4554-899d-4f52b1258aa2" type="button" data-view-component="true" class="Button Button--iconOnly Button--invisible Button--small">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-kebab-horizontal Button-visual">
     <path d="M8 9a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3ZM1.5 9a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Zm13 0a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z"></path>
 </svg>
-</button><tool-tip id="tooltip-0ddbda8c-ae71-4a48-b7c8-9ba6c6a55226" for="action-menu-75350dba-b4be-4bcc-92c7-b0e4c6849d95-button" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Configuration menu</tool-tip>
+</button><tool-tip id="tooltip-4d44a2c0-0f52-4554-899d-4f52b1258aa2" for="action-menu-cbcef139-f522-4352-b8b2-607f30a58d28-button" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Configuration menu</tool-tip>
 
 
-<anchored-position data-target="action-menu.overlay" id="action-menu-75350dba-b4be-4bcc-92c7-b0e4c6849d95-overlay" anchor="action-menu-75350dba-b4be-4bcc-92c7-b0e4c6849d95-button" align="start" side="outside-bottom" anchor-offset="normal" popover="auto" data-view-component="true">
+<anchored-position data-target="action-menu.overlay" id="action-menu-cbcef139-f522-4352-b8b2-607f30a58d28-overlay" anchor="action-menu-cbcef139-f522-4352-b8b2-607f30a58d28-button" align="start" side="outside-bottom" anchor-offset="normal" popover="auto" data-view-component="true">
   <div data-view-component="true" class="Overlay Overlay--size-auto">
     
       <div data-view-component="true" class="Overlay-body Overlay-body--paddingNone">          <action-list>
   <div data-view-component="true">
-    <ul aria-labelledby="action-menu-75350dba-b4be-4bcc-92c7-b0e4c6849d95-button" id="action-menu-75350dba-b4be-4bcc-92c7-b0e4c6849d95-list" role="menu" data-view-component="true" class="ActionListWrap--inset ActionListWrap">
+    <ul aria-labelledby="action-menu-cbcef139-f522-4352-b8b2-607f30a58d28-button" id="action-menu-cbcef139-f522-4352-b8b2-607f30a58d28-list" role="menu" data-view-component="true" class="ActionListWrap--inset ActionListWrap">
                 <li data-targets="action-list.items" role="none" data-view-component="true" class="ActionListItem">
     
     
-    <a tabindex="-1" id="item-40a56c47-e801-4f2c-935e-3a7b8db69fe7" href="/apache/httpcomponents-client/commit/67a265eed4c6488fb7f1b99d65a66880ed869ed1" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
+    <a tabindex="-1" id="item-b679ff70-7b45-4fc5-b55b-255d7ae602b0" href="/apache/httpcomponents-client/commit/67a265eed4c6488fb7f1b99d65a66880ed869ed1" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
         <span class="ActionListItem-visual ActionListItem-visual--leading">
           <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-git-commit">
     <path d="M11.93 8.5a4.002 4.002 0 0 1-7.86 0H.75a.75.75 0 0 1 0-1.5h3.32a4.002 4.002 0 0 1 7.86 0h3.32a.75.75 0 0 1 0 1.5Zm-1.43-.75a2.5 2.5 0 1 0-5 0 2.5 2.5 0 0 0 5 0Z"></path>
@@ -1744,7 +1744,7 @@
                 <li data-targets="action-list.items" role="none" data-view-component="true" class="ActionListItem">
     
     
-    <clipboard-copy value="67a265eed4c6488fb7f1b99d65a66880ed869ed1" tabindex="-1" id="item-95602444-75de-434e-b82a-45c9bc5e1306" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
+    <clipboard-copy value="67a265eed4c6488fb7f1b99d65a66880ed869ed1" tabindex="-1" id="item-009b11c4-38cd-418c-bcfc-9e07d4c88d5b" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
         <span class="ActionListItem-visual ActionListItem-visual--leading">
           <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-copy">
     <path d="M0 6.75C0 5.784.784 5 1.75 5h1.5a.75.75 0 0 1 0 1.5h-1.5a.25.25 0 0 0-.25.25v7.5c0 .138.112.25.25.25h7.5a.25.25 0 0 0 .25-.25v-1.5a.75.75 0 0 1 1.5 0v1.5A1.75 1.75 0 0 1 9.25 16h-7.5A1.75 1.75 0 0 1 0 14.25Z"></path><path d="M5 1.75C5 .784 5.784 0 6.75 0h7.5C15.216 0 16 .784 16 1.75v7.5A1.75 1.75 0 0 1 14.25 11h-7.5A1.75 1.75 0 0 1 5 9.25Zm1.75-.25a.25.25 0 0 0-.25.25v7.5c0 .138.112.25.25.25h7.5a.25.25 0 0 0 .25-.25v-7.5a.25.25 0 0 0-.25-.25Z"></path>
@@ -1760,7 +1760,7 @@
                 <li data-targets="action-list.items" role="none" data-view-component="true" class="ActionListItem">
     
     
-    <a tabindex="-1" id="item-d388172f-94f2-4202-a769-b0382d725d90" href="/apache/httpcomponents-client/tree/67a265eed4c6488fb7f1b99d65a66880ed869ed1" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
+    <a tabindex="-1" id="item-e2307783-dc53-41b4-8e21-659138ef8d5b" href="/apache/httpcomponents-client/tree/67a265eed4c6488fb7f1b99d65a66880ed869ed1" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
         <span class="ActionListItem-visual ActionListItem-visual--leading">
           <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-code">
     <path d="m11.28 3.22 4.25 4.25a.75.75 0 0 1 0 1.06l-4.25 4.25a.749.749 0 0 1-1.275-.326.749.749 0 0 1 .215-.734L13.94 8l-3.72-3.72a.749.749 0 0 1 .326-1.275.749.749 0 0 1 .734.215Zm-6.56 0a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042L2.06 8l3.72 3.72a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215L.47 8.53a.75.75 0 0 1 0-1.06Z"></path>
@@ -1792,30 +1792,30 @@
     <path d="M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z"></path>
 </svg>
 </clipboard-copy>  <div aria-live="polite" aria-atomic="true" class="sr-only" data-clipboard-copy-feedback></div>
-</span><tool-tip id="tooltip-b9f5d637-c3f1-4613-af8f-1086fe633889" for="copy-commit-67a265eed4c6488fb7f1b99d65a66880ed869ed1" popover="manual" data-direction="s" data-type="description" data-view-component="true" class="sr-only position-absolute">Copy the full SHA</tool-tip>
+</span><tool-tip id="tooltip-7d539138-184b-4628-91e7-00e1ff3415f4" for="copy-commit-67a265eed4c6488fb7f1b99d65a66880ed869ed1" popover="manual" data-direction="s" data-type="description" data-view-component="true" class="sr-only position-absolute">Copy the full SHA</tool-tip>
 
     </div>
     <div>
       <a id="commit-details-67a265eed4c6488fb7f1b99d65a66880ed869ed1" href="/apache/httpcomponents-client/commit/67a265eed4c6488fb7f1b99d65a66880ed869ed1" data-view-component="true" class="Button--secondary Button--small Button text-mono f6">  <span class="Button-content">
     <span class="Button-label">67a265e</span>
   </span>
-</a><tool-tip id="tooltip-7bf7db42-e39e-4cb9-80ea-5bca323f6573" for="commit-details-67a265eed4c6488fb7f1b99d65a66880ed869ed1" popover="manual" data-direction="s" data-type="description" data-view-component="true" class="sr-only position-absolute">View commit details</tool-tip>
+</a><tool-tip id="tooltip-1e0209a3-d456-4d10-bf68-516b55406e43" for="commit-details-67a265eed4c6488fb7f1b99d65a66880ed869ed1" popover="manual" data-direction="s" data-type="description" data-view-component="true" class="sr-only position-absolute">View commit details</tool-tip>
 
     </div>
 </div>
     <div data-view-component="true" class="ButtonGroup d-none d-sm-flex">
     <div>
-      <a id="history-link-67a265eed4c6488fb7f1b99d65a66880ed869ed1" href="/apache/httpcomponents-client/tree/67a265eed4c6488fb7f1b99d65a66880ed869ed1" aria-labelledby="tooltip-9fceef72-bbd8-4410-9bc2-cdd01c843a59" data-view-component="true" class="Button Button--iconOnly Button--secondary Button--small">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-code Button-visual">
+      <a id="history-link-67a265eed4c6488fb7f1b99d65a66880ed869ed1" href="/apache/httpcomponents-client/tree/67a265eed4c6488fb7f1b99d65a66880ed869ed1" aria-labelledby="tooltip-9025aca3-2f6f-47d2-b2b1-f2cfd96d4cfd" data-view-component="true" class="Button Button--iconOnly Button--secondary Button--small">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-code Button-visual">
     <path d="m11.28 3.22 4.25 4.25a.75.75 0 0 1 0 1.06l-4.25 4.25a.749.749 0 0 1-1.275-.326.749.749 0 0 1 .215-.734L13.94 8l-3.72-3.72a.749.749 0 0 1 .326-1.275.749.749 0 0 1 .734.215Zm-6.56 0a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042L2.06 8l3.72 3.72a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215L.47 8.53a.75.75 0 0 1 0-1.06Z"></path>
 </svg>
-</a><tool-tip id="tooltip-9fceef72-bbd8-4410-9bc2-cdd01c843a59" for="history-link-67a265eed4c6488fb7f1b99d65a66880ed869ed1" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Browse the repository at this point in the history</tool-tip>
+</a><tool-tip id="tooltip-9025aca3-2f6f-47d2-b2b1-f2cfd96d4cfd" for="history-link-67a265eed4c6488fb7f1b99d65a66880ed869ed1" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Browse the repository at this point in the history</tool-tip>
 
     </div>
 </div>  </div>
 </li>
 
             <li class="Box-row Box-row--focus-gray mt-0 d-flex js-commits-list-item js-navigation-item"
-    data-channel="eyJjIjoicmVwbzoyMDY0MDI6Y29tbWl0OjhhNzllYWE5ZmZiN2U5NzFkODg3Y2ZlMjllOWFkM2VmYTEwNjhlOTEiLCJ0IjoxNzk4MTk0NDEwfQ==--24b4e31cbc9b21f9994c590b88f31e8b0bc0879e4255c06db1c5b6634bba17a5"
+    data-channel="eyJjIjoicmVwbzoyMDY0MDI6Y29tbWl0OjhhNzllYWE5ZmZiN2U5NzFkODg3Y2ZlMjllOWFkM2VmYTEwNjhlOTEiLCJ0IjoxNzk4MzY2NDc3fQ==--b034a48bf21729222bf6030ccbfee8fdacc30cf78cabe5a58849276d69f6c879"
     data-url="/apache/httpcomponents-client/commits/8a79eaa9ffb7e971d887cfe29e9ad3efa1068e91/commits_list_item"
     
     
@@ -1862,22 +1862,22 @@
 
     <action-menu data-select-variant="none" data-view-component="true" class="d-flex d-sm-none">
   <focus-group direction="vertical" mnemonics retain>
-    <button id="action-menu-a641f144-6dff-4e7d-ba6e-dbe448e93f0f-button" popovertarget="action-menu-a641f144-6dff-4e7d-ba6e-dbe448e93f0f-overlay" aria-controls="action-menu-a641f144-6dff-4e7d-ba6e-dbe448e93f0f-list" aria-haspopup="true" aria-labelledby="tooltip-44250603-7f5b-4586-bb93-92a3553db3eb" type="button" data-view-component="true" class="Button Button--iconOnly Button--invisible Button--small">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-kebab-horizontal Button-visual">
+    <button id="action-menu-70c8b0a8-2025-4f4f-94dc-e4fd55a73596-button" popovertarget="action-menu-70c8b0a8-2025-4f4f-94dc-e4fd55a73596-overlay" aria-controls="action-menu-70c8b0a8-2025-4f4f-94dc-e4fd55a73596-list" aria-haspopup="true" aria-labelledby="tooltip-152a9532-3a22-4975-aae7-684dc38bebe8" type="button" data-view-component="true" class="Button Button--iconOnly Button--invisible Button--small">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-kebab-horizontal Button-visual">
     <path d="M8 9a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3ZM1.5 9a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Zm13 0a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z"></path>
 </svg>
-</button><tool-tip id="tooltip-44250603-7f5b-4586-bb93-92a3553db3eb" for="action-menu-a641f144-6dff-4e7d-ba6e-dbe448e93f0f-button" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Configuration menu</tool-tip>
+</button><tool-tip id="tooltip-152a9532-3a22-4975-aae7-684dc38bebe8" for="action-menu-70c8b0a8-2025-4f4f-94dc-e4fd55a73596-button" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Configuration menu</tool-tip>
 
 
-<anchored-position data-target="action-menu.overlay" id="action-menu-a641f144-6dff-4e7d-ba6e-dbe448e93f0f-overlay" anchor="action-menu-a641f144-6dff-4e7d-ba6e-dbe448e93f0f-button" align="start" side="outside-bottom" anchor-offset="normal" popover="auto" data-view-component="true">
+<anchored-position data-target="action-menu.overlay" id="action-menu-70c8b0a8-2025-4f4f-94dc-e4fd55a73596-overlay" anchor="action-menu-70c8b0a8-2025-4f4f-94dc-e4fd55a73596-button" align="start" side="outside-bottom" anchor-offset="normal" popover="auto" data-view-component="true">
   <div data-view-component="true" class="Overlay Overlay--size-auto">
     
       <div data-view-component="true" class="Overlay-body Overlay-body--paddingNone">          <action-list>
   <div data-view-component="true">
-    <ul aria-labelledby="action-menu-a641f144-6dff-4e7d-ba6e-dbe448e93f0f-button" id="action-menu-a641f144-6dff-4e7d-ba6e-dbe448e93f0f-list" role="menu" data-view-component="true" class="ActionListWrap--inset ActionListWrap">
+    <ul aria-labelledby="action-menu-70c8b0a8-2025-4f4f-94dc-e4fd55a73596-button" id="action-menu-70c8b0a8-2025-4f4f-94dc-e4fd55a73596-list" role="menu" data-view-component="true" class="ActionListWrap--inset ActionListWrap">
                 <li data-targets="action-list.items" role="none" data-view-component="true" class="ActionListItem">
     
     
-    <a tabindex="-1" id="item-a6e34fdb-7488-44f5-b45d-49e15e20ffd0" href="/apache/httpcomponents-client/commit/8a79eaa9ffb7e971d887cfe29e9ad3efa1068e91" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
+    <a tabindex="-1" id="item-ae5159ae-76b8-4f82-9e5a-cba63bd3e746" href="/apache/httpcomponents-client/commit/8a79eaa9ffb7e971d887cfe29e9ad3efa1068e91" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
         <span class="ActionListItem-visual ActionListItem-visual--leading">
           <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-git-commit">
     <path d="M11.93 8.5a4.002 4.002 0 0 1-7.86 0H.75a.75.75 0 0 1 0-1.5h3.32a4.002 4.002 0 0 1 7.86 0h3.32a.75.75 0 0 1 0 1.5Zm-1.43-.75a2.5 2.5 0 1 0-5 0 2.5 2.5 0 0 0 5 0Z"></path>
@@ -1893,7 +1893,7 @@
                 <li data-targets="action-list.items" role="none" data-view-component="true" class="ActionListItem">
     
     
-    <clipboard-copy value="8a79eaa9ffb7e971d887cfe29e9ad3efa1068e91" tabindex="-1" id="item-f6be75ef-0675-4106-802d-e40d3f02d8db" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
+    <clipboard-copy value="8a79eaa9ffb7e971d887cfe29e9ad3efa1068e91" tabindex="-1" id="item-c62cab2d-212b-4d3f-819d-af8e308b61de" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
         <span class="ActionListItem-visual ActionListItem-visual--leading">
           <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-copy">
     <path d="M0 6.75C0 5.784.784 5 1.75 5h1.5a.75.75 0 0 1 0 1.5h-1.5a.25.25 0 0 0-.25.25v7.5c0 .138.112.25.25.25h7.5a.25.25 0 0 0 .25-.25v-1.5a.75.75 0 0 1 1.5 0v1.5A1.75 1.75 0 0 1 9.25 16h-7.5A1.75 1.75 0 0 1 0 14.25Z"></path><path d="M5 1.75C5 .784 5.784 0 6.75 0h7.5C15.216 0 16 .784 16 1.75v7.5A1.75 1.75 0 0 1 14.25 11h-7.5A1.75 1.75 0 0 1 5 9.25Zm1.75-.25a.25.25 0 0 0-.25.25v7.5c0 .138.112.25.25.25h7.5a.25.25 0 0 0 .25-.25v-7.5a.25.25 0 0 0-.25-.25Z"></path>
@@ -1909,7 +1909,7 @@
                 <li data-targets="action-list.items" role="none" data-view-component="true" class="ActionListItem">
     
     
-    <a tabindex="-1" id="item-c47572f3-1ca9-4741-9247-9c70016c3f75" href="/apache/httpcomponents-client/tree/8a79eaa9ffb7e971d887cfe29e9ad3efa1068e91" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
+    <a tabindex="-1" id="item-cc933943-1267-4e99-92d9-f5c806cad849" href="/apache/httpcomponents-client/tree/8a79eaa9ffb7e971d887cfe29e9ad3efa1068e91" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
         <span class="ActionListItem-visual ActionListItem-visual--leading">
           <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-code">
     <path d="m11.28 3.22 4.25 4.25a.75.75 0 0 1 0 1.06l-4.25 4.25a.749.749 0 0 1-1.275-.326.749.749 0 0 1 .215-.734L13.94 8l-3.72-3.72a.749.749 0 0 1 .326-1.275.749.749 0 0 1 .734.215Zm-6.56 0a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042L2.06 8l3.72 3.72a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215L.47 8.53a.75.75 0 0 1 0-1.06Z"></path>
@@ -1941,23 +1941,23 @@
     <path d="M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z"></path>
 </svg>
 </clipboard-copy>  <div aria-live="polite" aria-atomic="true" class="sr-only" data-clipboard-copy-feedback></div>
-</span><tool-tip id="tooltip-f9d7f799-4a4f-40a6-8d4b-22e824ad9847" for="copy-commit-8a79eaa9ffb7e971d887cfe29e9ad3efa1068e91" popover="manual" data-direction="s" data-type="description" data-view-component="true" class="sr-only position-absolute">Copy the full SHA</tool-tip>
+</span><tool-tip id="tooltip-01f3e766-1ccb-4c82-83bf-939ceba64ad7" for="copy-commit-8a79eaa9ffb7e971d887cfe29e9ad3efa1068e91" popover="manual" data-direction="s" data-type="description" data-view-component="true" class="sr-only position-absolute">Copy the full SHA</tool-tip>
 
     </div>
     <div>
       <a id="commit-details-8a79eaa9ffb7e971d887cfe29e9ad3efa1068e91" href="/apache/httpcomponents-client/commit/8a79eaa9ffb7e971d887cfe29e9ad3efa1068e91" data-view-component="true" class="Button--secondary Button--small Button text-mono f6">  <span class="Button-content">
     <span class="Button-label">8a79eaa</span>
   </span>
-</a><tool-tip id="tooltip-90df3145-a16e-41c0-b8fa-165e85c598c9" for="commit-details-8a79eaa9ffb7e971d887cfe29e9ad3efa1068e91" popover="manual" data-direction="s" data-type="description" data-view-component="true" class="sr-only position-absolute">View commit details</tool-tip>
+</a><tool-tip id="tooltip-523103a9-715b-438b-ad7e-7d9c9ffb7795" for="commit-details-8a79eaa9ffb7e971d887cfe29e9ad3efa1068e91" popover="manual" data-direction="s" data-type="description" data-view-component="true" class="sr-only position-absolute">View commit details</tool-tip>
 
     </div>
 </div>
     <div data-view-component="true" class="ButtonGroup d-none d-sm-flex">
     <div>
-      <a id="history-link-8a79eaa9ffb7e971d887cfe29e9ad3efa1068e91" href="/apache/httpcomponents-client/tree/8a79eaa9ffb7e971d887cfe29e9ad3efa1068e91" aria-labelledby="tooltip-39938cc8-ec4d-4abf-b9fc-b319fe665fce" data-view-component="true" class="Button Button--iconOnly Button--secondary Button--small">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-code Button-visual">
+      <a id="history-link-8a79eaa9ffb7e971d887cfe29e9ad3efa1068e91" href="/apache/httpcomponents-client/tree/8a79eaa9ffb7e971d887cfe29e9ad3efa1068e91" aria-labelledby="tooltip-4710dfea-ffe4-40c4-9cf1-1999db8abe88" data-view-component="true" class="Button Button--iconOnly Button--secondary Button--small">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-code Button-visual">
     <path d="m11.28 3.22 4.25 4.25a.75.75 0 0 1 0 1.06l-4.25 4.25a.749.749 0 0 1-1.275-.326.749.749 0 0 1 .215-.734L13.94 8l-3.72-3.72a.749.749 0 0 1 .326-1.275.749.749 0 0 1 .734.215Zm-6.56 0a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042L2.06 8l3.72 3.72a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215L.47 8.53a.75.75 0 0 1 0-1.06Z"></path>
 </svg>
-</a><tool-tip id="tooltip-39938cc8-ec4d-4abf-b9fc-b319fe665fce" for="history-link-8a79eaa9ffb7e971d887cfe29e9ad3efa1068e91" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Browse the repository at this point in the history</tool-tip>
+</a><tool-tip id="tooltip-4710dfea-ffe4-40c4-9cf1-1999db8abe88" for="history-link-8a79eaa9ffb7e971d887cfe29e9ad3efa1068e91" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Browse the repository at this point in the history</tool-tip>
 
     </div>
 </div>  </div>
@@ -1970,7 +1970,7 @@
         </div>
 
   <div id="files_bucket" class="files-bucket " >
-    <include-fragment aria-label="Loading Files" src="/apache/httpcomponents-client/compare/file-list?range=rel%2Fv5.5.1...rel%2Fv5.5.2" data-nonce="v2:031f30ff-cdd2-c0b7-a796-e4e110daa96a" data-view-component="true">
+    <include-fragment aria-label="Loading Files" src="/apache/httpcomponents-client/compare/file-list?range=rel%2Fv5.5.1...rel%2Fv5.5.2" data-nonce="v2:8feb8f91-3c72-14a7-774c-e738d1b778c8" data-view-component="true">
   
       <div data-hide-on-error>
         <span data-view-component="true">

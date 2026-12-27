@@ -78,13 +78,13 @@
   <meta name="route-pattern" content="/:user_id(.:format)" data-turbo-transient>
   <meta name="route-controller" content="profiles" data-turbo-transient>
   <meta name="route-action" content="show" data-turbo-transient>
-  <meta name="fetch-nonce" content="v2:838052e8-098f-3bcf-d26f-1da9aa208b6d">
+  <meta name="fetch-nonce" content="v2:9cb91610-fd87-d1e4-9504-0d7920aa99ea">
 
     
   <meta name="current-catalog-service-hash" content="4a1c50a83cf6cc4b55b6b9c53e553e3f847c876b87fb333f71f5d05db8f1a7db">
 
 
-  <meta name="request-id" content="9008:3D6A1E:CBE50A:EB3997:6B2E4504" data-pjax-transient="true"/><meta name="html-safe-nonce" content="d7fe90ea7c72d3f0f7501e046b47ad306f7413db6ad438ea0ecf36f4574c61a6" data-pjax-transient="true"/><meta name="visitor-payload" content="eyJyZWZlcnJlciI6IiIsInJlcXVlc3RfaWQiOiI5MDA4OjNENkExRTpDQkU1MEE6RUIzOTk3OjZCMkU0NTA0IiwidmlzaXRvcl9pZCI6IjM4NjQ2OTkwNDYwNDI5NDQ3MTkiLCJyZWdpb25fZWRnZSI6ImlhZCIsInJlZ2lvbl9yZW5kZXIiOiJpYWQifQ==" data-pjax-transient="true"/><meta name="visitor-hmac" content="b115a9207fca819e4ad15a612129bce9b737ca10a82ad4a86d14fe808a1cfd80" data-pjax-transient="true"/>
+  <meta name="request-id" content="2800:342F8B:5DDC4D8:6CB0F68:6B30E529" data-pjax-transient="true"/><meta name="html-safe-nonce" content="8ef931fc14443b5407d43f9dc27fca8723df82743787df4e4a6761dcc511b9e7" data-pjax-transient="true"/><meta name="visitor-payload" content="eyJyZWZlcnJlciI6IiIsInJlcXVlc3RfaWQiOiIyODAwOjM0MkY4Qjo1RERDNEQ4OjZDQjBGNjg6NkIzMEU1MjkiLCJ2aXNpdG9yX2lkIjoiMzQ1MDYxMTQ4NjU3NTA5Mjk3NyIsInJlZ2lvbl9lZGdlIjoiaWFkIiwicmVnaW9uX3JlbmRlciI6ImlhZCJ9" data-pjax-transient="true"/><meta name="visitor-hmac" content="1f21b7d32e73fbc8347c35047a1135e7c07bd80bb02c4f6e763101f72f918314" data-pjax-transient="true"/>
 
 
 
@@ -257,10 +257,10 @@
           <span class="js-stale-session-flash-signed-out" hidden>You signed out in another tab or window. <a class="Link--inTextBlock" href="">Reload</a> to refresh your session.</span>
           <span class="js-stale-session-flash-switched" hidden>You switched accounts on another tab or window. <a class="Link--inTextBlock" href="">Reload</a> to refresh your session.</span>
 
-    <button id="icon-button-79f208c1-f452-494f-975b-56739395dc87" aria-labelledby="tooltip-03598a80-879c-429b-8a66-dc406d4b9238" type="button" data-view-component="true" class="Button Button--iconOnly Button--invisible Button--medium flash-close js-flash-close">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-x Button-visual">
+    <button id="icon-button-8c6f86af-5b75-41a1-9bbc-601dfc38b656" aria-labelledby="tooltip-be7831d7-f51d-4c95-9878-6638eaad1396" type="button" data-view-component="true" class="Button Button--iconOnly Button--invisible Button--medium flash-close js-flash-close">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-x Button-visual">
     <path d="M3.72 3.72a.75.75 0 0 1 1.06 0L8 6.94l3.22-3.22a.749.749 0 0 1 1.275.326.749.749 0 0 1-.215.734L9.06 8l3.22 3.22a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215L8 9.06l-3.22 3.22a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042L6.94 8 3.72 4.78a.75.75 0 0 1 0-1.06Z"></path>
 </svg>
-</button><tool-tip id="tooltip-03598a80-879c-429b-8a66-dc406d4b9238" for="icon-button-79f208c1-f452-494f-975b-56739395dc87" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Dismiss alert</tool-tip>
+</button><tool-tip id="tooltip-be7831d7-f51d-4c95-9878-6638eaad1396" for="icon-button-8c6f86af-5b75-41a1-9bbc-601dfc38b656" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Dismiss alert</tool-tip>
 
 
   
@@ -556,32 +556,32 @@
     
     
       <div class="border-top color-border-muted tmp-pt-3 tmp-mt-3 clearfix">
-  <button id="dialog-show-dialog-4fd397b9-b99d-4f93-b482-a09f052706b6" data-show-dialog-id="dialog-4fd397b9-b99d-4f93-b482-a09f052706b6" type="button" data-view-component="true" class="Button--link Button--medium Button color-fg-muted">  <span class="Button-content">
+  <button id="dialog-show-dialog-d4ac8c51-dda2-4e32-91e0-001af9eee52e" data-show-dialog-id="dialog-d4ac8c51-dda2-4e32-91e0-001af9eee52e" type="button" data-view-component="true" class="Button--link Button--medium Button color-fg-muted">  <span class="Button-content">
     <span class="Button-label">Block or report user</span>
   </span>
 </button>
 
 <dialog-helper>
-  <dialog variant="narrow" id="dialog-4fd397b9-b99d-4f93-b482-a09f052706b6" aria-modal="true" aria-labelledby="dialog-4fd397b9-b99d-4f93-b482-a09f052706b6-title" aria-describedby="dialog-4fd397b9-b99d-4f93-b482-a09f052706b6-description" data-view-component="true" class="Overlay Overlay-whenNarrow Overlay--size-medium-portrait Overlay--motion-scaleFade Overlay--disableScroll">
+  <dialog variant="narrow" id="dialog-d4ac8c51-dda2-4e32-91e0-001af9eee52e" aria-modal="true" aria-labelledby="dialog-d4ac8c51-dda2-4e32-91e0-001af9eee52e-title" aria-describedby="dialog-d4ac8c51-dda2-4e32-91e0-001af9eee52e-description" data-view-component="true" class="Overlay Overlay-whenNarrow Overlay--size-medium-portrait Overlay--motion-scaleFade Overlay--disableScroll">
     <div data-view-component="true" class="Overlay-header">
   <div class="Overlay-headerContentWrap">
     <div class="Overlay-titleWrap">
-      <h1 class="Overlay-title " id="dialog-4fd397b9-b99d-4f93-b482-a09f052706b6-title">
+      <h1 class="Overlay-title " id="dialog-d4ac8c51-dda2-4e32-91e0-001af9eee52e-title">
         Block or report narcismatei
       </h1>
         
     </div>
     <div class="Overlay-actionWrap">
-      <button data-close-dialog-id="dialog-4fd397b9-b99d-4f93-b482-a09f052706b6" aria-label="Close" aria-label="Close" type="button" data-view-component="true" class="close-button Overlay-closeButton"><svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-x">
+      <button data-close-dialog-id="dialog-d4ac8c51-dda2-4e32-91e0-001af9eee52e" aria-label="Close" aria-label="Close" type="button" data-view-component="true" class="close-button Overlay-closeButton"><svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-x">
     <path d="M3.72 3.72a.75.75 0 0 1 1.06 0L8 6.94l3.22-3.22a.749.749 0 0 1 1.275.326.749.749 0 0 1-.215.734L9.06 8l3.22 3.22a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215L8 9.06l-3.22 3.22a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042L6.94 8 3.72 4.78a.75.75 0 0 1 0-1.06Z"></path>
 </svg></button>
     </div>
   </div>
   
 </div>
-      <scrollable-region data-labelled-by="dialog-4fd397b9-b99d-4f93-b482-a09f052706b6-title">
+      <scrollable-region data-labelled-by="dialog-d4ac8c51-dda2-4e32-91e0-001af9eee52e-title">
         <div data-view-component="true" class="Overlay-body">      <div class="border-bottom">
-        <!-- '"` --><!-- </textarea></xmp> --></option></form><form class="tmp-mb-3" data-turbo="false" action="/settings/blocked_users" accept-charset="UTF-8" method="post"><input type="hidden" name="authenticity_token" value="TXT4y1oixHG9n7Vv7ubEuvn9_LiW_GQJ-OGpDiS6HIcrr3BgQ94Zh4cOsexhQaYeSGCw55heBRibIRFm5ds44w" autocomplete="off" />
+        <!-- '"` --><!-- </textarea></xmp> --></option></form><form class="tmp-mb-3" data-turbo="false" action="/settings/blocked_users" accept-charset="UTF-8" method="post"><input type="hidden" name="authenticity_token" value="5gyOjQFUrhNPTOKLXXILqeblPOHrRT-QxjwHBStlmaghwGsrdT3EnXST7WYzswZj8A461fYTkarGWidALcOQoQ" autocomplete="off" />
             <input type="hidden" name="login" value="narcismatei">
           <input type="hidden" name="return_to" value="/narcismatei">
           <input type="hidden" name="navigation_source" value="user_profile">
@@ -602,11 +602,11 @@
 
             <div class="mt-2 mb-2">
               <div class="FormControl-checkbox-wrap">
-  <input name="close_content" type="hidden" value="off" autocomplete="off" /><input aria-describedby="caption-0c7ce722-c69f-4cc7-a875-06d655161e22" id="close_content" class="FormControl-checkbox" type="checkbox" value="1" name="close_content" />
+  <input name="close_content" type="hidden" value="off" autocomplete="off" /><input aria-describedby="caption-f4f759bd-2d99-4ed1-8743-9dd2c190580d" id="close_content" class="FormControl-checkbox" type="checkbox" value="1" name="close_content" />
   <span class="FormControl-checkbox-labelWrap">
     <label for="close_content" class="FormControl-label">
       Close all issues, pull requests, and discussions opened by this user
-</label>        <span class="FormControl-caption" id="caption-0c7ce722-c69f-4cc7-a875-06d655161e22">
+</label>        <span class="FormControl-caption" id="caption-f4f759bd-2d99-4ed1-8743-9dd2c190580d">
       Content in all repositories owned by your account will be closed.
   </span>
 
@@ -617,14 +617,14 @@
             <div class="mt-2 mb-2">
               <primer-text-area>
     <div class="FormControl width-full FormControl--fullWidth">
-      <label for="new-block-note-from-sidebar" id="label-f35b7a46-3791-4a29-9156-edc076a742ab" class="FormControl-label">
+      <label for="new-block-note-from-sidebar" id="label-e915f405-7dd2-471f-a898-7dbab1444df6" class="FormControl-label">
         Add an optional note
 </label>    
     <div class="FormControl-input-wrap">
-      <textarea id="new-block-note-from-sidebar" maxLength="250" data-test-selector="ignored_user_note_text_field" data-character-limit="250" data-target="primer-text-area.inputElement" style="resize: vertical" aria-describedby="validation-f35b7a46-3791-4a29-9156-edc076a742ab caption-f35b7a46-3791-4a29-9156-edc076a742ab" class="form-control FormControl-input FormControl-textarea js-ignored-user-note-field" name="note">
+      <textarea id="new-block-note-from-sidebar" maxLength="250" data-test-selector="ignored_user_note_text_field" data-character-limit="250" data-target="primer-text-area.inputElement" style="resize: vertical" aria-describedby="validation-e915f405-7dd2-471f-a898-7dbab1444df6 caption-e915f405-7dd2-471f-a898-7dbab1444df6" class="form-control FormControl-input FormControl-textarea js-ignored-user-note-field" name="note">
 </textarea>
 </div>
-      <div class="FormControl-inlineValidation" id="validation-f35b7a46-3791-4a29-9156-edc076a742ab" hidden="hidden">
+      <div class="FormControl-inlineValidation" id="validation-e915f405-7dd2-471f-a898-7dbab1444df6" hidden="hidden">
   <span class="FormControl-inlineValidation--visual" data-target="" hidden><svg aria-hidden="true" data-component="Octicon" height="12" viewBox="0 0 12 12" version="1.1" width="12" data-view-component="true" class="octicon octicon-check-circle-fill">
     <path d="M6 0a6 6 0 1 1 0 12A6 6 0 0 1 6 0Zm-.705 8.737L9.63 4.403 8.392 3.166 5.295 6.263l-1.7-1.702L2.356 5.8l2.938 2.938Z"></path>
 </svg></span>
@@ -633,7 +633,7 @@
 </svg></span>
   <span></span>
 </div>
-      <span class="FormControl-caption" id="caption-f35b7a46-3791-4a29-9156-edc076a742ab">
+      <span class="FormControl-caption" id="caption-e915f405-7dd2-471f-a898-7dbab1444df6">
       Maximum 250 characters. Please don’t include any personal information such as legal names or email addresses. This note will only be visible to you.
   </span>
 
@@ -795,7 +795,7 @@
           <div class="d-flex v-align-middle mr-2">
             <span data-view-component="true" class="position-relative"><a id="28127270" href="/narcismatei/photocapture" data-view-component="true" class="min-width-0 Link text-bold flex-auto wb-break-all"><span class="repo" >
                 photocapture
-              </span></a>  <tool-tip id="tooltip-773b2366-3c37-419b-a5fb-fae69c15a271" for="28127270" popover="manual" data-direction="n" data-type="description" data-view-component="true" class="sr-only position-absolute">photocapture</tool-tip></span>            <span class="flex-auto text-right">
+              </span></a>  <tool-tip id="tooltip-39d18dcb-8b42-43c5-b2b5-2019e4723754" for="28127270" popover="manual" data-direction="n" data-type="description" data-view-component="true" class="sr-only position-absolute">photocapture</tool-tip></span>            <span class="flex-auto text-right">
               <span></span><span class="Label Label--secondary v-align-middle ">Public</span>
             </span>
           </div>
@@ -821,7 +821,7 @@
           <div class="d-flex v-align-middle mr-2">
             <span data-view-component="true" class="position-relative"><a id="32321617" href="/narcismatei/hotelagg" data-view-component="true" class="min-width-0 Link text-bold flex-auto wb-break-all"><span class="repo" >
                 hotelagg
-              </span></a>  <tool-tip id="tooltip-7c98c9f7-49af-476a-92bb-0dfad3b97588" for="32321617" popover="manual" data-direction="n" data-type="description" data-view-component="true" class="sr-only position-absolute">hotelagg</tool-tip></span>            <span class="flex-auto text-right">
+              </span></a>  <tool-tip id="tooltip-5fcd638c-b30d-496e-9188-55339b409cbb" for="32321617" popover="manual" data-direction="n" data-type="description" data-view-component="true" class="sr-only position-absolute">hotelagg</tool-tip></span>            <span class="flex-auto text-right">
               <span></span><span class="Label Label--secondary v-align-middle ">Public</span>
             </span>
           </div>
@@ -847,7 +847,7 @@
           <div class="d-flex v-align-middle mr-2">
             <span data-view-component="true" class="position-relative"><a id="55921504" href="/narcismatei/API-NG-sample-code" data-view-component="true" class="min-width-0 Link text-bold flex-auto wb-break-all"><span class="repo" >
                 API-NG-sample-code
-              </span></a>  <tool-tip id="tooltip-f9d086c1-bddf-41fd-8df2-a685a4ef92f1" for="55921504" popover="manual" data-direction="n" data-type="description" data-view-component="true" class="sr-only position-absolute">API-NG-sample-code</tool-tip></span>            <span class="flex-auto text-right">
+              </span></a>  <tool-tip id="tooltip-4962897b-0fb7-4cb8-8bef-56889cb28fcf" for="55921504" popover="manual" data-direction="n" data-type="description" data-view-component="true" class="sr-only position-absolute">API-NG-sample-code</tool-tip></span>            <span class="flex-auto text-right">
               <span></span><span class="Label Label--secondary v-align-middle ">Public</span>
             </span>
           </div>
@@ -881,7 +881,7 @@
           <div class="d-flex v-align-middle mr-2">
             <span data-view-component="true" class="position-relative"><a id="75387045" href="/narcismatei/qbit-microservices-examples" data-view-component="true" class="min-width-0 Link text-bold flex-auto wb-break-all"><span class="repo" >
                 qbit-microservices-examples
-              </span></a>  <tool-tip id="tooltip-6779cb7a-4ce0-4d0d-995f-52d7cf1dd1dd" for="75387045" popover="manual" data-direction="n" data-type="description" data-view-component="true" class="sr-only position-absolute">qbit-microservices-examples</tool-tip></span>            <span class="flex-auto text-right">
+              </span></a>  <tool-tip id="tooltip-fdd206ea-d511-49b2-b766-40e00f3be6fe" for="75387045" popover="manual" data-direction="n" data-type="description" data-view-component="true" class="sr-only position-absolute">qbit-microservices-examples</tool-tip></span>            <span class="flex-auto text-right">
               <span></span><span class="Label Label--secondary v-align-middle ">Public</span>
             </span>
           </div>
@@ -911,7 +911,7 @@
 </div>
 
 <div class="tmp-mt-4 position-relative">
-      <include-fragment src="/narcismatei?action=show&amp;controller=profiles&amp;tab=contributions&amp;user_id=narcismatei" data-nonce="v2:838052e8-098f-3bcf-d26f-1da9aa208b6d" data-view-component="true">
+      <include-fragment src="/narcismatei?action=show&amp;controller=profiles&amp;tab=contributions&amp;user_id=narcismatei" data-nonce="v2:9cb91610-fd87-d1e4-9504-0d7920aa99ea" data-view-component="true">
   
         <div class="text-center" data-hide-on-error>
           <span data-view-component="true">

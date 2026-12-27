@@ -78,13 +78,13 @@
   <meta name="route-pattern" content="/:user_id(.:format)" data-turbo-transient>
   <meta name="route-controller" content="profiles" data-turbo-transient>
   <meta name="route-action" content="show" data-turbo-transient>
-  <meta name="fetch-nonce" content="v2:be66b2a3-5a6f-9ad7-f100-608e472874d4">
+  <meta name="fetch-nonce" content="v2:67c2cefd-7e09-d045-b565-81030b4f9905">
 
     
   <meta name="current-catalog-service-hash" content="4a1c50a83cf6cc4b55b6b9c53e553e3f847c876b87fb333f71f5d05db8f1a7db">
 
 
-  <meta name="request-id" content="9008:3D6A1E:CBB4C9:EB02F7:6B2E44F5" data-pjax-transient="true"/><meta name="html-safe-nonce" content="d7fe90ea7c72d3f0f7501e046b47ad306f7413db6ad438ea0ecf36f4574c61a6" data-pjax-transient="true"/><meta name="visitor-payload" content="eyJyZWZlcnJlciI6IiIsInJlcXVlc3RfaWQiOiI5MDA4OjNENkExRTpDQkI0Qzk6RUIwMkY3OjZCMkU0NEY1IiwidmlzaXRvcl9pZCI6IjM4NjQ2OTkwNDYwNDI5NDQ3MTkiLCJyZWdpb25fZWRnZSI6ImlhZCIsInJlZ2lvbl9yZW5kZXIiOiJpYWQifQ==" data-pjax-transient="true"/><meta name="visitor-hmac" content="4ceacce4d401d9e609cc9cd0ed1226cc0fa5afc8631afa18f9e690256714ac5d" data-pjax-transient="true"/>
+  <meta name="request-id" content="2800:342F8B:5DD904F:6CAD309:6B30E519" data-pjax-transient="true"/><meta name="html-safe-nonce" content="8ef931fc14443b5407d43f9dc27fca8723df82743787df4e4a6761dcc511b9e7" data-pjax-transient="true"/><meta name="visitor-payload" content="eyJyZWZlcnJlciI6IiIsInJlcXVlc3RfaWQiOiIyODAwOjM0MkY4Qjo1REQ5MDRGOjZDQUQzMDk6NkIzMEU1MTkiLCJ2aXNpdG9yX2lkIjoiMzQ1MDYxMTQ4NjU3NTA5Mjk3NyIsInJlZ2lvbl9lZGdlIjoiaWFkIiwicmVnaW9uX3JlbmRlciI6ImlhZCJ9" data-pjax-transient="true"/><meta name="visitor-hmac" content="a52796d1cb28d2b66195fc2802496302310f26c470013000f2b79ca1e2a392a3" data-pjax-transient="true"/>
 
 
 
@@ -257,10 +257,10 @@
           <span class="js-stale-session-flash-signed-out" hidden>You signed out in another tab or window. <a class="Link--inTextBlock" href="">Reload</a> to refresh your session.</span>
           <span class="js-stale-session-flash-switched" hidden>You switched accounts on another tab or window. <a class="Link--inTextBlock" href="">Reload</a> to refresh your session.</span>
 
-    <button id="icon-button-f25f2110-494f-446e-a134-b65dcc8a7051" aria-labelledby="tooltip-e4cced3e-1899-44df-859f-73cfd5b50285" type="button" data-view-component="true" class="Button Button--iconOnly Button--invisible Button--medium flash-close js-flash-close">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-x Button-visual">
+    <button id="icon-button-e3b99523-f0e9-4bb9-9327-5d63dd26985c" aria-labelledby="tooltip-363d3a93-d7ed-4910-b0f0-02b36539e9d0" type="button" data-view-component="true" class="Button Button--iconOnly Button--invisible Button--medium flash-close js-flash-close">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-x Button-visual">
     <path d="M3.72 3.72a.75.75 0 0 1 1.06 0L8 6.94l3.22-3.22a.749.749 0 0 1 1.275.326.749.749 0 0 1-.215.734L9.06 8l3.22 3.22a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215L8 9.06l-3.22 3.22a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042L6.94 8 3.72 4.78a.75.75 0 0 1 0-1.06Z"></path>
 </svg>
-</button><tool-tip id="tooltip-e4cced3e-1899-44df-859f-73cfd5b50285" for="icon-button-f25f2110-494f-446e-a134-b65dcc8a7051" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Dismiss alert</tool-tip>
+</button><tool-tip id="tooltip-363d3a93-d7ed-4910-b0f0-02b36539e9d0" for="icon-button-e3b99523-f0e9-4bb9-9327-5d63dd26985c" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Dismiss alert</tool-tip>
 
 
   
@@ -545,32 +545,32 @@
     
     
       <div class="border-top color-border-muted tmp-pt-3 tmp-mt-3 clearfix">
-  <button id="dialog-show-dialog-170fd80e-c774-4191-87ca-7dc262ea9c66" data-show-dialog-id="dialog-170fd80e-c774-4191-87ca-7dc262ea9c66" type="button" data-view-component="true" class="Button--link Button--medium Button color-fg-muted">  <span class="Button-content">
+  <button id="dialog-show-dialog-c85efef2-8047-4a37-9e39-a8ca163d04e9" data-show-dialog-id="dialog-c85efef2-8047-4a37-9e39-a8ca163d04e9" type="button" data-view-component="true" class="Button--link Button--medium Button color-fg-muted">  <span class="Button-content">
     <span class="Button-label">Block or report user</span>
   </span>
 </button>
 
 <dialog-helper>
-  <dialog variant="narrow" id="dialog-170fd80e-c774-4191-87ca-7dc262ea9c66" aria-modal="true" aria-labelledby="dialog-170fd80e-c774-4191-87ca-7dc262ea9c66-title" aria-describedby="dialog-170fd80e-c774-4191-87ca-7dc262ea9c66-description" data-view-component="true" class="Overlay Overlay-whenNarrow Overlay--size-medium-portrait Overlay--motion-scaleFade Overlay--disableScroll">
+  <dialog variant="narrow" id="dialog-c85efef2-8047-4a37-9e39-a8ca163d04e9" aria-modal="true" aria-labelledby="dialog-c85efef2-8047-4a37-9e39-a8ca163d04e9-title" aria-describedby="dialog-c85efef2-8047-4a37-9e39-a8ca163d04e9-description" data-view-component="true" class="Overlay Overlay-whenNarrow Overlay--size-medium-portrait Overlay--motion-scaleFade Overlay--disableScroll">
     <div data-view-component="true" class="Overlay-header">
   <div class="Overlay-headerContentWrap">
     <div class="Overlay-titleWrap">
-      <h1 class="Overlay-title " id="dialog-170fd80e-c774-4191-87ca-7dc262ea9c66-title">
+      <h1 class="Overlay-title " id="dialog-c85efef2-8047-4a37-9e39-a8ca163d04e9-title">
         Block or report argenstijn
       </h1>
         
     </div>
     <div class="Overlay-actionWrap">
-      <button data-close-dialog-id="dialog-170fd80e-c774-4191-87ca-7dc262ea9c66" aria-label="Close" aria-label="Close" type="button" data-view-component="true" class="close-button Overlay-closeButton"><svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-x">
+      <button data-close-dialog-id="dialog-c85efef2-8047-4a37-9e39-a8ca163d04e9" aria-label="Close" aria-label="Close" type="button" data-view-component="true" class="close-button Overlay-closeButton"><svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-x">
     <path d="M3.72 3.72a.75.75 0 0 1 1.06 0L8 6.94l3.22-3.22a.749.749 0 0 1 1.275.326.749.749 0 0 1-.215.734L9.06 8l3.22 3.22a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215L8 9.06l-3.22 3.22a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042L6.94 8 3.72 4.78a.75.75 0 0 1 0-1.06Z"></path>
 </svg></button>
     </div>
   </div>
   
 </div>
-      <scrollable-region data-labelled-by="dialog-170fd80e-c774-4191-87ca-7dc262ea9c66-title">
+      <scrollable-region data-labelled-by="dialog-c85efef2-8047-4a37-9e39-a8ca163d04e9-title">
         <div data-view-component="true" class="Overlay-body">      <div class="border-bottom">
-        <!-- '"` --><!-- </textarea></xmp> --></option></form><form class="tmp-mb-3" data-turbo="false" action="/settings/blocked_users" accept-charset="UTF-8" method="post"><input type="hidden" name="authenticity_token" value="clr-jRIsWinrySdvFg37HF7Jj6LXV4sGmE7aJtTUZeBaR210tSVOB08gWuB_Lh4ZbF3bZWkgicnxVwCre19BtA" autocomplete="off" />
+        <!-- '"` --><!-- </textarea></xmp> --></option></form><form class="tmp-mb-3" data-turbo="false" action="/settings/blocked_users" accept-charset="UTF-8" method="post"><input type="hidden" name="authenticity_token" value="7Bqydp6IcUztw3IjZeqE8xgx0iga6s0XsIq9E7GovrWyCYtZiDbTQg1nZx29CiiLFTe3CXiu4s9XvfWEDuWf2Q" autocomplete="off" />
             <input type="hidden" name="login" value="argenstijn">
           <input type="hidden" name="return_to" value="/argenstijn">
           <input type="hidden" name="navigation_source" value="user_profile">
@@ -591,11 +591,11 @@
 
             <div class="mt-2 mb-2">
               <div class="FormControl-checkbox-wrap">
-  <input name="close_content" type="hidden" value="off" autocomplete="off" /><input aria-describedby="caption-d0d6caf0-f481-4868-8a7b-36866f2e84f4" id="close_content" class="FormControl-checkbox" type="checkbox" value="1" name="close_content" />
+  <input name="close_content" type="hidden" value="off" autocomplete="off" /><input aria-describedby="caption-8c3a9851-7eab-4371-93f3-02d896a993cb" id="close_content" class="FormControl-checkbox" type="checkbox" value="1" name="close_content" />
   <span class="FormControl-checkbox-labelWrap">
     <label for="close_content" class="FormControl-label">
       Close all issues, pull requests, and discussions opened by this user
-</label>        <span class="FormControl-caption" id="caption-d0d6caf0-f481-4868-8a7b-36866f2e84f4">
+</label>        <span class="FormControl-caption" id="caption-8c3a9851-7eab-4371-93f3-02d896a993cb">
       Content in all repositories owned by your account will be closed.
   </span>
 
@@ -606,14 +606,14 @@
             <div class="mt-2 mb-2">
               <primer-text-area>
     <div class="FormControl width-full FormControl--fullWidth">
-      <label for="new-block-note-from-sidebar" id="label-1651d71b-3015-4e15-b92f-d51e3145a14e" class="FormControl-label">
+      <label for="new-block-note-from-sidebar" id="label-4f53947e-2ec8-457d-94f1-8779b6103c8b" class="FormControl-label">
         Add an optional note
 </label>    
     <div class="FormControl-input-wrap">
-      <textarea id="new-block-note-from-sidebar" maxLength="250" data-test-selector="ignored_user_note_text_field" data-character-limit="250" data-target="primer-text-area.inputElement" style="resize: vertical" aria-describedby="validation-1651d71b-3015-4e15-b92f-d51e3145a14e caption-1651d71b-3015-4e15-b92f-d51e3145a14e" class="form-control FormControl-input FormControl-textarea js-ignored-user-note-field" name="note">
+      <textarea id="new-block-note-from-sidebar" maxLength="250" data-test-selector="ignored_user_note_text_field" data-character-limit="250" data-target="primer-text-area.inputElement" style="resize: vertical" aria-describedby="validation-4f53947e-2ec8-457d-94f1-8779b6103c8b caption-4f53947e-2ec8-457d-94f1-8779b6103c8b" class="form-control FormControl-input FormControl-textarea js-ignored-user-note-field" name="note">
 </textarea>
 </div>
-      <div class="FormControl-inlineValidation" id="validation-1651d71b-3015-4e15-b92f-d51e3145a14e" hidden="hidden">
+      <div class="FormControl-inlineValidation" id="validation-4f53947e-2ec8-457d-94f1-8779b6103c8b" hidden="hidden">
   <span class="FormControl-inlineValidation--visual" data-target="" hidden><svg aria-hidden="true" data-component="Octicon" height="12" viewBox="0 0 12 12" version="1.1" width="12" data-view-component="true" class="octicon octicon-check-circle-fill">
     <path d="M6 0a6 6 0 1 1 0 12A6 6 0 0 1 6 0Zm-.705 8.737L9.63 4.403 8.392 3.166 5.295 6.263l-1.7-1.702L2.356 5.8l2.938 2.938Z"></path>
 </svg></span>
@@ -622,7 +622,7 @@
 </svg></span>
   <span></span>
 </div>
-      <span class="FormControl-caption" id="caption-1651d71b-3015-4e15-b92f-d51e3145a14e">
+      <span class="FormControl-caption" id="caption-4f53947e-2ec8-457d-94f1-8779b6103c8b">
       Maximum 250 characters. Please don’t include any personal information such as legal names or email addresses. This note will only be visible to you.
   </span>
 
@@ -775,7 +775,7 @@
           <div class="d-flex v-align-middle mr-2">
             <span data-view-component="true" class="position-relative"><a id="442399460" href="/argenstijn/quarkus-quickstarts" data-view-component="true" class="min-width-0 Link text-bold flex-auto wb-break-all"><span class="repo" >
                 quarkus-quickstarts
-              </span></a>  <tool-tip id="tooltip-98954523-1136-4075-ac5d-e72d43ecaa8d" for="442399460" popover="manual" data-direction="n" data-type="description" data-view-component="true" class="sr-only position-absolute">quarkus-quickstarts</tool-tip></span>            <span class="flex-auto text-right">
+              </span></a>  <tool-tip id="tooltip-7c5a2dad-1e04-4c65-930f-18c085cb959e" for="442399460" popover="manual" data-direction="n" data-type="description" data-view-component="true" class="sr-only position-absolute">quarkus-quickstarts</tool-tip></span>            <span class="flex-auto text-right">
               <span></span><span class="Label Label--secondary v-align-middle ">Public</span>
             </span>
           </div>
@@ -815,7 +815,7 @@
           <div class="d-flex v-align-middle mr-2">
             <span data-view-component="true" class="position-relative"><a id="442489246" href="/argenstijn/vertx-web" data-view-component="true" class="min-width-0 Link text-bold flex-auto wb-break-all"><span class="repo" >
                 vertx-web
-              </span></a>  <tool-tip id="tooltip-6741a0f5-387d-434a-bd7e-3e60c2e0ef79" for="442489246" popover="manual" data-direction="n" data-type="description" data-view-component="true" class="sr-only position-absolute">vertx-web</tool-tip></span>            <span class="flex-auto text-right">
+              </span></a>  <tool-tip id="tooltip-3d70006a-7081-41d7-863c-48348f27c1c9" for="442489246" popover="manual" data-direction="n" data-type="description" data-view-component="true" class="sr-only position-absolute">vertx-web</tool-tip></span>            <span class="flex-auto text-right">
               <span></span><span class="Label Label--secondary v-align-middle ">Public</span>
             </span>
           </div>
@@ -849,7 +849,7 @@
           <div class="d-flex v-align-middle mr-2">
             <span data-view-component="true" class="position-relative"><a id="811863561" href="/argenstijn/quarkus" data-view-component="true" class="min-width-0 Link text-bold flex-auto wb-break-all"><span class="repo" >
                 quarkus
-              </span></a>  <tool-tip id="tooltip-f7eb81f5-8fd0-4009-bfd3-f5668cf2cf27" for="811863561" popover="manual" data-direction="n" data-type="description" data-view-component="true" class="sr-only position-absolute">quarkus</tool-tip></span>            <span class="flex-auto text-right">
+              </span></a>  <tool-tip id="tooltip-68cd2a41-b35c-4dd3-8fb4-34d6e3aa69b7" for="811863561" popover="manual" data-direction="n" data-type="description" data-view-component="true" class="sr-only position-absolute">quarkus</tool-tip></span>            <span class="flex-auto text-right">
               <span></span><span class="Label Label--secondary v-align-middle ">Public</span>
             </span>
           </div>
@@ -879,7 +879,7 @@
 </div>
 
 <div class="tmp-mt-4 position-relative">
-      <include-fragment src="/argenstijn?action=show&amp;controller=profiles&amp;tab=contributions&amp;user_id=argenstijn" data-nonce="v2:be66b2a3-5a6f-9ad7-f100-608e472874d4" data-view-component="true">
+      <include-fragment src="/argenstijn?action=show&amp;controller=profiles&amp;tab=contributions&amp;user_id=argenstijn" data-nonce="v2:67c2cefd-7e09-d045-b565-81030b4f9905" data-view-component="true">
   
         <div class="text-center" data-hide-on-error>
           <span data-view-component="true">

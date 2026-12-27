@@ -84,13 +84,13 @@
   <meta name="route-pattern" content="/:user_id/:repository/compare/:range" data-turbo-transient>
   <meta name="route-controller" content="compare" data-turbo-transient>
   <meta name="route-action" content="show" data-turbo-transient>
-  <meta name="fetch-nonce" content="v2:74169770-1fbb-6005-6028-79d8b248be9c">
+  <meta name="fetch-nonce" content="v2:9297c88b-ecf6-3d82-61c6-0dddf6dc72a0">
 
     
   <meta name="current-catalog-service-hash" content="ae870bc5e265a340912cde392f23dad3671a0a881730ffdadd82f2f57d81641b">
 
 
-  <meta name="request-id" content="9008:3D6A1E:CB4F2A:EA8FA8:6B2E44D6" data-pjax-transient="true"/><meta name="html-safe-nonce" content="d7fe90ea7c72d3f0f7501e046b47ad306f7413db6ad438ea0ecf36f4574c61a6" data-pjax-transient="true"/><meta name="visitor-payload" content="eyJyZWZlcnJlciI6IiIsInJlcXVlc3RfaWQiOiI5MDA4OjNENkExRTpDQjRGMkE6RUE4RkE4OjZCMkU0NEQ2IiwidmlzaXRvcl9pZCI6IjM4NjQ2OTkwNDYwNDI5NDQ3MTkiLCJyZWdpb25fZWRnZSI6ImlhZCIsInJlZ2lvbl9yZW5kZXIiOiJpYWQifQ==" data-pjax-transient="true"/><meta name="visitor-hmac" content="17e806b6e05d31ffef23a1c05d602c3ad212be7ce34d3446d2acd718a6bad604" data-pjax-transient="true"/>
+  <meta name="request-id" content="2800:342F8B:5DD2C93:6CA6069:6B30E4F9" data-pjax-transient="true"/><meta name="html-safe-nonce" content="8ef931fc14443b5407d43f9dc27fca8723df82743787df4e4a6761dcc511b9e7" data-pjax-transient="true"/><meta name="visitor-payload" content="eyJyZWZlcnJlciI6IiIsInJlcXVlc3RfaWQiOiIyODAwOjM0MkY4Qjo1REQyQzkzOjZDQTYwNjk6NkIzMEU0RjkiLCJ2aXNpdG9yX2lkIjoiMzQ1MDYxMTQ4NjU3NTA5Mjk3NyIsInJlZ2lvbl9lZGdlIjoiaWFkIiwicmVnaW9uX3JlbmRlciI6ImlhZCJ9" data-pjax-transient="true"/><meta name="visitor-hmac" content="3b6c0f6eb09a8978bee4e188340cb34570d23876168b7bb27c41c94408be5dc3" data-pjax-transient="true"/>
 
 
     <meta name="hovercard-subject-tag" content="repository:22525984" data-turbo-transient>
@@ -269,10 +269,10 @@
           <span class="js-stale-session-flash-signed-out" hidden>You signed out in another tab or window. <a class="Link--inTextBlock" href="">Reload</a> to refresh your session.</span>
           <span class="js-stale-session-flash-switched" hidden>You switched accounts on another tab or window. <a class="Link--inTextBlock" href="">Reload</a> to refresh your session.</span>
 
-    <button id="icon-button-88731204-9741-448b-85bc-9c8bafb28587" aria-labelledby="tooltip-1b7a802a-e86d-4300-a73d-556a3de235d4" type="button" data-view-component="true" class="Button Button--iconOnly Button--invisible Button--medium flash-close js-flash-close">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-x Button-visual">
+    <button id="icon-button-23c62d55-407d-4c0e-a9e3-7825be7c013b" aria-labelledby="tooltip-96570bef-e7b8-4aed-bcaa-9f5747d06269" type="button" data-view-component="true" class="Button Button--iconOnly Button--invisible Button--medium flash-close js-flash-close">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-x Button-visual">
     <path d="M3.72 3.72a.75.75 0 0 1 1.06 0L8 6.94l3.22-3.22a.749.749 0 0 1 1.275.326.749.749 0 0 1-.215.734L9.06 8l3.22 3.22a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215L8 9.06l-3.22 3.22a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042L6.94 8 3.72 4.78a.75.75 0 0 1 0-1.06Z"></path>
 </svg>
-</button><tool-tip id="tooltip-1b7a802a-e86d-4300-a73d-556a3de235d4" for="icon-button-88731204-9741-448b-85bc-9c8bafb28587" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Dismiss alert</tool-tip>
+</button><tool-tip id="tooltip-96570bef-e7b8-4aed-bcaa-9f5747d06269" for="icon-button-23c62d55-407d-4c0e-a9e3-7825be7c013b" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Dismiss alert</tool-tip>
 
 
   
@@ -431,7 +431,7 @@
 </summary>
 
   <details-menu class="select-menu-modal position-absolute" style="z-index: 99;" data-pjax src="/FasterXML/woodstox/compare/repository-list?range=woodstox-core-6.6.1...woodstox-core-6.6.2&amp;repository=woodstox&amp;selected=FasterXML%2Fwoodstox&amp;type=base&amp;user_id=FasterXML" preload>
-    <include-fragment data-nonce="v2:74169770-1fbb-6005-6028-79d8b248be9c" data-view-component="true">
+    <include-fragment data-nonce="v2:9297c88b-ecf6-3d82-61c6-0dddf6dc72a0" data-view-component="true">
   
       <div class="select-menu-blankslate select-menu-error" style="text-wrap: balance;">
         Failed to load repositories. Confirm that selected base ref is valid, then try again.
@@ -639,7 +639,7 @@
 </summary>
 
   <details-menu class="select-menu-modal position-absolute" style="z-index: 99;" data-pjax src="/FasterXML/woodstox/compare/repository-list?range=woodstox-core-6.6.1...woodstox-core-6.6.2&amp;repository=woodstox&amp;selected=FasterXML%2Fwoodstox&amp;type=head&amp;user_id=FasterXML" preload>
-    <include-fragment data-nonce="v2:74169770-1fbb-6005-6028-79d8b248be9c" data-view-component="true">
+    <include-fragment data-nonce="v2:9297c88b-ecf6-3d82-61c6-0dddf6dc72a0" data-view-component="true">
   
       <div class="select-menu-blankslate select-menu-error" style="text-wrap: balance;">
         Failed to load repositories. Confirm that selected head ref is valid, then try again.
@@ -873,7 +873,7 @@
   <div data-view-component="true" class="TimelineItem-body">      <h3 class="f5 text-normal color-fg-muted" >Commits on Feb 26, 2024</h3>
         <ol class="tmp-mt-3 list-style-none Box Box--condensed tmp-ml-n6 tmp-ml-sm-0 position-relative" >
             <li class="Box-row Box-row--focus-gray mt-0 d-flex js-commits-list-item js-navigation-item"
-    data-channel="eyJjIjoicmVwbzoyMjUyNTk4NDpjb21taXQ6ODU1NTFhYTU5NjUxNWE1Njg5YzhjODkyY2ZhOGEyNTQyNWVhMzQ0MCIsInQiOjE3OTgxOTQzOTF9--51c602cb034dad0de75ee81103157a43900f34b42ba3b0d17fd806fbe5536476"
+    data-channel="eyJjIjoicmVwbzoyMjUyNTk4NDpjb21taXQ6ODU1NTFhYTU5NjUxNWE1Njg5YzhjODkyY2ZhOGEyNTQyNWVhMzQ0MCIsInQiOjE3OTgzNjY0NTh9--79b02ed0e25ee34ec34f9f84bcacbc669b266566d1bad9b0406b15825bb38ecb"
     data-url="/FasterXML/woodstox/commits/85551aa596515a5689c8c892cfa8a25425ea3440/commits_list_item"
     
     
@@ -920,22 +920,22 @@
 
     <action-menu data-select-variant="none" data-view-component="true" class="d-flex d-sm-none">
   <focus-group direction="vertical" mnemonics retain>
-    <button id="action-menu-98596322-5db5-495d-9fb6-99dda94b6f41-button" popovertarget="action-menu-98596322-5db5-495d-9fb6-99dda94b6f41-overlay" aria-controls="action-menu-98596322-5db5-495d-9fb6-99dda94b6f41-list" aria-haspopup="true" aria-labelledby="tooltip-120e4842-acbc-4913-8659-c8f49de6f394" type="button" data-view-component="true" class="Button Button--iconOnly Button--invisible Button--small">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-kebab-horizontal Button-visual">
+    <button id="action-menu-2487145c-523f-403f-ae81-47a8af86f58a-button" popovertarget="action-menu-2487145c-523f-403f-ae81-47a8af86f58a-overlay" aria-controls="action-menu-2487145c-523f-403f-ae81-47a8af86f58a-list" aria-haspopup="true" aria-labelledby="tooltip-b97b4a67-31f8-4d0a-87e4-9f989790cd24" type="button" data-view-component="true" class="Button Button--iconOnly Button--invisible Button--small">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-kebab-horizontal Button-visual">
     <path d="M8 9a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3ZM1.5 9a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Zm13 0a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z"></path>
 </svg>
-</button><tool-tip id="tooltip-120e4842-acbc-4913-8659-c8f49de6f394" for="action-menu-98596322-5db5-495d-9fb6-99dda94b6f41-button" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Configuration menu</tool-tip>
+</button><tool-tip id="tooltip-b97b4a67-31f8-4d0a-87e4-9f989790cd24" for="action-menu-2487145c-523f-403f-ae81-47a8af86f58a-button" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Configuration menu</tool-tip>
 
 
-<anchored-position data-target="action-menu.overlay" id="action-menu-98596322-5db5-495d-9fb6-99dda94b6f41-overlay" anchor="action-menu-98596322-5db5-495d-9fb6-99dda94b6f41-button" align="start" side="outside-bottom" anchor-offset="normal" popover="auto" data-view-component="true">
+<anchored-position data-target="action-menu.overlay" id="action-menu-2487145c-523f-403f-ae81-47a8af86f58a-overlay" anchor="action-menu-2487145c-523f-403f-ae81-47a8af86f58a-button" align="start" side="outside-bottom" anchor-offset="normal" popover="auto" data-view-component="true">
   <div data-view-component="true" class="Overlay Overlay--size-auto">
     
       <div data-view-component="true" class="Overlay-body Overlay-body--paddingNone">          <action-list>
   <div data-view-component="true">
-    <ul aria-labelledby="action-menu-98596322-5db5-495d-9fb6-99dda94b6f41-button" id="action-menu-98596322-5db5-495d-9fb6-99dda94b6f41-list" role="menu" data-view-component="true" class="ActionListWrap--inset ActionListWrap">
+    <ul aria-labelledby="action-menu-2487145c-523f-403f-ae81-47a8af86f58a-button" id="action-menu-2487145c-523f-403f-ae81-47a8af86f58a-list" role="menu" data-view-component="true" class="ActionListWrap--inset ActionListWrap">
                 <li data-targets="action-list.items" role="none" data-view-component="true" class="ActionListItem">
     
     
-    <a tabindex="-1" id="item-e17d88b9-79d6-4329-b2d2-9e3829789cb4" href="/FasterXML/woodstox/commit/85551aa596515a5689c8c892cfa8a25425ea3440" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
+    <a tabindex="-1" id="item-b0bf4a3c-6332-4315-a84d-74866603e454" href="/FasterXML/woodstox/commit/85551aa596515a5689c8c892cfa8a25425ea3440" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
         <span class="ActionListItem-visual ActionListItem-visual--leading">
           <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-git-commit">
     <path d="M11.93 8.5a4.002 4.002 0 0 1-7.86 0H.75a.75.75 0 0 1 0-1.5h3.32a4.002 4.002 0 0 1 7.86 0h3.32a.75.75 0 0 1 0 1.5Zm-1.43-.75a2.5 2.5 0 1 0-5 0 2.5 2.5 0 0 0 5 0Z"></path>
@@ -951,7 +951,7 @@
                 <li data-targets="action-list.items" role="none" data-view-component="true" class="ActionListItem">
     
     
-    <clipboard-copy value="85551aa596515a5689c8c892cfa8a25425ea3440" tabindex="-1" id="item-d37a0828-9e93-407f-b99e-2425e4c8ddec" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
+    <clipboard-copy value="85551aa596515a5689c8c892cfa8a25425ea3440" tabindex="-1" id="item-3e7ffd7c-6c88-4414-814e-c34efe9bdd97" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
         <span class="ActionListItem-visual ActionListItem-visual--leading">
           <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-copy">
     <path d="M0 6.75C0 5.784.784 5 1.75 5h1.5a.75.75 0 0 1 0 1.5h-1.5a.25.25 0 0 0-.25.25v7.5c0 .138.112.25.25.25h7.5a.25.25 0 0 0 .25-.25v-1.5a.75.75 0 0 1 1.5 0v1.5A1.75 1.75 0 0 1 9.25 16h-7.5A1.75 1.75 0 0 1 0 14.25Z"></path><path d="M5 1.75C5 .784 5.784 0 6.75 0h7.5C15.216 0 16 .784 16 1.75v7.5A1.75 1.75 0 0 1 14.25 11h-7.5A1.75 1.75 0 0 1 5 9.25Zm1.75-.25a.25.25 0 0 0-.25.25v7.5c0 .138.112.25.25.25h7.5a.25.25 0 0 0 .25-.25v-7.5a.25.25 0 0 0-.25-.25Z"></path>
@@ -967,7 +967,7 @@
                 <li data-targets="action-list.items" role="none" data-view-component="true" class="ActionListItem">
     
     
-    <a tabindex="-1" id="item-7c5c9799-e0c8-480a-9d3d-897a92b64fdb" href="/FasterXML/woodstox/tree/85551aa596515a5689c8c892cfa8a25425ea3440" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
+    <a tabindex="-1" id="item-950f7c7f-337e-453c-bc43-788843ee9060" href="/FasterXML/woodstox/tree/85551aa596515a5689c8c892cfa8a25425ea3440" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
         <span class="ActionListItem-visual ActionListItem-visual--leading">
           <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-code">
     <path d="m11.28 3.22 4.25 4.25a.75.75 0 0 1 0 1.06l-4.25 4.25a.749.749 0 0 1-1.275-.326.749.749 0 0 1 .215-.734L13.94 8l-3.72-3.72a.749.749 0 0 1 .326-1.275.749.749 0 0 1 .734.215Zm-6.56 0a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042L2.06 8l3.72 3.72a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215L.47 8.53a.75.75 0 0 1 0-1.06Z"></path>
@@ -999,23 +999,23 @@
     <path d="M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z"></path>
 </svg>
 </clipboard-copy>  <div aria-live="polite" aria-atomic="true" class="sr-only" data-clipboard-copy-feedback></div>
-</span><tool-tip id="tooltip-5a6b929d-78a7-40c9-853f-691cbcc6763f" for="copy-commit-85551aa596515a5689c8c892cfa8a25425ea3440" popover="manual" data-direction="s" data-type="description" data-view-component="true" class="sr-only position-absolute">Copy the full SHA</tool-tip>
+</span><tool-tip id="tooltip-ff17cb45-f708-4263-97fb-abd5c8918bad" for="copy-commit-85551aa596515a5689c8c892cfa8a25425ea3440" popover="manual" data-direction="s" data-type="description" data-view-component="true" class="sr-only position-absolute">Copy the full SHA</tool-tip>
 
     </div>
     <div>
       <a id="commit-details-85551aa596515a5689c8c892cfa8a25425ea3440" href="/FasterXML/woodstox/commit/85551aa596515a5689c8c892cfa8a25425ea3440" data-view-component="true" class="Button--secondary Button--small Button text-mono f6">  <span class="Button-content">
     <span class="Button-label">85551aa</span>
   </span>
-</a><tool-tip id="tooltip-b09ca78f-2b14-4a67-bf6a-c999410fcc9d" for="commit-details-85551aa596515a5689c8c892cfa8a25425ea3440" popover="manual" data-direction="s" data-type="description" data-view-component="true" class="sr-only position-absolute">View commit details</tool-tip>
+</a><tool-tip id="tooltip-d20165ca-0875-4ca1-9f78-4d4f0fd451a1" for="commit-details-85551aa596515a5689c8c892cfa8a25425ea3440" popover="manual" data-direction="s" data-type="description" data-view-component="true" class="sr-only position-absolute">View commit details</tool-tip>
 
     </div>
 </div>
     <div data-view-component="true" class="ButtonGroup d-none d-sm-flex">
     <div>
-      <a id="history-link-85551aa596515a5689c8c892cfa8a25425ea3440" href="/FasterXML/woodstox/tree/85551aa596515a5689c8c892cfa8a25425ea3440" aria-labelledby="tooltip-21bafc55-abc6-4772-b6f4-6c09abb2d6a2" data-view-component="true" class="Button Button--iconOnly Button--secondary Button--small">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-code Button-visual">
+      <a id="history-link-85551aa596515a5689c8c892cfa8a25425ea3440" href="/FasterXML/woodstox/tree/85551aa596515a5689c8c892cfa8a25425ea3440" aria-labelledby="tooltip-cbc9872b-d583-4867-8145-96db5ff2e214" data-view-component="true" class="Button Button--iconOnly Button--secondary Button--small">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-code Button-visual">
     <path d="m11.28 3.22 4.25 4.25a.75.75 0 0 1 0 1.06l-4.25 4.25a.749.749 0 0 1-1.275-.326.749.749 0 0 1 .215-.734L13.94 8l-3.72-3.72a.749.749 0 0 1 .326-1.275.749.749 0 0 1 .734.215Zm-6.56 0a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042L2.06 8l3.72 3.72a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215L.47 8.53a.75.75 0 0 1 0-1.06Z"></path>
 </svg>
-</a><tool-tip id="tooltip-21bafc55-abc6-4772-b6f4-6c09abb2d6a2" for="history-link-85551aa596515a5689c8c892cfa8a25425ea3440" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Browse the repository at this point in the history</tool-tip>
+</a><tool-tip id="tooltip-cbc9872b-d583-4867-8145-96db5ff2e214" for="history-link-85551aa596515a5689c8c892cfa8a25425ea3440" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Browse the repository at this point in the history</tool-tip>
 
     </div>
 </div>  </div>
@@ -1031,7 +1031,7 @@
   <div data-view-component="true" class="TimelineItem-body">      <h3 class="f5 text-normal color-fg-muted" >Commits on Mar 22, 2024</h3>
         <ol class="tmp-mt-3 list-style-none Box Box--condensed tmp-ml-n6 tmp-ml-sm-0 position-relative" >
             <li class="Box-row Box-row--focus-gray mt-0 d-flex js-commits-list-item js-navigation-item"
-    data-channel="eyJjIjoicmVwbzoyMjUyNTk4NDpjb21taXQ6NGEyNTY0NzIzNDQ0MzVkNGZkNjk1NDI5ODc1M2I3ZmVhNjhkMWY0NCIsInQiOjE3OTgxOTQzOTF9--a92f5d4de7f5e5d68bcb0ebab35dec4163cd3092913f242664c2fa3b1dbb599a"
+    data-channel="eyJjIjoicmVwbzoyMjUyNTk4NDpjb21taXQ6NGEyNTY0NzIzNDQ0MzVkNGZkNjk1NDI5ODc1M2I3ZmVhNjhkMWY0NCIsInQiOjE3OTgzNjY0NTh9--5085a2404d46fd59b0cc26ab5b3cea94812199be1ba73d14d57ffad6135cb450"
     data-url="/FasterXML/woodstox/commits/4a256472344435d4fd6954298753b7fea68d1f44/commits_list_item"
     
     
@@ -1078,22 +1078,22 @@
 
     <action-menu data-select-variant="none" data-view-component="true" class="d-flex d-sm-none">
   <focus-group direction="vertical" mnemonics retain>
-    <button id="action-menu-1d16950e-5da6-4b21-aae9-bf816b2e526c-button" popovertarget="action-menu-1d16950e-5da6-4b21-aae9-bf816b2e526c-overlay" aria-controls="action-menu-1d16950e-5da6-4b21-aae9-bf816b2e526c-list" aria-haspopup="true" aria-labelledby="tooltip-746ad709-b684-4aad-a85a-9df63dd880ca" type="button" data-view-component="true" class="Button Button--iconOnly Button--invisible Button--small">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-kebab-horizontal Button-visual">
+    <button id="action-menu-6fc7f804-ed69-4534-9530-3744a8f92eba-button" popovertarget="action-menu-6fc7f804-ed69-4534-9530-3744a8f92eba-overlay" aria-controls="action-menu-6fc7f804-ed69-4534-9530-3744a8f92eba-list" aria-haspopup="true" aria-labelledby="tooltip-0b2a8adf-11d3-4983-9fc6-abdf41581456" type="button" data-view-component="true" class="Button Button--iconOnly Button--invisible Button--small">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-kebab-horizontal Button-visual">
     <path d="M8 9a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3ZM1.5 9a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Zm13 0a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z"></path>
 </svg>
-</button><tool-tip id="tooltip-746ad709-b684-4aad-a85a-9df63dd880ca" for="action-menu-1d16950e-5da6-4b21-aae9-bf816b2e526c-button" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Configuration menu</tool-tip>
+</button><tool-tip id="tooltip-0b2a8adf-11d3-4983-9fc6-abdf41581456" for="action-menu-6fc7f804-ed69-4534-9530-3744a8f92eba-button" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Configuration menu</tool-tip>
 
 
-<anchored-position data-target="action-menu.overlay" id="action-menu-1d16950e-5da6-4b21-aae9-bf816b2e526c-overlay" anchor="action-menu-1d16950e-5da6-4b21-aae9-bf816b2e526c-button" align="start" side="outside-bottom" anchor-offset="normal" popover="auto" data-view-component="true">
+<anchored-position data-target="action-menu.overlay" id="action-menu-6fc7f804-ed69-4534-9530-3744a8f92eba-overlay" anchor="action-menu-6fc7f804-ed69-4534-9530-3744a8f92eba-button" align="start" side="outside-bottom" anchor-offset="normal" popover="auto" data-view-component="true">
   <div data-view-component="true" class="Overlay Overlay--size-auto">
     
       <div data-view-component="true" class="Overlay-body Overlay-body--paddingNone">          <action-list>
   <div data-view-component="true">
-    <ul aria-labelledby="action-menu-1d16950e-5da6-4b21-aae9-bf816b2e526c-button" id="action-menu-1d16950e-5da6-4b21-aae9-bf816b2e526c-list" role="menu" data-view-component="true" class="ActionListWrap--inset ActionListWrap">
+    <ul aria-labelledby="action-menu-6fc7f804-ed69-4534-9530-3744a8f92eba-button" id="action-menu-6fc7f804-ed69-4534-9530-3744a8f92eba-list" role="menu" data-view-component="true" class="ActionListWrap--inset ActionListWrap">
                 <li data-targets="action-list.items" role="none" data-view-component="true" class="ActionListItem">
     
     
-    <a tabindex="-1" id="item-5d451765-e685-44cf-bae6-930464d522fc" href="/FasterXML/woodstox/commit/4a256472344435d4fd6954298753b7fea68d1f44" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
+    <a tabindex="-1" id="item-49f99a9c-fe9c-4df6-9519-31872c02c919" href="/FasterXML/woodstox/commit/4a256472344435d4fd6954298753b7fea68d1f44" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
         <span class="ActionListItem-visual ActionListItem-visual--leading">
           <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-git-commit">
     <path d="M11.93 8.5a4.002 4.002 0 0 1-7.86 0H.75a.75.75 0 0 1 0-1.5h3.32a4.002 4.002 0 0 1 7.86 0h3.32a.75.75 0 0 1 0 1.5Zm-1.43-.75a2.5 2.5 0 1 0-5 0 2.5 2.5 0 0 0 5 0Z"></path>
@@ -1109,7 +1109,7 @@
                 <li data-targets="action-list.items" role="none" data-view-component="true" class="ActionListItem">
     
     
-    <clipboard-copy value="4a256472344435d4fd6954298753b7fea68d1f44" tabindex="-1" id="item-91a8e6ec-3322-4e3d-842d-6c47746e1bd8" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
+    <clipboard-copy value="4a256472344435d4fd6954298753b7fea68d1f44" tabindex="-1" id="item-32cce114-10d1-469c-a754-fc74bc11e9cf" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
         <span class="ActionListItem-visual ActionListItem-visual--leading">
           <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-copy">
     <path d="M0 6.75C0 5.784.784 5 1.75 5h1.5a.75.75 0 0 1 0 1.5h-1.5a.25.25 0 0 0-.25.25v7.5c0 .138.112.25.25.25h7.5a.25.25 0 0 0 .25-.25v-1.5a.75.75 0 0 1 1.5 0v1.5A1.75 1.75 0 0 1 9.25 16h-7.5A1.75 1.75 0 0 1 0 14.25Z"></path><path d="M5 1.75C5 .784 5.784 0 6.75 0h7.5C15.216 0 16 .784 16 1.75v7.5A1.75 1.75 0 0 1 14.25 11h-7.5A1.75 1.75 0 0 1 5 9.25Zm1.75-.25a.25.25 0 0 0-.25.25v7.5c0 .138.112.25.25.25h7.5a.25.25 0 0 0 .25-.25v-7.5a.25.25 0 0 0-.25-.25Z"></path>
@@ -1125,7 +1125,7 @@
                 <li data-targets="action-list.items" role="none" data-view-component="true" class="ActionListItem">
     
     
-    <a tabindex="-1" id="item-7dc01e07-9035-4175-8078-8227a87c9529" href="/FasterXML/woodstox/tree/4a256472344435d4fd6954298753b7fea68d1f44" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
+    <a tabindex="-1" id="item-5390dcef-a2d4-44bd-98af-1f4c137bf62f" href="/FasterXML/woodstox/tree/4a256472344435d4fd6954298753b7fea68d1f44" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
         <span class="ActionListItem-visual ActionListItem-visual--leading">
           <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-code">
     <path d="m11.28 3.22 4.25 4.25a.75.75 0 0 1 0 1.06l-4.25 4.25a.749.749 0 0 1-1.275-.326.749.749 0 0 1 .215-.734L13.94 8l-3.72-3.72a.749.749 0 0 1 .326-1.275.749.749 0 0 1 .734.215Zm-6.56 0a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042L2.06 8l3.72 3.72a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215L.47 8.53a.75.75 0 0 1 0-1.06Z"></path>
@@ -1157,30 +1157,30 @@
     <path d="M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z"></path>
 </svg>
 </clipboard-copy>  <div aria-live="polite" aria-atomic="true" class="sr-only" data-clipboard-copy-feedback></div>
-</span><tool-tip id="tooltip-33f8164e-1750-411a-820f-78c7a681a95b" for="copy-commit-4a256472344435d4fd6954298753b7fea68d1f44" popover="manual" data-direction="s" data-type="description" data-view-component="true" class="sr-only position-absolute">Copy the full SHA</tool-tip>
+</span><tool-tip id="tooltip-d3561de8-470c-42fe-b5c6-eeda4ed576f3" for="copy-commit-4a256472344435d4fd6954298753b7fea68d1f44" popover="manual" data-direction="s" data-type="description" data-view-component="true" class="sr-only position-absolute">Copy the full SHA</tool-tip>
 
     </div>
     <div>
       <a id="commit-details-4a256472344435d4fd6954298753b7fea68d1f44" href="/FasterXML/woodstox/commit/4a256472344435d4fd6954298753b7fea68d1f44" data-view-component="true" class="Button--secondary Button--small Button text-mono f6">  <span class="Button-content">
     <span class="Button-label">4a25647</span>
   </span>
-</a><tool-tip id="tooltip-4f6d7d33-5b95-498b-99f0-907d14039232" for="commit-details-4a256472344435d4fd6954298753b7fea68d1f44" popover="manual" data-direction="s" data-type="description" data-view-component="true" class="sr-only position-absolute">View commit details</tool-tip>
+</a><tool-tip id="tooltip-74dc7103-9c9f-4665-a46d-405c4bfa74a9" for="commit-details-4a256472344435d4fd6954298753b7fea68d1f44" popover="manual" data-direction="s" data-type="description" data-view-component="true" class="sr-only position-absolute">View commit details</tool-tip>
 
     </div>
 </div>
     <div data-view-component="true" class="ButtonGroup d-none d-sm-flex">
     <div>
-      <a id="history-link-4a256472344435d4fd6954298753b7fea68d1f44" href="/FasterXML/woodstox/tree/4a256472344435d4fd6954298753b7fea68d1f44" aria-labelledby="tooltip-114a214c-d7cb-4873-875c-739a4ed4a966" data-view-component="true" class="Button Button--iconOnly Button--secondary Button--small">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-code Button-visual">
+      <a id="history-link-4a256472344435d4fd6954298753b7fea68d1f44" href="/FasterXML/woodstox/tree/4a256472344435d4fd6954298753b7fea68d1f44" aria-labelledby="tooltip-bc88782c-dd00-4908-beec-d5f657c65af5" data-view-component="true" class="Button Button--iconOnly Button--secondary Button--small">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-code Button-visual">
     <path d="m11.28 3.22 4.25 4.25a.75.75 0 0 1 0 1.06l-4.25 4.25a.749.749 0 0 1-1.275-.326.749.749 0 0 1 .215-.734L13.94 8l-3.72-3.72a.749.749 0 0 1 .326-1.275.749.749 0 0 1 .734.215Zm-6.56 0a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042L2.06 8l3.72 3.72a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215L.47 8.53a.75.75 0 0 1 0-1.06Z"></path>
 </svg>
-</a><tool-tip id="tooltip-114a214c-d7cb-4873-875c-739a4ed4a966" for="history-link-4a256472344435d4fd6954298753b7fea68d1f44" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Browse the repository at this point in the history</tool-tip>
+</a><tool-tip id="tooltip-bc88782c-dd00-4908-beec-d5f657c65af5" for="history-link-4a256472344435d4fd6954298753b7fea68d1f44" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Browse the repository at this point in the history</tool-tip>
 
     </div>
 </div>  </div>
 </li>
 
             <li class="Box-row Box-row--focus-gray mt-0 d-flex js-commits-list-item js-navigation-item"
-    data-channel="eyJjIjoicmVwbzoyMjUyNTk4NDpjb21taXQ6ZWYxMGZkY2E3MWIyOThkM2EyMGJkYjc0MzRlNjhlMGU3OThhNjgxMiIsInQiOjE3OTgxOTQzOTF9--515803f24ec08f0496dd542963135cf4421c54a7b9d2a1cb86bfa17d42d88ce3"
+    data-channel="eyJjIjoicmVwbzoyMjUyNTk4NDpjb21taXQ6ZWYxMGZkY2E3MWIyOThkM2EyMGJkYjc0MzRlNjhlMGU3OThhNjgxMiIsInQiOjE3OTgzNjY0NTh9--2cfb82b6361d15e5cfb93ada74a8fb7ca6abde5fc6b5db47a36136d4182c12cf"
     data-url="/FasterXML/woodstox/commits/ef10fdca71b298d3a20bdb7434e68e0e798a6812/commits_list_item"
     
     
@@ -1227,22 +1227,22 @@
 
     <action-menu data-select-variant="none" data-view-component="true" class="d-flex d-sm-none">
   <focus-group direction="vertical" mnemonics retain>
-    <button id="action-menu-b23973e3-acbe-4493-8f62-ef2147e20d79-button" popovertarget="action-menu-b23973e3-acbe-4493-8f62-ef2147e20d79-overlay" aria-controls="action-menu-b23973e3-acbe-4493-8f62-ef2147e20d79-list" aria-haspopup="true" aria-labelledby="tooltip-74e074f2-1ae0-4b46-ab66-5288f12512ad" type="button" data-view-component="true" class="Button Button--iconOnly Button--invisible Button--small">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-kebab-horizontal Button-visual">
+    <button id="action-menu-68d62e33-5ea4-490d-84ff-d9b32f2bbdf3-button" popovertarget="action-menu-68d62e33-5ea4-490d-84ff-d9b32f2bbdf3-overlay" aria-controls="action-menu-68d62e33-5ea4-490d-84ff-d9b32f2bbdf3-list" aria-haspopup="true" aria-labelledby="tooltip-a0b8ac95-5134-40a7-be66-e1efa2825320" type="button" data-view-component="true" class="Button Button--iconOnly Button--invisible Button--small">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-kebab-horizontal Button-visual">
     <path d="M8 9a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3ZM1.5 9a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Zm13 0a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z"></path>
 </svg>
-</button><tool-tip id="tooltip-74e074f2-1ae0-4b46-ab66-5288f12512ad" for="action-menu-b23973e3-acbe-4493-8f62-ef2147e20d79-button" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Configuration menu</tool-tip>
+</button><tool-tip id="tooltip-a0b8ac95-5134-40a7-be66-e1efa2825320" for="action-menu-68d62e33-5ea4-490d-84ff-d9b32f2bbdf3-button" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Configuration menu</tool-tip>
 
 
-<anchored-position data-target="action-menu.overlay" id="action-menu-b23973e3-acbe-4493-8f62-ef2147e20d79-overlay" anchor="action-menu-b23973e3-acbe-4493-8f62-ef2147e20d79-button" align="start" side="outside-bottom" anchor-offset="normal" popover="auto" data-view-component="true">
+<anchored-position data-target="action-menu.overlay" id="action-menu-68d62e33-5ea4-490d-84ff-d9b32f2bbdf3-overlay" anchor="action-menu-68d62e33-5ea4-490d-84ff-d9b32f2bbdf3-button" align="start" side="outside-bottom" anchor-offset="normal" popover="auto" data-view-component="true">
   <div data-view-component="true" class="Overlay Overlay--size-auto">
     
       <div data-view-component="true" class="Overlay-body Overlay-body--paddingNone">          <action-list>
   <div data-view-component="true">
-    <ul aria-labelledby="action-menu-b23973e3-acbe-4493-8f62-ef2147e20d79-button" id="action-menu-b23973e3-acbe-4493-8f62-ef2147e20d79-list" role="menu" data-view-component="true" class="ActionListWrap--inset ActionListWrap">
+    <ul aria-labelledby="action-menu-68d62e33-5ea4-490d-84ff-d9b32f2bbdf3-button" id="action-menu-68d62e33-5ea4-490d-84ff-d9b32f2bbdf3-list" role="menu" data-view-component="true" class="ActionListWrap--inset ActionListWrap">
                 <li data-targets="action-list.items" role="none" data-view-component="true" class="ActionListItem">
     
     
-    <a tabindex="-1" id="item-acba276b-9526-434a-9659-588e67c7db12" href="/FasterXML/woodstox/commit/ef10fdca71b298d3a20bdb7434e68e0e798a6812" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
+    <a tabindex="-1" id="item-fa480c2f-95b7-4a15-8d15-d8f3fee017b6" href="/FasterXML/woodstox/commit/ef10fdca71b298d3a20bdb7434e68e0e798a6812" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
         <span class="ActionListItem-visual ActionListItem-visual--leading">
           <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-git-commit">
     <path d="M11.93 8.5a4.002 4.002 0 0 1-7.86 0H.75a.75.75 0 0 1 0-1.5h3.32a4.002 4.002 0 0 1 7.86 0h3.32a.75.75 0 0 1 0 1.5Zm-1.43-.75a2.5 2.5 0 1 0-5 0 2.5 2.5 0 0 0 5 0Z"></path>
@@ -1258,7 +1258,7 @@
                 <li data-targets="action-list.items" role="none" data-view-component="true" class="ActionListItem">
     
     
-    <clipboard-copy value="ef10fdca71b298d3a20bdb7434e68e0e798a6812" tabindex="-1" id="item-29d83c09-dc74-47cc-b46f-2090294fade8" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
+    <clipboard-copy value="ef10fdca71b298d3a20bdb7434e68e0e798a6812" tabindex="-1" id="item-a26fa1fa-0701-4724-8718-728ba536f027" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
         <span class="ActionListItem-visual ActionListItem-visual--leading">
           <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-copy">
     <path d="M0 6.75C0 5.784.784 5 1.75 5h1.5a.75.75 0 0 1 0 1.5h-1.5a.25.25 0 0 0-.25.25v7.5c0 .138.112.25.25.25h7.5a.25.25 0 0 0 .25-.25v-1.5a.75.75 0 0 1 1.5 0v1.5A1.75 1.75 0 0 1 9.25 16h-7.5A1.75 1.75 0 0 1 0 14.25Z"></path><path d="M5 1.75C5 .784 5.784 0 6.75 0h7.5C15.216 0 16 .784 16 1.75v7.5A1.75 1.75 0 0 1 14.25 11h-7.5A1.75 1.75 0 0 1 5 9.25Zm1.75-.25a.25.25 0 0 0-.25.25v7.5c0 .138.112.25.25.25h7.5a.25.25 0 0 0 .25-.25v-7.5a.25.25 0 0 0-.25-.25Z"></path>
@@ -1274,7 +1274,7 @@
                 <li data-targets="action-list.items" role="none" data-view-component="true" class="ActionListItem">
     
     
-    <a tabindex="-1" id="item-cbc8b8a7-d6e7-4149-a07c-091b47d189bf" href="/FasterXML/woodstox/tree/ef10fdca71b298d3a20bdb7434e68e0e798a6812" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
+    <a tabindex="-1" id="item-ae51969b-c7ff-4ece-aa61-725330f5c246" href="/FasterXML/woodstox/tree/ef10fdca71b298d3a20bdb7434e68e0e798a6812" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
         <span class="ActionListItem-visual ActionListItem-visual--leading">
           <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-code">
     <path d="m11.28 3.22 4.25 4.25a.75.75 0 0 1 0 1.06l-4.25 4.25a.749.749 0 0 1-1.275-.326.749.749 0 0 1 .215-.734L13.94 8l-3.72-3.72a.749.749 0 0 1 .326-1.275.749.749 0 0 1 .734.215Zm-6.56 0a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042L2.06 8l3.72 3.72a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215L.47 8.53a.75.75 0 0 1 0-1.06Z"></path>
@@ -1306,23 +1306,23 @@
     <path d="M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z"></path>
 </svg>
 </clipboard-copy>  <div aria-live="polite" aria-atomic="true" class="sr-only" data-clipboard-copy-feedback></div>
-</span><tool-tip id="tooltip-a8a3e7ab-1f7f-4d46-9b00-d60a705f00d8" for="copy-commit-ef10fdca71b298d3a20bdb7434e68e0e798a6812" popover="manual" data-direction="s" data-type="description" data-view-component="true" class="sr-only position-absolute">Copy the full SHA</tool-tip>
+</span><tool-tip id="tooltip-68e43176-c7f7-4440-9ce7-a3e0684f8246" for="copy-commit-ef10fdca71b298d3a20bdb7434e68e0e798a6812" popover="manual" data-direction="s" data-type="description" data-view-component="true" class="sr-only position-absolute">Copy the full SHA</tool-tip>
 
     </div>
     <div>
       <a id="commit-details-ef10fdca71b298d3a20bdb7434e68e0e798a6812" href="/FasterXML/woodstox/commit/ef10fdca71b298d3a20bdb7434e68e0e798a6812" data-view-component="true" class="Button--secondary Button--small Button text-mono f6">  <span class="Button-content">
     <span class="Button-label">ef10fdc</span>
   </span>
-</a><tool-tip id="tooltip-c7824fb9-2b21-458f-943a-93452ae7d578" for="commit-details-ef10fdca71b298d3a20bdb7434e68e0e798a6812" popover="manual" data-direction="s" data-type="description" data-view-component="true" class="sr-only position-absolute">View commit details</tool-tip>
+</a><tool-tip id="tooltip-c772c84a-60a6-447a-80b4-41eebc02b672" for="commit-details-ef10fdca71b298d3a20bdb7434e68e0e798a6812" popover="manual" data-direction="s" data-type="description" data-view-component="true" class="sr-only position-absolute">View commit details</tool-tip>
 
     </div>
 </div>
     <div data-view-component="true" class="ButtonGroup d-none d-sm-flex">
     <div>
-      <a id="history-link-ef10fdca71b298d3a20bdb7434e68e0e798a6812" href="/FasterXML/woodstox/tree/ef10fdca71b298d3a20bdb7434e68e0e798a6812" aria-labelledby="tooltip-43bf9bf4-92b9-4d04-aca8-de33e8aa78bd" data-view-component="true" class="Button Button--iconOnly Button--secondary Button--small">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-code Button-visual">
+      <a id="history-link-ef10fdca71b298d3a20bdb7434e68e0e798a6812" href="/FasterXML/woodstox/tree/ef10fdca71b298d3a20bdb7434e68e0e798a6812" aria-labelledby="tooltip-69d9e49e-c478-406c-92a0-a536f5fe1b07" data-view-component="true" class="Button Button--iconOnly Button--secondary Button--small">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-code Button-visual">
     <path d="m11.28 3.22 4.25 4.25a.75.75 0 0 1 0 1.06l-4.25 4.25a.749.749 0 0 1-1.275-.326.749.749 0 0 1 .215-.734L13.94 8l-3.72-3.72a.749.749 0 0 1 .326-1.275.749.749 0 0 1 .734.215Zm-6.56 0a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042L2.06 8l3.72 3.72a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215L.47 8.53a.75.75 0 0 1 0-1.06Z"></path>
 </svg>
-</a><tool-tip id="tooltip-43bf9bf4-92b9-4d04-aca8-de33e8aa78bd" for="history-link-ef10fdca71b298d3a20bdb7434e68e0e798a6812" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Browse the repository at this point in the history</tool-tip>
+</a><tool-tip id="tooltip-69d9e49e-c478-406c-92a0-a536f5fe1b07" for="history-link-ef10fdca71b298d3a20bdb7434e68e0e798a6812" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Browse the repository at this point in the history</tool-tip>
 
     </div>
 </div>  </div>
@@ -1338,7 +1338,7 @@
   <div data-view-component="true" class="TimelineItem-body">      <h3 class="f5 text-normal color-fg-muted" >Commits on Mar 27, 2024</h3>
         <ol class="tmp-mt-3 list-style-none Box Box--condensed tmp-ml-n6 tmp-ml-sm-0 position-relative" >
             <li class="Box-row Box-row--focus-gray mt-0 d-flex js-commits-list-item js-navigation-item"
-    data-channel="eyJjIjoicmVwbzoyMjUyNTk4NDpjb21taXQ6ZDQ0MzE3MTJmYmEwNDk4NDNjYmI1NTAzMTU0M2Q5YjVhN2IxNjIzNiIsInQiOjE3OTgxOTQzOTF9--02267531a335b89f7a29b449e7ceaa4c863c79392d41a0651778109190bb3ee6"
+    data-channel="eyJjIjoicmVwbzoyMjUyNTk4NDpjb21taXQ6ZDQ0MzE3MTJmYmEwNDk4NDNjYmI1NTAzMTU0M2Q5YjVhN2IxNjIzNiIsInQiOjE3OTgzNjY0NTh9--d1f6f0e41400453810d91c67cea7c71450421a471f24d8a8fdf3cc271749342b"
     data-url="/FasterXML/woodstox/commits/d4431712fba049843cbb55031543d9b5a7b16236/commits_list_item"
     
     
@@ -1388,22 +1388,22 @@
 
     <action-menu data-select-variant="none" data-view-component="true" class="d-flex d-sm-none">
   <focus-group direction="vertical" mnemonics retain>
-    <button id="action-menu-c73fe19d-7eff-410e-a455-199366fc840d-button" popovertarget="action-menu-c73fe19d-7eff-410e-a455-199366fc840d-overlay" aria-controls="action-menu-c73fe19d-7eff-410e-a455-199366fc840d-list" aria-haspopup="true" aria-labelledby="tooltip-16b9ce7c-b8c0-46d0-9956-a48d68a8a86b" type="button" data-view-component="true" class="Button Button--iconOnly Button--invisible Button--small">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-kebab-horizontal Button-visual">
+    <button id="action-menu-ef426118-0908-4bd4-83fe-19b973a5afa1-button" popovertarget="action-menu-ef426118-0908-4bd4-83fe-19b973a5afa1-overlay" aria-controls="action-menu-ef426118-0908-4bd4-83fe-19b973a5afa1-list" aria-haspopup="true" aria-labelledby="tooltip-85693cc2-7678-4606-a03b-ba2cf048042a" type="button" data-view-component="true" class="Button Button--iconOnly Button--invisible Button--small">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-kebab-horizontal Button-visual">
     <path d="M8 9a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3ZM1.5 9a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Zm13 0a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z"></path>
 </svg>
-</button><tool-tip id="tooltip-16b9ce7c-b8c0-46d0-9956-a48d68a8a86b" for="action-menu-c73fe19d-7eff-410e-a455-199366fc840d-button" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Configuration menu</tool-tip>
+</button><tool-tip id="tooltip-85693cc2-7678-4606-a03b-ba2cf048042a" for="action-menu-ef426118-0908-4bd4-83fe-19b973a5afa1-button" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Configuration menu</tool-tip>
 
 
-<anchored-position data-target="action-menu.overlay" id="action-menu-c73fe19d-7eff-410e-a455-199366fc840d-overlay" anchor="action-menu-c73fe19d-7eff-410e-a455-199366fc840d-button" align="start" side="outside-bottom" anchor-offset="normal" popover="auto" data-view-component="true">
+<anchored-position data-target="action-menu.overlay" id="action-menu-ef426118-0908-4bd4-83fe-19b973a5afa1-overlay" anchor="action-menu-ef426118-0908-4bd4-83fe-19b973a5afa1-button" align="start" side="outside-bottom" anchor-offset="normal" popover="auto" data-view-component="true">
   <div data-view-component="true" class="Overlay Overlay--size-auto">
     
       <div data-view-component="true" class="Overlay-body Overlay-body--paddingNone">          <action-list>
   <div data-view-component="true">
-    <ul aria-labelledby="action-menu-c73fe19d-7eff-410e-a455-199366fc840d-button" id="action-menu-c73fe19d-7eff-410e-a455-199366fc840d-list" role="menu" data-view-component="true" class="ActionListWrap--inset ActionListWrap">
+    <ul aria-labelledby="action-menu-ef426118-0908-4bd4-83fe-19b973a5afa1-button" id="action-menu-ef426118-0908-4bd4-83fe-19b973a5afa1-list" role="menu" data-view-component="true" class="ActionListWrap--inset ActionListWrap">
                 <li data-targets="action-list.items" role="none" data-view-component="true" class="ActionListItem">
     
     
-    <a tabindex="-1" id="item-c6e3d2be-71bc-4730-949f-4b47447ac555" href="/FasterXML/woodstox/commit/d4431712fba049843cbb55031543d9b5a7b16236" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
+    <a tabindex="-1" id="item-fd41892e-ca35-4861-a7aa-c4a1de8aa560" href="/FasterXML/woodstox/commit/d4431712fba049843cbb55031543d9b5a7b16236" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
         <span class="ActionListItem-visual ActionListItem-visual--leading">
           <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-git-commit">
     <path d="M11.93 8.5a4.002 4.002 0 0 1-7.86 0H.75a.75.75 0 0 1 0-1.5h3.32a4.002 4.002 0 0 1 7.86 0h3.32a.75.75 0 0 1 0 1.5Zm-1.43-.75a2.5 2.5 0 1 0-5 0 2.5 2.5 0 0 0 5 0Z"></path>
@@ -1419,7 +1419,7 @@
                 <li data-targets="action-list.items" role="none" data-view-component="true" class="ActionListItem">
     
     
-    <clipboard-copy value="d4431712fba049843cbb55031543d9b5a7b16236" tabindex="-1" id="item-140f188a-0ea3-4fd3-ba0e-014994a81619" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
+    <clipboard-copy value="d4431712fba049843cbb55031543d9b5a7b16236" tabindex="-1" id="item-5aac7ac7-5323-48b1-9307-2d56f6d00b7b" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
         <span class="ActionListItem-visual ActionListItem-visual--leading">
           <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-copy">
     <path d="M0 6.75C0 5.784.784 5 1.75 5h1.5a.75.75 0 0 1 0 1.5h-1.5a.25.25 0 0 0-.25.25v7.5c0 .138.112.25.25.25h7.5a.25.25 0 0 0 .25-.25v-1.5a.75.75 0 0 1 1.5 0v1.5A1.75 1.75 0 0 1 9.25 16h-7.5A1.75 1.75 0 0 1 0 14.25Z"></path><path d="M5 1.75C5 .784 5.784 0 6.75 0h7.5C15.216 0 16 .784 16 1.75v7.5A1.75 1.75 0 0 1 14.25 11h-7.5A1.75 1.75 0 0 1 5 9.25Zm1.75-.25a.25.25 0 0 0-.25.25v7.5c0 .138.112.25.25.25h7.5a.25.25 0 0 0 .25-.25v-7.5a.25.25 0 0 0-.25-.25Z"></path>
@@ -1435,7 +1435,7 @@
                 <li data-targets="action-list.items" role="none" data-view-component="true" class="ActionListItem">
     
     
-    <a tabindex="-1" id="item-20ecfd06-ff19-4441-a8cc-69fdfa3c8ad9" href="/FasterXML/woodstox/tree/d4431712fba049843cbb55031543d9b5a7b16236" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
+    <a tabindex="-1" id="item-a706aca9-f1fd-47bc-bae3-e0fb7960aadf" href="/FasterXML/woodstox/tree/d4431712fba049843cbb55031543d9b5a7b16236" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
         <span class="ActionListItem-visual ActionListItem-visual--leading">
           <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-code">
     <path d="m11.28 3.22 4.25 4.25a.75.75 0 0 1 0 1.06l-4.25 4.25a.749.749 0 0 1-1.275-.326.749.749 0 0 1 .215-.734L13.94 8l-3.72-3.72a.749.749 0 0 1 .326-1.275.749.749 0 0 1 .734.215Zm-6.56 0a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042L2.06 8l3.72 3.72a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215L.47 8.53a.75.75 0 0 1 0-1.06Z"></path>
@@ -1467,30 +1467,30 @@
     <path d="M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z"></path>
 </svg>
 </clipboard-copy>  <div aria-live="polite" aria-atomic="true" class="sr-only" data-clipboard-copy-feedback></div>
-</span><tool-tip id="tooltip-2872cd09-304d-4f22-9154-171bf8818770" for="copy-commit-d4431712fba049843cbb55031543d9b5a7b16236" popover="manual" data-direction="s" data-type="description" data-view-component="true" class="sr-only position-absolute">Copy the full SHA</tool-tip>
+</span><tool-tip id="tooltip-c511cf15-a17c-42f3-a8f6-d00e82cb8057" for="copy-commit-d4431712fba049843cbb55031543d9b5a7b16236" popover="manual" data-direction="s" data-type="description" data-view-component="true" class="sr-only position-absolute">Copy the full SHA</tool-tip>
 
     </div>
     <div>
       <a id="commit-details-d4431712fba049843cbb55031543d9b5a7b16236" href="/FasterXML/woodstox/commit/d4431712fba049843cbb55031543d9b5a7b16236" data-view-component="true" class="Button--secondary Button--small Button text-mono f6">  <span class="Button-content">
     <span class="Button-label">d443171</span>
   </span>
-</a><tool-tip id="tooltip-b82cc30c-0626-423e-8f8c-7634b8fb8dc8" for="commit-details-d4431712fba049843cbb55031543d9b5a7b16236" popover="manual" data-direction="s" data-type="description" data-view-component="true" class="sr-only position-absolute">View commit details</tool-tip>
+</a><tool-tip id="tooltip-129215c6-38c7-4fe1-a28d-b42be5ef0a74" for="commit-details-d4431712fba049843cbb55031543d9b5a7b16236" popover="manual" data-direction="s" data-type="description" data-view-component="true" class="sr-only position-absolute">View commit details</tool-tip>
 
     </div>
 </div>
     <div data-view-component="true" class="ButtonGroup d-none d-sm-flex">
     <div>
-      <a id="history-link-d4431712fba049843cbb55031543d9b5a7b16236" href="/FasterXML/woodstox/tree/d4431712fba049843cbb55031543d9b5a7b16236" aria-labelledby="tooltip-6fed1504-cf48-45ea-836b-d72a02eb8650" data-view-component="true" class="Button Button--iconOnly Button--secondary Button--small">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-code Button-visual">
+      <a id="history-link-d4431712fba049843cbb55031543d9b5a7b16236" href="/FasterXML/woodstox/tree/d4431712fba049843cbb55031543d9b5a7b16236" aria-labelledby="tooltip-0369ea06-cb5e-43ab-ab97-6ebb26dd8374" data-view-component="true" class="Button Button--iconOnly Button--secondary Button--small">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-code Button-visual">
     <path d="m11.28 3.22 4.25 4.25a.75.75 0 0 1 0 1.06l-4.25 4.25a.749.749 0 0 1-1.275-.326.749.749 0 0 1 .215-.734L13.94 8l-3.72-3.72a.749.749 0 0 1 .326-1.275.749.749 0 0 1 .734.215Zm-6.56 0a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042L2.06 8l3.72 3.72a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215L.47 8.53a.75.75 0 0 1 0-1.06Z"></path>
 </svg>
-</a><tool-tip id="tooltip-6fed1504-cf48-45ea-836b-d72a02eb8650" for="history-link-d4431712fba049843cbb55031543d9b5a7b16236" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Browse the repository at this point in the history</tool-tip>
+</a><tool-tip id="tooltip-0369ea06-cb5e-43ab-ab97-6ebb26dd8374" for="history-link-d4431712fba049843cbb55031543d9b5a7b16236" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Browse the repository at this point in the history</tool-tip>
 
     </div>
 </div>  </div>
 </li>
 
             <li class="Box-row Box-row--focus-gray mt-0 d-flex js-commits-list-item js-navigation-item"
-    data-channel="eyJjIjoicmVwbzoyMjUyNTk4NDpjb21taXQ6MDZkZmMyODQzN2FlZDlhNGM4NTBlMGIwM2MwMDJiYjVlMTc4MWRhYSIsInQiOjE3OTgxOTQzOTF9--2d4ff24003fbd58bb45b31c7f9e3100eae250a23a4824d809fd16c89b5cfe72c"
+    data-channel="eyJjIjoicmVwbzoyMjUyNTk4NDpjb21taXQ6MDZkZmMyODQzN2FlZDlhNGM4NTBlMGIwM2MwMDJiYjVlMTc4MWRhYSIsInQiOjE3OTgzNjY0NTh9--abdb9bf17da63161d41db68471a415d3a9a87a8f28187a800cacaa21d134f9f8"
     data-url="/FasterXML/woodstox/commits/06dfc28437aed9a4c850e0b03c002bb5e1781daa/commits_list_item"
     
     
@@ -1537,22 +1537,22 @@
 
     <action-menu data-select-variant="none" data-view-component="true" class="d-flex d-sm-none">
   <focus-group direction="vertical" mnemonics retain>
-    <button id="action-menu-a1de679e-355a-42f0-ab4d-163dc89724fd-button" popovertarget="action-menu-a1de679e-355a-42f0-ab4d-163dc89724fd-overlay" aria-controls="action-menu-a1de679e-355a-42f0-ab4d-163dc89724fd-list" aria-haspopup="true" aria-labelledby="tooltip-1686448a-02d2-43eb-9fbf-ad9790bdd5ef" type="button" data-view-component="true" class="Button Button--iconOnly Button--invisible Button--small">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-kebab-horizontal Button-visual">
+    <button id="action-menu-c82bc6eb-337c-423d-854f-3628b768bae9-button" popovertarget="action-menu-c82bc6eb-337c-423d-854f-3628b768bae9-overlay" aria-controls="action-menu-c82bc6eb-337c-423d-854f-3628b768bae9-list" aria-haspopup="true" aria-labelledby="tooltip-122636d2-36e9-4e97-a5da-8f5e40025de6" type="button" data-view-component="true" class="Button Button--iconOnly Button--invisible Button--small">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-kebab-horizontal Button-visual">
     <path d="M8 9a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3ZM1.5 9a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Zm13 0a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z"></path>
 </svg>
-</button><tool-tip id="tooltip-1686448a-02d2-43eb-9fbf-ad9790bdd5ef" for="action-menu-a1de679e-355a-42f0-ab4d-163dc89724fd-button" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Configuration menu</tool-tip>
+</button><tool-tip id="tooltip-122636d2-36e9-4e97-a5da-8f5e40025de6" for="action-menu-c82bc6eb-337c-423d-854f-3628b768bae9-button" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Configuration menu</tool-tip>
 
 
-<anchored-position data-target="action-menu.overlay" id="action-menu-a1de679e-355a-42f0-ab4d-163dc89724fd-overlay" anchor="action-menu-a1de679e-355a-42f0-ab4d-163dc89724fd-button" align="start" side="outside-bottom" anchor-offset="normal" popover="auto" data-view-component="true">
+<anchored-position data-target="action-menu.overlay" id="action-menu-c82bc6eb-337c-423d-854f-3628b768bae9-overlay" anchor="action-menu-c82bc6eb-337c-423d-854f-3628b768bae9-button" align="start" side="outside-bottom" anchor-offset="normal" popover="auto" data-view-component="true">
   <div data-view-component="true" class="Overlay Overlay--size-auto">
     
       <div data-view-component="true" class="Overlay-body Overlay-body--paddingNone">          <action-list>
   <div data-view-component="true">
-    <ul aria-labelledby="action-menu-a1de679e-355a-42f0-ab4d-163dc89724fd-button" id="action-menu-a1de679e-355a-42f0-ab4d-163dc89724fd-list" role="menu" data-view-component="true" class="ActionListWrap--inset ActionListWrap">
+    <ul aria-labelledby="action-menu-c82bc6eb-337c-423d-854f-3628b768bae9-button" id="action-menu-c82bc6eb-337c-423d-854f-3628b768bae9-list" role="menu" data-view-component="true" class="ActionListWrap--inset ActionListWrap">
                 <li data-targets="action-list.items" role="none" data-view-component="true" class="ActionListItem">
     
     
-    <a tabindex="-1" id="item-ca8167af-6906-4573-89d0-62bc379c38ba" href="/FasterXML/woodstox/commit/06dfc28437aed9a4c850e0b03c002bb5e1781daa" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
+    <a tabindex="-1" id="item-cc050e38-be71-41cd-ac69-ae706449f7fd" href="/FasterXML/woodstox/commit/06dfc28437aed9a4c850e0b03c002bb5e1781daa" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
         <span class="ActionListItem-visual ActionListItem-visual--leading">
           <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-git-commit">
     <path d="M11.93 8.5a4.002 4.002 0 0 1-7.86 0H.75a.75.75 0 0 1 0-1.5h3.32a4.002 4.002 0 0 1 7.86 0h3.32a.75.75 0 0 1 0 1.5Zm-1.43-.75a2.5 2.5 0 1 0-5 0 2.5 2.5 0 0 0 5 0Z"></path>
@@ -1568,7 +1568,7 @@
                 <li data-targets="action-list.items" role="none" data-view-component="true" class="ActionListItem">
     
     
-    <clipboard-copy value="06dfc28437aed9a4c850e0b03c002bb5e1781daa" tabindex="-1" id="item-713b5bdc-0465-4a8b-8604-3ae11c044b8b" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
+    <clipboard-copy value="06dfc28437aed9a4c850e0b03c002bb5e1781daa" tabindex="-1" id="item-4aba8b86-4910-4c85-af13-49b5a9a61aca" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
         <span class="ActionListItem-visual ActionListItem-visual--leading">
           <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-copy">
     <path d="M0 6.75C0 5.784.784 5 1.75 5h1.5a.75.75 0 0 1 0 1.5h-1.5a.25.25 0 0 0-.25.25v7.5c0 .138.112.25.25.25h7.5a.25.25 0 0 0 .25-.25v-1.5a.75.75 0 0 1 1.5 0v1.5A1.75 1.75 0 0 1 9.25 16h-7.5A1.75 1.75 0 0 1 0 14.25Z"></path><path d="M5 1.75C5 .784 5.784 0 6.75 0h7.5C15.216 0 16 .784 16 1.75v7.5A1.75 1.75 0 0 1 14.25 11h-7.5A1.75 1.75 0 0 1 5 9.25Zm1.75-.25a.25.25 0 0 0-.25.25v7.5c0 .138.112.25.25.25h7.5a.25.25 0 0 0 .25-.25v-7.5a.25.25 0 0 0-.25-.25Z"></path>
@@ -1584,7 +1584,7 @@
                 <li data-targets="action-list.items" role="none" data-view-component="true" class="ActionListItem">
     
     
-    <a tabindex="-1" id="item-ac6906c8-4061-4638-9e50-22d85e2d8b53" href="/FasterXML/woodstox/tree/06dfc28437aed9a4c850e0b03c002bb5e1781daa" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
+    <a tabindex="-1" id="item-e3d6460c-c37d-45ea-945b-a106c465bdca" href="/FasterXML/woodstox/tree/06dfc28437aed9a4c850e0b03c002bb5e1781daa" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
         <span class="ActionListItem-visual ActionListItem-visual--leading">
           <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-code">
     <path d="m11.28 3.22 4.25 4.25a.75.75 0 0 1 0 1.06l-4.25 4.25a.749.749 0 0 1-1.275-.326.749.749 0 0 1 .215-.734L13.94 8l-3.72-3.72a.749.749 0 0 1 .326-1.275.749.749 0 0 1 .734.215Zm-6.56 0a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042L2.06 8l3.72 3.72a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215L.47 8.53a.75.75 0 0 1 0-1.06Z"></path>
@@ -1616,30 +1616,30 @@
     <path d="M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z"></path>
 </svg>
 </clipboard-copy>  <div aria-live="polite" aria-atomic="true" class="sr-only" data-clipboard-copy-feedback></div>
-</span><tool-tip id="tooltip-aabc9f64-e69d-48b0-b98a-6e25d972b81e" for="copy-commit-06dfc28437aed9a4c850e0b03c002bb5e1781daa" popover="manual" data-direction="s" data-type="description" data-view-component="true" class="sr-only position-absolute">Copy the full SHA</tool-tip>
+</span><tool-tip id="tooltip-49f81259-72c7-443a-bdff-ee5b48822ef7" for="copy-commit-06dfc28437aed9a4c850e0b03c002bb5e1781daa" popover="manual" data-direction="s" data-type="description" data-view-component="true" class="sr-only position-absolute">Copy the full SHA</tool-tip>
 
     </div>
     <div>
       <a id="commit-details-06dfc28437aed9a4c850e0b03c002bb5e1781daa" href="/FasterXML/woodstox/commit/06dfc28437aed9a4c850e0b03c002bb5e1781daa" data-view-component="true" class="Button--secondary Button--small Button text-mono f6">  <span class="Button-content">
     <span class="Button-label">06dfc28</span>
   </span>
-</a><tool-tip id="tooltip-2b514ae7-49d7-4e44-be82-f4a2bbe2e7c4" for="commit-details-06dfc28437aed9a4c850e0b03c002bb5e1781daa" popover="manual" data-direction="s" data-type="description" data-view-component="true" class="sr-only position-absolute">View commit details</tool-tip>
+</a><tool-tip id="tooltip-25f45fdf-70e2-45a7-849f-22648f130319" for="commit-details-06dfc28437aed9a4c850e0b03c002bb5e1781daa" popover="manual" data-direction="s" data-type="description" data-view-component="true" class="sr-only position-absolute">View commit details</tool-tip>
 
     </div>
 </div>
     <div data-view-component="true" class="ButtonGroup d-none d-sm-flex">
     <div>
-      <a id="history-link-06dfc28437aed9a4c850e0b03c002bb5e1781daa" href="/FasterXML/woodstox/tree/06dfc28437aed9a4c850e0b03c002bb5e1781daa" aria-labelledby="tooltip-f3fe8e32-7064-4d0b-bbd1-34e374c51d24" data-view-component="true" class="Button Button--iconOnly Button--secondary Button--small">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-code Button-visual">
+      <a id="history-link-06dfc28437aed9a4c850e0b03c002bb5e1781daa" href="/FasterXML/woodstox/tree/06dfc28437aed9a4c850e0b03c002bb5e1781daa" aria-labelledby="tooltip-62f05dc0-eedb-4dda-8f38-03930d242463" data-view-component="true" class="Button Button--iconOnly Button--secondary Button--small">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-code Button-visual">
     <path d="m11.28 3.22 4.25 4.25a.75.75 0 0 1 0 1.06l-4.25 4.25a.749.749 0 0 1-1.275-.326.749.749 0 0 1 .215-.734L13.94 8l-3.72-3.72a.749.749 0 0 1 .326-1.275.749.749 0 0 1 .734.215Zm-6.56 0a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042L2.06 8l3.72 3.72a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215L.47 8.53a.75.75 0 0 1 0-1.06Z"></path>
 </svg>
-</a><tool-tip id="tooltip-f3fe8e32-7064-4d0b-bbd1-34e374c51d24" for="history-link-06dfc28437aed9a4c850e0b03c002bb5e1781daa" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Browse the repository at this point in the history</tool-tip>
+</a><tool-tip id="tooltip-62f05dc0-eedb-4dda-8f38-03930d242463" for="history-link-06dfc28437aed9a4c850e0b03c002bb5e1781daa" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Browse the repository at this point in the history</tool-tip>
 
     </div>
 </div>  </div>
 </li>
 
             <li class="Box-row Box-row--focus-gray mt-0 d-flex js-commits-list-item js-navigation-item"
-    data-channel="eyJjIjoicmVwbzoyMjUyNTk4NDpjb21taXQ6M2JlZDI2MjEzZDM0NDZlNTA0MDhhMmYxMGY4ZWFiZjUyMTljOTAzNSIsInQiOjE3OTgxOTQzOTF9--0c7135ed279cd264a56f23cd7430209b29d42b8913f4c0027672ee2120474d1a"
+    data-channel="eyJjIjoicmVwbzoyMjUyNTk4NDpjb21taXQ6M2JlZDI2MjEzZDM0NDZlNTA0MDhhMmYxMGY4ZWFiZjUyMTljOTAzNSIsInQiOjE3OTgzNjY0NTh9--0e7d96e3d2bd73120c4957fa43c581381f2899999ff0d5e96474b408a717435d"
     data-url="/FasterXML/woodstox/commits/3bed26213d3446e50408a2f10f8eabf5219c9035/commits_list_item"
     
     
@@ -1686,22 +1686,22 @@
 
     <action-menu data-select-variant="none" data-view-component="true" class="d-flex d-sm-none">
   <focus-group direction="vertical" mnemonics retain>
-    <button id="action-menu-b7a4fedf-1993-4fef-b1cf-b975b8d915d4-button" popovertarget="action-menu-b7a4fedf-1993-4fef-b1cf-b975b8d915d4-overlay" aria-controls="action-menu-b7a4fedf-1993-4fef-b1cf-b975b8d915d4-list" aria-haspopup="true" aria-labelledby="tooltip-59393608-6ac1-4ebc-8bfa-108b18f61737" type="button" data-view-component="true" class="Button Button--iconOnly Button--invisible Button--small">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-kebab-horizontal Button-visual">
+    <button id="action-menu-1a17b392-0005-45ac-8c6d-800ac9d6786a-button" popovertarget="action-menu-1a17b392-0005-45ac-8c6d-800ac9d6786a-overlay" aria-controls="action-menu-1a17b392-0005-45ac-8c6d-800ac9d6786a-list" aria-haspopup="true" aria-labelledby="tooltip-1a872c5a-3cb3-40a3-b6e8-4fbadf2747b7" type="button" data-view-component="true" class="Button Button--iconOnly Button--invisible Button--small">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-kebab-horizontal Button-visual">
     <path d="M8 9a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3ZM1.5 9a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Zm13 0a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z"></path>
 </svg>
-</button><tool-tip id="tooltip-59393608-6ac1-4ebc-8bfa-108b18f61737" for="action-menu-b7a4fedf-1993-4fef-b1cf-b975b8d915d4-button" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Configuration menu</tool-tip>
+</button><tool-tip id="tooltip-1a872c5a-3cb3-40a3-b6e8-4fbadf2747b7" for="action-menu-1a17b392-0005-45ac-8c6d-800ac9d6786a-button" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Configuration menu</tool-tip>
 
 
-<anchored-position data-target="action-menu.overlay" id="action-menu-b7a4fedf-1993-4fef-b1cf-b975b8d915d4-overlay" anchor="action-menu-b7a4fedf-1993-4fef-b1cf-b975b8d915d4-button" align="start" side="outside-bottom" anchor-offset="normal" popover="auto" data-view-component="true">
+<anchored-position data-target="action-menu.overlay" id="action-menu-1a17b392-0005-45ac-8c6d-800ac9d6786a-overlay" anchor="action-menu-1a17b392-0005-45ac-8c6d-800ac9d6786a-button" align="start" side="outside-bottom" anchor-offset="normal" popover="auto" data-view-component="true">
   <div data-view-component="true" class="Overlay Overlay--size-auto">
     
       <div data-view-component="true" class="Overlay-body Overlay-body--paddingNone">          <action-list>
   <div data-view-component="true">
-    <ul aria-labelledby="action-menu-b7a4fedf-1993-4fef-b1cf-b975b8d915d4-button" id="action-menu-b7a4fedf-1993-4fef-b1cf-b975b8d915d4-list" role="menu" data-view-component="true" class="ActionListWrap--inset ActionListWrap">
+    <ul aria-labelledby="action-menu-1a17b392-0005-45ac-8c6d-800ac9d6786a-button" id="action-menu-1a17b392-0005-45ac-8c6d-800ac9d6786a-list" role="menu" data-view-component="true" class="ActionListWrap--inset ActionListWrap">
                 <li data-targets="action-list.items" role="none" data-view-component="true" class="ActionListItem">
     
     
-    <a tabindex="-1" id="item-11c414e9-8f63-4db7-8a6f-4072f260200b" href="/FasterXML/woodstox/commit/3bed26213d3446e50408a2f10f8eabf5219c9035" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
+    <a tabindex="-1" id="item-7ebf3bcb-a944-4f2e-a2dc-bc8293de7a9a" href="/FasterXML/woodstox/commit/3bed26213d3446e50408a2f10f8eabf5219c9035" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
         <span class="ActionListItem-visual ActionListItem-visual--leading">
           <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-git-commit">
     <path d="M11.93 8.5a4.002 4.002 0 0 1-7.86 0H.75a.75.75 0 0 1 0-1.5h3.32a4.002 4.002 0 0 1 7.86 0h3.32a.75.75 0 0 1 0 1.5Zm-1.43-.75a2.5 2.5 0 1 0-5 0 2.5 2.5 0 0 0 5 0Z"></path>
@@ -1717,7 +1717,7 @@
                 <li data-targets="action-list.items" role="none" data-view-component="true" class="ActionListItem">
     
     
-    <clipboard-copy value="3bed26213d3446e50408a2f10f8eabf5219c9035" tabindex="-1" id="item-b55e1f39-209a-4225-8d96-15f074319b18" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
+    <clipboard-copy value="3bed26213d3446e50408a2f10f8eabf5219c9035" tabindex="-1" id="item-81ea145c-1bec-457e-8743-4e5437541e27" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
         <span class="ActionListItem-visual ActionListItem-visual--leading">
           <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-copy">
     <path d="M0 6.75C0 5.784.784 5 1.75 5h1.5a.75.75 0 0 1 0 1.5h-1.5a.25.25 0 0 0-.25.25v7.5c0 .138.112.25.25.25h7.5a.25.25 0 0 0 .25-.25v-1.5a.75.75 0 0 1 1.5 0v1.5A1.75 1.75 0 0 1 9.25 16h-7.5A1.75 1.75 0 0 1 0 14.25Z"></path><path d="M5 1.75C5 .784 5.784 0 6.75 0h7.5C15.216 0 16 .784 16 1.75v7.5A1.75 1.75 0 0 1 14.25 11h-7.5A1.75 1.75 0 0 1 5 9.25Zm1.75-.25a.25.25 0 0 0-.25.25v7.5c0 .138.112.25.25.25h7.5a.25.25 0 0 0 .25-.25v-7.5a.25.25 0 0 0-.25-.25Z"></path>
@@ -1733,7 +1733,7 @@
                 <li data-targets="action-list.items" role="none" data-view-component="true" class="ActionListItem">
     
     
-    <a tabindex="-1" id="item-a4211106-3681-4bc7-a488-c31c6a616610" href="/FasterXML/woodstox/tree/3bed26213d3446e50408a2f10f8eabf5219c9035" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
+    <a tabindex="-1" id="item-71c3862d-918e-4ba7-8839-b44b7bc65c49" href="/FasterXML/woodstox/tree/3bed26213d3446e50408a2f10f8eabf5219c9035" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
         <span class="ActionListItem-visual ActionListItem-visual--leading">
           <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-code">
     <path d="m11.28 3.22 4.25 4.25a.75.75 0 0 1 0 1.06l-4.25 4.25a.749.749 0 0 1-1.275-.326.749.749 0 0 1 .215-.734L13.94 8l-3.72-3.72a.749.749 0 0 1 .326-1.275.749.749 0 0 1 .734.215Zm-6.56 0a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042L2.06 8l3.72 3.72a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215L.47 8.53a.75.75 0 0 1 0-1.06Z"></path>
@@ -1765,23 +1765,23 @@
     <path d="M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z"></path>
 </svg>
 </clipboard-copy>  <div aria-live="polite" aria-atomic="true" class="sr-only" data-clipboard-copy-feedback></div>
-</span><tool-tip id="tooltip-1ae25d3c-d646-44f2-be02-68843038e0c0" for="copy-commit-3bed26213d3446e50408a2f10f8eabf5219c9035" popover="manual" data-direction="s" data-type="description" data-view-component="true" class="sr-only position-absolute">Copy the full SHA</tool-tip>
+</span><tool-tip id="tooltip-0865979a-eaf0-440b-94c6-686c01d496be" for="copy-commit-3bed26213d3446e50408a2f10f8eabf5219c9035" popover="manual" data-direction="s" data-type="description" data-view-component="true" class="sr-only position-absolute">Copy the full SHA</tool-tip>
 
     </div>
     <div>
       <a id="commit-details-3bed26213d3446e50408a2f10f8eabf5219c9035" href="/FasterXML/woodstox/commit/3bed26213d3446e50408a2f10f8eabf5219c9035" data-view-component="true" class="Button--secondary Button--small Button text-mono f6">  <span class="Button-content">
     <span class="Button-label">3bed262</span>
   </span>
-</a><tool-tip id="tooltip-67c83b7e-7f29-42d9-921b-300ad4ecf3ad" for="commit-details-3bed26213d3446e50408a2f10f8eabf5219c9035" popover="manual" data-direction="s" data-type="description" data-view-component="true" class="sr-only position-absolute">View commit details</tool-tip>
+</a><tool-tip id="tooltip-663f0c0d-2610-47d5-9fd9-b2cd2a82aa5d" for="commit-details-3bed26213d3446e50408a2f10f8eabf5219c9035" popover="manual" data-direction="s" data-type="description" data-view-component="true" class="sr-only position-absolute">View commit details</tool-tip>
 
     </div>
 </div>
     <div data-view-component="true" class="ButtonGroup d-none d-sm-flex">
     <div>
-      <a id="history-link-3bed26213d3446e50408a2f10f8eabf5219c9035" href="/FasterXML/woodstox/tree/3bed26213d3446e50408a2f10f8eabf5219c9035" aria-labelledby="tooltip-938efa37-66b8-41cb-9985-8f89239cc14d" data-view-component="true" class="Button Button--iconOnly Button--secondary Button--small">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-code Button-visual">
+      <a id="history-link-3bed26213d3446e50408a2f10f8eabf5219c9035" href="/FasterXML/woodstox/tree/3bed26213d3446e50408a2f10f8eabf5219c9035" aria-labelledby="tooltip-f41e5594-2d1c-4a70-bd81-5132b38ee2e8" data-view-component="true" class="Button Button--iconOnly Button--secondary Button--small">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-code Button-visual">
     <path d="m11.28 3.22 4.25 4.25a.75.75 0 0 1 0 1.06l-4.25 4.25a.749.749 0 0 1-1.275-.326.749.749 0 0 1 .215-.734L13.94 8l-3.72-3.72a.749.749 0 0 1 .326-1.275.749.749 0 0 1 .734.215Zm-6.56 0a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042L2.06 8l3.72 3.72a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215L.47 8.53a.75.75 0 0 1 0-1.06Z"></path>
 </svg>
-</a><tool-tip id="tooltip-938efa37-66b8-41cb-9985-8f89239cc14d" for="history-link-3bed26213d3446e50408a2f10f8eabf5219c9035" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Browse the repository at this point in the history</tool-tip>
+</a><tool-tip id="tooltip-f41e5594-2d1c-4a70-bd81-5132b38ee2e8" for="history-link-3bed26213d3446e50408a2f10f8eabf5219c9035" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Browse the repository at this point in the history</tool-tip>
 
     </div>
 </div>  </div>
@@ -1794,7 +1794,7 @@
         </div>
 
   <div id="files_bucket" class="files-bucket " >
-    <include-fragment aria-label="Loading Files" src="/FasterXML/woodstox/compare/file-list?range=woodstox-core-6.6.1...woodstox-core-6.6.2" data-nonce="v2:74169770-1fbb-6005-6028-79d8b248be9c" data-view-component="true">
+    <include-fragment aria-label="Loading Files" src="/FasterXML/woodstox/compare/file-list?range=woodstox-core-6.6.1...woodstox-core-6.6.2" data-nonce="v2:9297c88b-ecf6-3d82-61c6-0dddf6dc72a0" data-view-component="true">
   
       <div data-hide-on-error>
         <span data-view-component="true">

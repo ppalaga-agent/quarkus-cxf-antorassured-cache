@@ -84,13 +84,13 @@
   <meta name="route-pattern" content="/:user_id/:repository/compare/:range" data-turbo-transient>
   <meta name="route-controller" content="compare" data-turbo-transient>
   <meta name="route-action" content="show" data-turbo-transient>
-  <meta name="fetch-nonce" content="v2:2d89422a-c6de-2818-b4c7-345438434c96">
+  <meta name="fetch-nonce" content="v2:be8025d3-0378-24f4-c665-7a7767e80174">
 
     
   <meta name="current-catalog-service-hash" content="ae870bc5e265a340912cde392f23dad3671a0a881730ffdadd82f2f57d81641b">
 
 
-  <meta name="request-id" content="9008:3D6A1E:CBB76E:EB05D8:6B2E44F6" data-pjax-transient="true"/><meta name="html-safe-nonce" content="d7fe90ea7c72d3f0f7501e046b47ad306f7413db6ad438ea0ecf36f4574c61a6" data-pjax-transient="true"/><meta name="visitor-payload" content="eyJyZWZlcnJlciI6IiIsInJlcXVlc3RfaWQiOiI5MDA4OjNENkExRTpDQkI3NkU6RUIwNUQ4OjZCMkU0NEY2IiwidmlzaXRvcl9pZCI6IjM4NjQ2OTkwNDYwNDI5NDQ3MTkiLCJyZWdpb25fZWRnZSI6ImlhZCIsInJlZ2lvbl9yZW5kZXIiOiJpYWQifQ==" data-pjax-transient="true"/><meta name="visitor-hmac" content="46398c81436d0d8ed8b5eaab3fcfd9ef0421f13e43b91fa9014ff752f4e4c1d5" data-pjax-transient="true"/>
+  <meta name="request-id" content="2800:342F8B:5DD9581:6CAD917:6B30E51B" data-pjax-transient="true"/><meta name="html-safe-nonce" content="8ef931fc14443b5407d43f9dc27fca8723df82743787df4e4a6761dcc511b9e7" data-pjax-transient="true"/><meta name="visitor-payload" content="eyJyZWZlcnJlciI6IiIsInJlcXVlc3RfaWQiOiIyODAwOjM0MkY4Qjo1REQ5NTgxOjZDQUQ5MTc6NkIzMEU1MUIiLCJ2aXNpdG9yX2lkIjoiMzQ1MDYxMTQ4NjU3NTA5Mjk3NyIsInJlZ2lvbl9lZGdlIjoiaWFkIiwicmVnaW9uX3JlbmRlciI6ImlhZCJ9" data-pjax-transient="true"/><meta name="visitor-hmac" content="a9a9a1011182952e9de70b629eae8591b58a9234a904c9e11b4b361b90b3c127" data-pjax-transient="true"/>
 
 
     <meta name="hovercard-subject-tag" content="repository:308083529" data-turbo-transient>
@@ -269,10 +269,10 @@
           <span class="js-stale-session-flash-signed-out" hidden>You signed out in another tab or window. <a class="Link--inTextBlock" href="">Reload</a> to refresh your session.</span>
           <span class="js-stale-session-flash-switched" hidden>You switched accounts on another tab or window. <a class="Link--inTextBlock" href="">Reload</a> to refresh your session.</span>
 
-    <button id="icon-button-972dee1b-622e-479e-a39e-2c82ed802e2b" aria-labelledby="tooltip-0c4a8a29-1fac-4a85-af16-90e0ce3971fd" type="button" data-view-component="true" class="Button Button--iconOnly Button--invisible Button--medium flash-close js-flash-close">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-x Button-visual">
+    <button id="icon-button-41798758-b7e0-4581-8138-c9d7bfbbc545" aria-labelledby="tooltip-d55f34e8-3048-4eb9-804c-47c4d7d2b1ae" type="button" data-view-component="true" class="Button Button--iconOnly Button--invisible Button--medium flash-close js-flash-close">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-x Button-visual">
     <path d="M3.72 3.72a.75.75 0 0 1 1.06 0L8 6.94l3.22-3.22a.749.749 0 0 1 1.275.326.749.749 0 0 1-.215.734L9.06 8l3.22 3.22a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215L8 9.06l-3.22 3.22a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042L6.94 8 3.72 4.78a.75.75 0 0 1 0-1.06Z"></path>
 </svg>
-</button><tool-tip id="tooltip-0c4a8a29-1fac-4a85-af16-90e0ce3971fd" for="icon-button-972dee1b-622e-479e-a39e-2c82ed802e2b" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Dismiss alert</tool-tip>
+</button><tool-tip id="tooltip-d55f34e8-3048-4eb9-804c-47c4d7d2b1ae" for="icon-button-41798758-b7e0-4581-8138-c9d7bfbbc545" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Dismiss alert</tool-tip>
 
 
   
@@ -377,8 +377,8 @@
   data-react-profiling="false"
 >
   
-  <script type="application/json" data-target="react-partial.embeddedData">{"props":{"contextRegion":{"crumbs":[{"crumb_type":"organization","label":"quarkiverse","is_root":false,"href":"/quarkiverse"},{"crumb_type":"repository","label":"quarkus-cxf","is_root":false,"href":"/quarkiverse/quarkus-cxf"}],"localNavigation":[{"id":"code","icon":"code","label":"Code","href":"/quarkiverse/quarkus-cxf","selectedLinks":["repo_source","repo_downloads","repo_commits","repo_releases","repo_tags","repo_branches","repo_packages","repo_deployments","repo_attestations"],"popoverTarget":false,"commandId":"repositories:go-to-code","reactNav":{"appTarget":"code-view","anchor":"code-view-repo-link"},"turboNav":{"frame":"repo-content-turbo-frame"}},{"id":"issues","icon":"issue-opened","label":"Issues","href":"/quarkiverse/quarkus-cxf/issues","selectedLinks":["repo_issues","repo_labels","repo_milestones"],"count":53,"popoverTarget":false,"commandId":"repositories:go-to-issues","reactNav":{"appTarget":"repo","anchor":null},"turboNav":{"frame":"repo-content-turbo-frame"}},{"id":"pull-requests","icon":"git-pull-request","label":"Pull requests","href":"/quarkiverse/quarkus-cxf/pulls","selectedLinks":["repo_pulls","checks"],"count":4,"popoverTarget":false,"commandId":"repositories:go-to-pull-requests","reactNav":{"appTarget":null,"anchor":null},"turboNav":{"frame":"repo-content-turbo-frame"}},{"id":"discussions","icon":"comment-discussion","label":"Discussions","href":"/quarkiverse/quarkus-cxf/discussions","selectedLinks":["repo_discussions"],"popoverTarget":false,"commandId":"repositories:go-to-discussions","reactNav":{"appTarget":null,"anchor":null},"turboNav":{"frame":"repo-content-turbo-frame"}},{"id":"actions","icon":"play","label":"Actions","href":"/quarkiverse/quarkus-cxf/actions","selectedLinks":["repo_actions"],"popoverTarget":false,"commandId":"repositories:go-to-actions","reactNav":{"appTarget":"repo","anchor":null},"turboNav":{"frame":"repo-content-turbo-frame"}},{"id":"projects","icon":"table","label":"Projects","href":"/quarkiverse/quarkus-cxf/projects","selectedLinks":["repo_projects","new_repo_project","repo_project"],"popoverTarget":false,"commandId":"repositories:go-to-projects","reactNav":{"appTarget":"repo","anchor":null},"turboNav":{"frame":"repo-content-turbo-frame"}},{"id":"security-and-quality","icon":"shield","label":"Security and quality","href":"/quarkiverse/quarkus-cxf/security","selectedLinks":["security","overview","alerts","policy","token_scanning","code_scanning"],"count":0,"popoverTarget":false,"commandId":"repositories:go-to-security","reactNav":{"appTarget":null,"anchor":null},"turboNav":{"frame":"repo-content-turbo-frame"}},{"id":"insights","icon":"graph","label":"Insights","href":"/quarkiverse/quarkus-cxf/insights","selectedLinks":["repo_graphs","repo_contributors","dependency_graph","dependabot_updates","pulse","people","community"],"popoverTarget":false,"commandId":"repositories:go-to-insights","reactNav":{"appTarget":null,"anchor":null},"turboNav":{"frame":"repo-content-turbo-frame"}}],"localNavigationUpdateChannel":null,"selectedLink":null,"currentPath":"/quarkiverse/quarkus-cxf/compare/3.33.2...3.33.3"},"owner":null,"headerLogo":{"href":"/","aria-label":"Homepage "},"notifications":{"indicatorMode":"disabled","websocketChannel":null,"fetchIndicatorSrc":"/notifications/indicator","fetchIndicatorEnabled":false},"issues":{"href":"/issues"},"pulls":{"href":"/pulls"},"contributedRepos":{"href":"/repos"},"copilot":{"show":false,"showAgentsButton":false,"showRelaunchAnnouncement":false,"licenseGrantNudge":null,"copilotChatUrl":null,"copilotApiUrl":"https://api.githubcopilot.com"},"search":{"show":true,"showCommandPalette":false,"isSearchPage":false,"isJumpToSearch":false,"searchContext":{"scope":"repo:quarkiverse/quarkus-cxf","current_repo_name":"quarkus-cxf","current_repo_nwo":"quarkiverse/quarkus-cxf","current_repo_org":"quarkiverse","user_id":"quarkiverse"}},"commandPalette":null,"enterpriseBar":{"show":false},"globalTransactionalMessage":[],"ipmNudgeDelivery":null,"payloadsUrl":"/_global-navigation/payloads.json?can_toggle_site_admin_and_employee_status=0\u0026is_admin_mode_on=0\u0026is_ui_opted_out=0\u0026show_ui_opt_out=0\u0026v=9","contextRegionUrl":null}}</script>
-  <div data-target="react-partial.reactRoot"><header aria-label="Global navigation menu" data-telemetry-action="global.header.region" data-component="Stack" class="GlobalNav appHeader__6OmbvL prc-Stack-Stack-UQ9k6" data-gap="none" data-direction="vertical" data-align="stretch" data-wrap="nowrap" data-justify="start" data-padding="none"><div data-component="Stack" class="prc-Stack-Stack-UQ9k6" data-direction="horizontal" data-align="center" data-wrap="nowrap" data-justify="center" data-padding="none"><div data-testid="top-nav-center" data-component="Stack" class="center__f1ujjY withLocalNavigation__FzpnU6 loggedOut__--dPuC prc-Stack-Stack-UQ9k6" data-gap="condensed" data-direction="horizontal" data-align="stretch" data-wrap="nowrap" data-justify="start" data-padding="normal"><span hidden="" data-crumbs-take-phone-room=""></span><nav class="contextRegion__Wb1-GR prc-Breadcrumbs-BreadcrumbsBase-3Gb-B" aria-label="Breadcrumbs" data-overflow="menu" data-variant="normal" data-component="Breadcrumbs"><ol class="prc-Breadcrumbs-BreadcrumbsList-BKjpe"><li class="prc-Breadcrumbs-ItemWrapper-k0NLn" data-index="0"><a class="contextCrumb__Q8nET8 prc-Breadcrumbs-Item-jcraJ" data-component="Breadcrumbs.Item" href="/quarkiverse" data-discover="true"><span class="">quarkiverse</span></a></li><li class="prc-Breadcrumbs-ItemWrapper-k0NLn" data-index="1"><a class="contextCrumb__Q8nET8 prc-Breadcrumbs-Item-jcraJ" data-component="Breadcrumbs.Item" href="/quarkiverse/quarkus-cxf" data-discover="true"><span class="contextCrumbLast__l2P28s">quarkus-cxf</span></a></li></ol></nav></div><div data-testid="top-nav-right" data-component="Stack" class="right__5m36ST withLocalNavigation__FzpnU6 rightWithResponsiveCreateButton__JePGAt prc-Stack-Stack-UQ9k6" data-gap="condensed" data-direction="horizontal" data-align="center" data-wrap="nowrap" data-justify="start" data-padding="normal"></div></div><h2 class="prc-src-InternalVisuallyHidden-2YaI6">Repository navigation</h2><nav class="prc-components-UnderlineWrapper-eT-Yj prc-UnderlineNav-UnderlineWrapper-GWONT LocalNavigation__QHRW7C" aria-label="Repository" data-variant="inset" data-overflow-mode="wrap" data-hide-icons-breakpoint="medium"><ul class="prc-UnderlineNav-ItemsList-oj8gN prc-components-UnderlineItemList-xKlKC" role="list"><li role="presentation" aria-hidden="true" class="prc-UnderlineNav-WrapSpacer--aLgz"></li><li class="prc-UnderlineNav-UnderlineNavItem-syRjR"><a aria-current="page" data-tab-item="code" data-react-nav="code-view" data-react-nav-anchor="code-view-repo-link" data-turbo-frame="repo-content-turbo-frame" class="prc-components-UnderlineItem-7fP-n" href="/quarkiverse/quarkus-cxf" data-discover="true"><span data-component="icon"><svg data-component="Octicon" aria-hidden="true" focusable="false" class="octicon octicon-code" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" display="inline-block" overflow="visible" style="vertical-align:text-bottom"><path d="m11.28 3.22 4.25 4.25a.75.75 0 0 1 0 1.06l-4.25 4.25a.749.749 0 0 1-1.275-.326.749.749 0 0 1 .215-.734L13.94 8l-3.72-3.72a.749.749 0 0 1 .326-1.275.749.749 0 0 1 .734.215Zm-6.56 0a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042L2.06 8l3.72 3.72a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215L.47 8.53a.75.75 0 0 1 0-1.06Z"></path></svg></span><span data-component="text" data-content="Code">Code</span></a></li><li class="prc-UnderlineNav-UnderlineNavItem-syRjR"><a data-tab-item="issues" data-react-nav="repo" data-turbo-frame="repo-content-turbo-frame" class="prc-components-UnderlineItem-7fP-n" href="/quarkiverse/quarkus-cxf/issues" data-discover="true"><span data-component="icon"><svg data-component="Octicon" aria-hidden="true" focusable="false" class="octicon octicon-issue-opened" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" display="inline-block" overflow="visible" style="vertical-align:text-bottom"><path d="M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z"></path><path d="M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z"></path></svg></span><span data-component="text" data-content="Issues">Issues</span><span data-component="counter"><span aria-hidden="true" data-variant="secondary" data-component="CounterLabel" class="prc-CounterLabel-CounterLabel-X-kRU">53</span><span class="prc-VisuallyHidden-VisuallyHidden-Q0qSB"> (<!-- -->53<!-- -->)</span></span></a></li><li class="prc-UnderlineNav-UnderlineNavItem-syRjR"><a data-tab-item="pull-requests" data-turbo-frame="repo-content-turbo-frame" class="prc-components-UnderlineItem-7fP-n" href="/quarkiverse/quarkus-cxf/pulls" data-discover="true"><span data-component="icon"><svg data-component="Octicon" aria-hidden="true" focusable="false" class="octicon octicon-git-pull-request" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" display="inline-block" overflow="visible" style="vertical-align:text-bottom"><path d="M1.5 3.25a2.25 2.25 0 1 1 3 2.122v5.256a2.251 2.251 0 1 1-1.5 0V5.372A2.25 2.25 0 0 1 1.5 3.25Zm5.677-.177L9.573.677A.25.25 0 0 1 10 .854V2.5h1A2.5 2.5 0 0 1 13.5 5v5.628a2.251 2.251 0 1 1-1.5 0V5a1 1 0 0 0-1-1h-1v1.646a.25.25 0 0 1-.427.177L7.177 3.427a.25.25 0 0 1 0-.354ZM3.75 2.5a.75.75 0 1 0 0 1.5.75.75 0 0 0 0-1.5Zm0 9.5a.75.75 0 1 0 0 1.5.75.75 0 0 0 0-1.5Zm8.25.75a.75.75 0 1 0 1.5 0 .75.75 0 0 0-1.5 0Z"></path></svg></span><span data-component="text" data-content="Pull requests">Pull requests</span><span data-component="counter"><span aria-hidden="true" data-variant="secondary" data-component="CounterLabel" class="prc-CounterLabel-CounterLabel-X-kRU">4</span><span class="prc-VisuallyHidden-VisuallyHidden-Q0qSB"> (<!-- -->4<!-- -->)</span></span></a></li><li class="prc-UnderlineNav-UnderlineNavItem-syRjR"><a data-tab-item="discussions" data-turbo-frame="repo-content-turbo-frame" class="prc-components-UnderlineItem-7fP-n" href="/quarkiverse/quarkus-cxf/discussions" data-discover="true"><span data-component="icon"><svg data-component="Octicon" aria-hidden="true" focusable="false" class="octicon octicon-comment-discussion" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" display="inline-block" overflow="visible" style="vertical-align:text-bottom"><path d="M1.75 1h8.5c.966 0 1.75.784 1.75 1.75v5.5A1.75 1.75 0 0 1 10.25 10H7.061l-2.574 2.573A1.458 1.458 0 0 1 2 11.543V10h-.25A1.75 1.75 0 0 1 0 8.25v-5.5C0 1.784.784 1 1.75 1ZM1.5 2.75v5.5c0 .138.112.25.25.25h1a.75.75 0 0 1 .75.75v2.19l2.72-2.72a.749.749 0 0 1 .53-.22h3.5a.25.25 0 0 0 .25-.25v-5.5a.25.25 0 0 0-.25-.25h-8.5a.25.25 0 0 0-.25.25Zm13 2a.25.25 0 0 0-.25-.25h-.5a.75.75 0 0 1 0-1.5h.5c.966 0 1.75.784 1.75 1.75v5.5A1.75 1.75 0 0 1 14.25 12H14v1.543a1.458 1.458 0 0 1-2.487 1.03L9.22 12.28a.749.749 0 0 1 .326-1.275.749.749 0 0 1 .734.215l2.22 2.22v-2.19a.75.75 0 0 1 .75-.75h1a.25.25 0 0 0 .25-.25Z"></path></svg></span><span data-component="text" data-content="Discussions">Discussions</span></a></li><li class="prc-UnderlineNav-UnderlineNavItem-syRjR"><a data-tab-item="actions" data-react-nav="repo" data-turbo-frame="repo-content-turbo-frame" class="prc-components-UnderlineItem-7fP-n" href="/quarkiverse/quarkus-cxf/actions" data-discover="true"><span data-component="icon"><svg data-component="Octicon" aria-hidden="true" focusable="false" class="octicon octicon-play" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" display="inline-block" overflow="visible" style="vertical-align:text-bottom"><path d="M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Zm4.879-2.773 4.264 2.559a.25.25 0 0 1 0 .428l-4.264 2.559A.25.25 0 0 1 6 10.559V5.442a.25.25 0 0 1 .379-.215Z"></path></svg></span><span data-component="text" data-content="Actions">Actions</span></a></li><li class="prc-UnderlineNav-UnderlineNavItem-syRjR"><a data-tab-item="projects" data-react-nav="repo" data-turbo-frame="repo-content-turbo-frame" class="prc-components-UnderlineItem-7fP-n" href="/quarkiverse/quarkus-cxf/projects" data-discover="true"><span data-component="icon"><svg data-component="Octicon" aria-hidden="true" focusable="false" class="octicon octicon-table" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" display="inline-block" overflow="visible" style="vertical-align:text-bottom"><path d="M0 1.75C0 .784.784 0 1.75 0h12.5C15.216 0 16 .784 16 1.75v12.5A1.75 1.75 0 0 1 14.25 16H1.75A1.75 1.75 0 0 1 0 14.25ZM6.5 6.5v8h7.75a.25.25 0 0 0 .25-.25V6.5Zm8-1.5V1.75a.25.25 0 0 0-.25-.25H6.5V5Zm-13 1.5v7.75c0 .138.112.25.25.25H5v-8ZM5 5V1.5H1.75a.25.25 0 0 0-.25.25V5Z"></path></svg></span><span data-component="text" data-content="Projects">Projects</span></a></li><li class="prc-UnderlineNav-UnderlineNavItem-syRjR"><a data-tab-item="security-and-quality" data-turbo-frame="repo-content-turbo-frame" class="prc-components-UnderlineItem-7fP-n" href="/quarkiverse/quarkus-cxf/security" data-discover="true"><span data-component="icon"><svg data-component="Octicon" aria-hidden="true" focusable="false" class="octicon octicon-shield" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" display="inline-block" overflow="visible" style="vertical-align:text-bottom"><path d="M7.467.133a1.748 1.748 0 0 1 1.066 0l5.25 1.68A1.75 1.75 0 0 1 15 3.48V7c0 1.566-.32 3.182-1.303 4.682-.983 1.498-2.585 2.813-5.032 3.855a1.697 1.697 0 0 1-1.33 0c-2.447-1.042-4.049-2.357-5.032-3.855C1.32 10.182 1 8.566 1 7V3.48a1.75 1.75 0 0 1 1.217-1.667Zm.61 1.429a.25.25 0 0 0-.153 0l-5.25 1.68a.25.25 0 0 0-.174.238V7c0 1.358.275 2.666 1.057 3.86.784 1.194 2.121 2.34 4.366 3.297a.196.196 0 0 0 .154 0c2.245-.956 3.582-2.104 4.366-3.298C13.225 9.666 13.5 8.36 13.5 7V3.48a.251.251 0 0 0-.174-.237l-5.25-1.68ZM8.75 4.75v3a.75.75 0 0 1-1.5 0v-3a.75.75 0 0 1 1.5 0ZM9 10.5a1 1 0 1 1-2 0 1 1 0 0 1 2 0Z"></path></svg></span><span data-component="text" data-content="Security and quality">Security and quality</span></a></li><li class="prc-UnderlineNav-UnderlineNavItem-syRjR"><a data-tab-item="insights" data-turbo-frame="repo-content-turbo-frame" class="prc-components-UnderlineItem-7fP-n" href="/quarkiverse/quarkus-cxf/insights" data-discover="true"><span data-component="icon"><svg data-component="Octicon" aria-hidden="true" focusable="false" class="octicon octicon-graph" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" display="inline-block" overflow="visible" style="vertical-align:text-bottom"><path d="M1.5 1.75V13.5h13.75a.75.75 0 0 1 0 1.5H.75a.75.75 0 0 1-.75-.75V1.75a.75.75 0 0 1 1.5 0Zm14.28 2.53-5.25 5.25a.75.75 0 0 1-1.06 0L7 7.06 4.28 9.78a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042l3.25-3.25a.75.75 0 0 1 1.06 0L10 7.94l4.72-4.72a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042Z"></path></svg></span><span data-component="text" data-content="Insights">Insights</span></a></li></ul><div class="prc-UnderlineNav-MoreButtonContainer-Dnrq6"><div class="prc-UnderlineNav-MoreButtonDivider-dN0a-"></div><button data-component="overflow-menu-button" type="button" aria-haspopup="true" aria-expanded="false" tabindex="0" class="prc-Button-ButtonBase-9n-Xk prc-UnderlineNav-MoreButton-Y8soj" data-loading="false" data-size="medium" data-variant="invisible" id="_R_2ktp_"><span data-component="buttonContent" data-align="center" class="prc-Button-ButtonContent-Iohp5"><span data-component="text" class="prc-Button-Label-FWkx3"><span>More<span class="prc-src-InternalVisuallyHidden-2YaI6"> items</span></span></span></span><span data-component="trailingAction" class="prc-Button-Visual-YNt2F prc-Button-VisualWrap-E4cnq"><svg data-component="Octicon" aria-hidden="true" focusable="false" class="octicon octicon-triangle-down" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" display="inline-block" overflow="visible" style="vertical-align:text-bottom"><path d="m4.427 7.427 3.396 3.396a.25.25 0 0 0 .354 0l3.396-3.396A.25.25 0 0 0 11.396 7H4.604a.25.25 0 0 0-.177.427Z"></path></svg></span></button></div></nav><div class="d-none"></div></header></div>
+  <script type="application/json" data-target="react-partial.embeddedData">{"props":{"contextRegion":{"crumbs":[{"crumb_type":"organization","label":"quarkiverse","is_root":false,"href":"/quarkiverse"},{"crumb_type":"repository","label":"quarkus-cxf","is_root":false,"href":"/quarkiverse/quarkus-cxf"}],"localNavigation":[{"id":"code","icon":"code","label":"Code","href":"/quarkiverse/quarkus-cxf","selectedLinks":["repo_source","repo_downloads","repo_commits","repo_releases","repo_tags","repo_branches","repo_packages","repo_deployments","repo_attestations"],"popoverTarget":false,"commandId":"repositories:go-to-code","reactNav":{"appTarget":"code-view","anchor":"code-view-repo-link"},"turboNav":{"frame":"repo-content-turbo-frame"}},{"id":"issues","icon":"issue-opened","label":"Issues","href":"/quarkiverse/quarkus-cxf/issues","selectedLinks":["repo_issues","repo_labels","repo_milestones"],"count":53,"popoverTarget":false,"commandId":"repositories:go-to-issues","reactNav":{"appTarget":"repo","anchor":null},"turboNav":{"frame":"repo-content-turbo-frame"}},{"id":"pull-requests","icon":"git-pull-request","label":"Pull requests","href":"/quarkiverse/quarkus-cxf/pulls","selectedLinks":["repo_pulls","checks"],"count":5,"popoverTarget":false,"commandId":"repositories:go-to-pull-requests","reactNav":{"appTarget":null,"anchor":null},"turboNav":{"frame":"repo-content-turbo-frame"}},{"id":"discussions","icon":"comment-discussion","label":"Discussions","href":"/quarkiverse/quarkus-cxf/discussions","selectedLinks":["repo_discussions"],"popoverTarget":false,"commandId":"repositories:go-to-discussions","reactNav":{"appTarget":null,"anchor":null},"turboNav":{"frame":"repo-content-turbo-frame"}},{"id":"actions","icon":"play","label":"Actions","href":"/quarkiverse/quarkus-cxf/actions","selectedLinks":["repo_actions"],"popoverTarget":false,"commandId":"repositories:go-to-actions","reactNav":{"appTarget":"repo","anchor":null},"turboNav":{"frame":"repo-content-turbo-frame"}},{"id":"projects","icon":"table","label":"Projects","href":"/quarkiverse/quarkus-cxf/projects","selectedLinks":["repo_projects","new_repo_project","repo_project"],"popoverTarget":false,"commandId":"repositories:go-to-projects","reactNav":{"appTarget":"repo","anchor":null},"turboNav":{"frame":"repo-content-turbo-frame"}},{"id":"security-and-quality","icon":"shield","label":"Security and quality","href":"/quarkiverse/quarkus-cxf/security","selectedLinks":["security","overview","alerts","policy","token_scanning","code_scanning"],"count":0,"popoverTarget":false,"commandId":"repositories:go-to-security","reactNav":{"appTarget":null,"anchor":null},"turboNav":{"frame":"repo-content-turbo-frame"}},{"id":"insights","icon":"graph","label":"Insights","href":"/quarkiverse/quarkus-cxf/insights","selectedLinks":["repo_graphs","repo_contributors","dependency_graph","dependabot_updates","pulse","people","community"],"popoverTarget":false,"commandId":"repositories:go-to-insights","reactNav":{"appTarget":null,"anchor":null},"turboNav":{"frame":"repo-content-turbo-frame"}}],"localNavigationUpdateChannel":null,"selectedLink":null,"currentPath":"/quarkiverse/quarkus-cxf/compare/3.33.2...3.33.3"},"owner":null,"headerLogo":{"href":"/","aria-label":"Homepage "},"notifications":{"indicatorMode":"disabled","websocketChannel":null,"fetchIndicatorSrc":"/notifications/indicator","fetchIndicatorEnabled":false},"issues":{"href":"/issues"},"pulls":{"href":"/pulls"},"contributedRepos":{"href":"/repos"},"copilot":{"show":false,"showAgentsButton":false,"showRelaunchAnnouncement":false,"licenseGrantNudge":null,"copilotChatUrl":null,"copilotApiUrl":"https://api.githubcopilot.com"},"search":{"show":true,"showCommandPalette":false,"isSearchPage":false,"isJumpToSearch":false,"searchContext":{"scope":"repo:quarkiverse/quarkus-cxf","current_repo_name":"quarkus-cxf","current_repo_nwo":"quarkiverse/quarkus-cxf","current_repo_org":"quarkiverse","user_id":"quarkiverse"}},"commandPalette":null,"enterpriseBar":{"show":false},"globalTransactionalMessage":[],"ipmNudgeDelivery":null,"payloadsUrl":"/_global-navigation/payloads.json?can_toggle_site_admin_and_employee_status=0\u0026is_admin_mode_on=0\u0026is_ui_opted_out=0\u0026show_ui_opt_out=0\u0026v=9","contextRegionUrl":null}}</script>
+  <div data-target="react-partial.reactRoot"><header aria-label="Global navigation menu" data-telemetry-action="global.header.region" data-component="Stack" class="GlobalNav appHeader__6OmbvL prc-Stack-Stack-UQ9k6" data-gap="none" data-direction="vertical" data-align="stretch" data-wrap="nowrap" data-justify="start" data-padding="none"><div data-component="Stack" class="prc-Stack-Stack-UQ9k6" data-direction="horizontal" data-align="center" data-wrap="nowrap" data-justify="center" data-padding="none"><div data-testid="top-nav-center" data-component="Stack" class="center__f1ujjY withLocalNavigation__FzpnU6 loggedOut__--dPuC prc-Stack-Stack-UQ9k6" data-gap="condensed" data-direction="horizontal" data-align="stretch" data-wrap="nowrap" data-justify="start" data-padding="normal"><span hidden="" data-crumbs-take-phone-room=""></span><nav class="contextRegion__Wb1-GR prc-Breadcrumbs-BreadcrumbsBase-3Gb-B" aria-label="Breadcrumbs" data-overflow="menu" data-variant="normal" data-component="Breadcrumbs"><ol class="prc-Breadcrumbs-BreadcrumbsList-BKjpe"><li class="prc-Breadcrumbs-ItemWrapper-k0NLn" data-index="0"><a class="contextCrumb__Q8nET8 prc-Breadcrumbs-Item-jcraJ" data-component="Breadcrumbs.Item" href="/quarkiverse" data-discover="true"><span class="">quarkiverse</span></a></li><li class="prc-Breadcrumbs-ItemWrapper-k0NLn" data-index="1"><a class="contextCrumb__Q8nET8 prc-Breadcrumbs-Item-jcraJ" data-component="Breadcrumbs.Item" href="/quarkiverse/quarkus-cxf" data-discover="true"><span class="contextCrumbLast__l2P28s">quarkus-cxf</span></a></li></ol></nav></div><div data-testid="top-nav-right" data-component="Stack" class="right__5m36ST withLocalNavigation__FzpnU6 rightWithResponsiveCreateButton__JePGAt prc-Stack-Stack-UQ9k6" data-gap="condensed" data-direction="horizontal" data-align="center" data-wrap="nowrap" data-justify="start" data-padding="normal"></div></div><h2 class="prc-src-InternalVisuallyHidden-2YaI6">Repository navigation</h2><nav class="prc-components-UnderlineWrapper-eT-Yj prc-UnderlineNav-UnderlineWrapper-GWONT LocalNavigation__QHRW7C" aria-label="Repository" data-variant="inset" data-overflow-mode="wrap" data-hide-icons-breakpoint="medium"><ul class="prc-UnderlineNav-ItemsList-oj8gN prc-components-UnderlineItemList-xKlKC" role="list"><li role="presentation" aria-hidden="true" class="prc-UnderlineNav-WrapSpacer--aLgz"></li><li class="prc-UnderlineNav-UnderlineNavItem-syRjR"><a aria-current="page" data-tab-item="code" data-react-nav="code-view" data-react-nav-anchor="code-view-repo-link" data-turbo-frame="repo-content-turbo-frame" class="prc-components-UnderlineItem-7fP-n" href="/quarkiverse/quarkus-cxf" data-discover="true"><span data-component="icon"><svg data-component="Octicon" aria-hidden="true" focusable="false" class="octicon octicon-code" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" display="inline-block" overflow="visible" style="vertical-align:text-bottom"><path d="m11.28 3.22 4.25 4.25a.75.75 0 0 1 0 1.06l-4.25 4.25a.749.749 0 0 1-1.275-.326.749.749 0 0 1 .215-.734L13.94 8l-3.72-3.72a.749.749 0 0 1 .326-1.275.749.749 0 0 1 .734.215Zm-6.56 0a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042L2.06 8l3.72 3.72a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215L.47 8.53a.75.75 0 0 1 0-1.06Z"></path></svg></span><span data-component="text" data-content="Code">Code</span></a></li><li class="prc-UnderlineNav-UnderlineNavItem-syRjR"><a data-tab-item="issues" data-react-nav="repo" data-turbo-frame="repo-content-turbo-frame" class="prc-components-UnderlineItem-7fP-n" href="/quarkiverse/quarkus-cxf/issues" data-discover="true"><span data-component="icon"><svg data-component="Octicon" aria-hidden="true" focusable="false" class="octicon octicon-issue-opened" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" display="inline-block" overflow="visible" style="vertical-align:text-bottom"><path d="M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z"></path><path d="M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z"></path></svg></span><span data-component="text" data-content="Issues">Issues</span><span data-component="counter"><span aria-hidden="true" data-variant="secondary" data-component="CounterLabel" class="prc-CounterLabel-CounterLabel-X-kRU">53</span><span class="prc-VisuallyHidden-VisuallyHidden-Q0qSB"> (<!-- -->53<!-- -->)</span></span></a></li><li class="prc-UnderlineNav-UnderlineNavItem-syRjR"><a data-tab-item="pull-requests" data-turbo-frame="repo-content-turbo-frame" class="prc-components-UnderlineItem-7fP-n" href="/quarkiverse/quarkus-cxf/pulls" data-discover="true"><span data-component="icon"><svg data-component="Octicon" aria-hidden="true" focusable="false" class="octicon octicon-git-pull-request" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" display="inline-block" overflow="visible" style="vertical-align:text-bottom"><path d="M1.5 3.25a2.25 2.25 0 1 1 3 2.122v5.256a2.251 2.251 0 1 1-1.5 0V5.372A2.25 2.25 0 0 1 1.5 3.25Zm5.677-.177L9.573.677A.25.25 0 0 1 10 .854V2.5h1A2.5 2.5 0 0 1 13.5 5v5.628a2.251 2.251 0 1 1-1.5 0V5a1 1 0 0 0-1-1h-1v1.646a.25.25 0 0 1-.427.177L7.177 3.427a.25.25 0 0 1 0-.354ZM3.75 2.5a.75.75 0 1 0 0 1.5.75.75 0 0 0 0-1.5Zm0 9.5a.75.75 0 1 0 0 1.5.75.75 0 0 0 0-1.5Zm8.25.75a.75.75 0 1 0 1.5 0 .75.75 0 0 0-1.5 0Z"></path></svg></span><span data-component="text" data-content="Pull requests">Pull requests</span><span data-component="counter"><span aria-hidden="true" data-variant="secondary" data-component="CounterLabel" class="prc-CounterLabel-CounterLabel-X-kRU">5</span><span class="prc-VisuallyHidden-VisuallyHidden-Q0qSB"> (<!-- -->5<!-- -->)</span></span></a></li><li class="prc-UnderlineNav-UnderlineNavItem-syRjR"><a data-tab-item="discussions" data-turbo-frame="repo-content-turbo-frame" class="prc-components-UnderlineItem-7fP-n" href="/quarkiverse/quarkus-cxf/discussions" data-discover="true"><span data-component="icon"><svg data-component="Octicon" aria-hidden="true" focusable="false" class="octicon octicon-comment-discussion" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" display="inline-block" overflow="visible" style="vertical-align:text-bottom"><path d="M1.75 1h8.5c.966 0 1.75.784 1.75 1.75v5.5A1.75 1.75 0 0 1 10.25 10H7.061l-2.574 2.573A1.458 1.458 0 0 1 2 11.543V10h-.25A1.75 1.75 0 0 1 0 8.25v-5.5C0 1.784.784 1 1.75 1ZM1.5 2.75v5.5c0 .138.112.25.25.25h1a.75.75 0 0 1 .75.75v2.19l2.72-2.72a.749.749 0 0 1 .53-.22h3.5a.25.25 0 0 0 .25-.25v-5.5a.25.25 0 0 0-.25-.25h-8.5a.25.25 0 0 0-.25.25Zm13 2a.25.25 0 0 0-.25-.25h-.5a.75.75 0 0 1 0-1.5h.5c.966 0 1.75.784 1.75 1.75v5.5A1.75 1.75 0 0 1 14.25 12H14v1.543a1.458 1.458 0 0 1-2.487 1.03L9.22 12.28a.749.749 0 0 1 .326-1.275.749.749 0 0 1 .734.215l2.22 2.22v-2.19a.75.75 0 0 1 .75-.75h1a.25.25 0 0 0 .25-.25Z"></path></svg></span><span data-component="text" data-content="Discussions">Discussions</span></a></li><li class="prc-UnderlineNav-UnderlineNavItem-syRjR"><a data-tab-item="actions" data-react-nav="repo" data-turbo-frame="repo-content-turbo-frame" class="prc-components-UnderlineItem-7fP-n" href="/quarkiverse/quarkus-cxf/actions" data-discover="true"><span data-component="icon"><svg data-component="Octicon" aria-hidden="true" focusable="false" class="octicon octicon-play" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" display="inline-block" overflow="visible" style="vertical-align:text-bottom"><path d="M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Zm4.879-2.773 4.264 2.559a.25.25 0 0 1 0 .428l-4.264 2.559A.25.25 0 0 1 6 10.559V5.442a.25.25 0 0 1 .379-.215Z"></path></svg></span><span data-component="text" data-content="Actions">Actions</span></a></li><li class="prc-UnderlineNav-UnderlineNavItem-syRjR"><a data-tab-item="projects" data-react-nav="repo" data-turbo-frame="repo-content-turbo-frame" class="prc-components-UnderlineItem-7fP-n" href="/quarkiverse/quarkus-cxf/projects" data-discover="true"><span data-component="icon"><svg data-component="Octicon" aria-hidden="true" focusable="false" class="octicon octicon-table" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" display="inline-block" overflow="visible" style="vertical-align:text-bottom"><path d="M0 1.75C0 .784.784 0 1.75 0h12.5C15.216 0 16 .784 16 1.75v12.5A1.75 1.75 0 0 1 14.25 16H1.75A1.75 1.75 0 0 1 0 14.25ZM6.5 6.5v8h7.75a.25.25 0 0 0 .25-.25V6.5Zm8-1.5V1.75a.25.25 0 0 0-.25-.25H6.5V5Zm-13 1.5v7.75c0 .138.112.25.25.25H5v-8ZM5 5V1.5H1.75a.25.25 0 0 0-.25.25V5Z"></path></svg></span><span data-component="text" data-content="Projects">Projects</span></a></li><li class="prc-UnderlineNav-UnderlineNavItem-syRjR"><a data-tab-item="security-and-quality" data-turbo-frame="repo-content-turbo-frame" class="prc-components-UnderlineItem-7fP-n" href="/quarkiverse/quarkus-cxf/security" data-discover="true"><span data-component="icon"><svg data-component="Octicon" aria-hidden="true" focusable="false" class="octicon octicon-shield" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" display="inline-block" overflow="visible" style="vertical-align:text-bottom"><path d="M7.467.133a1.748 1.748 0 0 1 1.066 0l5.25 1.68A1.75 1.75 0 0 1 15 3.48V7c0 1.566-.32 3.182-1.303 4.682-.983 1.498-2.585 2.813-5.032 3.855a1.697 1.697 0 0 1-1.33 0c-2.447-1.042-4.049-2.357-5.032-3.855C1.32 10.182 1 8.566 1 7V3.48a1.75 1.75 0 0 1 1.217-1.667Zm.61 1.429a.25.25 0 0 0-.153 0l-5.25 1.68a.25.25 0 0 0-.174.238V7c0 1.358.275 2.666 1.057 3.86.784 1.194 2.121 2.34 4.366 3.297a.196.196 0 0 0 .154 0c2.245-.956 3.582-2.104 4.366-3.298C13.225 9.666 13.5 8.36 13.5 7V3.48a.251.251 0 0 0-.174-.237l-5.25-1.68ZM8.75 4.75v3a.75.75 0 0 1-1.5 0v-3a.75.75 0 0 1 1.5 0ZM9 10.5a1 1 0 1 1-2 0 1 1 0 0 1 2 0Z"></path></svg></span><span data-component="text" data-content="Security and quality">Security and quality</span></a></li><li class="prc-UnderlineNav-UnderlineNavItem-syRjR"><a data-tab-item="insights" data-turbo-frame="repo-content-turbo-frame" class="prc-components-UnderlineItem-7fP-n" href="/quarkiverse/quarkus-cxf/insights" data-discover="true"><span data-component="icon"><svg data-component="Octicon" aria-hidden="true" focusable="false" class="octicon octicon-graph" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" display="inline-block" overflow="visible" style="vertical-align:text-bottom"><path d="M1.5 1.75V13.5h13.75a.75.75 0 0 1 0 1.5H.75a.75.75 0 0 1-.75-.75V1.75a.75.75 0 0 1 1.5 0Zm14.28 2.53-5.25 5.25a.75.75 0 0 1-1.06 0L7 7.06 4.28 9.78a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042l3.25-3.25a.75.75 0 0 1 1.06 0L10 7.94l4.72-4.72a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042Z"></path></svg></span><span data-component="text" data-content="Insights">Insights</span></a></li></ul><div class="prc-UnderlineNav-MoreButtonContainer-Dnrq6"><div class="prc-UnderlineNav-MoreButtonDivider-dN0a-"></div><button data-component="overflow-menu-button" type="button" aria-haspopup="true" aria-expanded="false" tabindex="0" class="prc-Button-ButtonBase-9n-Xk prc-UnderlineNav-MoreButton-Y8soj" data-loading="false" data-size="medium" data-variant="invisible" id="_R_2ktp_"><span data-component="buttonContent" data-align="center" class="prc-Button-ButtonContent-Iohp5"><span data-component="text" class="prc-Button-Label-FWkx3"><span>More<span class="prc-src-InternalVisuallyHidden-2YaI6"> items</span></span></span></span><span data-component="trailingAction" class="prc-Button-Visual-YNt2F prc-Button-VisualWrap-E4cnq"><svg data-component="Octicon" aria-hidden="true" focusable="false" class="octicon octicon-triangle-down" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" display="inline-block" overflow="visible" style="vertical-align:text-bottom"><path d="m4.427 7.427 3.396 3.396a.25.25 0 0 0 .354 0l3.396-3.396A.25.25 0 0 0 11.396 7H4.604a.25.25 0 0 0-.177.427Z"></path></svg></span></button></div></nav><div class="d-none"></div></header></div>
 </react-partial>
 
 
@@ -431,7 +431,7 @@
 </summary>
 
   <details-menu class="select-menu-modal position-absolute" style="z-index: 99;" data-pjax src="/quarkiverse/quarkus-cxf/compare/repository-list?range=3.33.2...3.33.3&amp;repository=quarkus-cxf&amp;selected=quarkiverse%2Fquarkus-cxf&amp;type=base&amp;user_id=quarkiverse" preload>
-    <include-fragment data-nonce="v2:2d89422a-c6de-2818-b4c7-345438434c96" data-view-component="true">
+    <include-fragment data-nonce="v2:be8025d3-0378-24f4-c665-7a7767e80174" data-view-component="true">
   
       <div class="select-menu-blankslate select-menu-error" style="text-wrap: balance;">
         Failed to load repositories. Confirm that selected base ref is valid, then try again.
@@ -516,7 +516,7 @@
             "
             query-endpoint="/quarkiverse/quarkus-cxf/refs"
             
-            cache-key="v0:1797867728.0"
+            cache-key="v0:1798206758.0"
             current-committish="My4zMy4y"
             default-branch="bWFpbg=="
             name-with-owner="cXVhcmtpdmVyc2UvcXVhcmt1cy1jeGY="
@@ -569,7 +569,7 @@
             "
             data-targets="input-demux.sinks"
             query-endpoint="/quarkiverse/quarkus-cxf/refs"
-            cache-key="v0:1797867728.0"
+            cache-key="v0:1798206758.0"
             current-committish="My4zMy4y"
             default-branch="bWFpbg=="
             name-with-owner="cXVhcmtpdmVyc2UvcXVhcmt1cy1jeGY="
@@ -639,7 +639,7 @@
 </summary>
 
   <details-menu class="select-menu-modal position-absolute" style="z-index: 99;" data-pjax src="/quarkiverse/quarkus-cxf/compare/repository-list?range=3.33.2...3.33.3&amp;repository=quarkus-cxf&amp;selected=quarkiverse%2Fquarkus-cxf&amp;type=head&amp;user_id=quarkiverse" preload>
-    <include-fragment data-nonce="v2:2d89422a-c6de-2818-b4c7-345438434c96" data-view-component="true">
+    <include-fragment data-nonce="v2:be8025d3-0378-24f4-c665-7a7767e80174" data-view-component="true">
   
       <div class="select-menu-blankslate select-menu-error" style="text-wrap: balance;">
         Failed to load repositories. Confirm that selected head ref is valid, then try again.
@@ -724,7 +724,7 @@
             "
             query-endpoint="/quarkiverse/quarkus-cxf/refs"
             
-            cache-key="v0:1797867728.0"
+            cache-key="v0:1798206758.0"
             current-committish="My4zMy4z"
             default-branch="bWFpbg=="
             name-with-owner="cXVhcmtpdmVyc2UvcXVhcmt1cy1jeGY="
@@ -777,7 +777,7 @@
             "
             data-targets="input-demux.sinks"
             query-endpoint="/quarkiverse/quarkus-cxf/refs"
-            cache-key="v0:1797867728.0"
+            cache-key="v0:1798206758.0"
             current-committish="My4zMy4z"
             default-branch="bWFpbg=="
             name-with-owner="cXVhcmtpdmVyc2UvcXVhcmt1cy1jeGY="
@@ -873,7 +873,7 @@
   <div data-view-component="true" class="TimelineItem-body">      <h3 class="f5 text-normal color-fg-muted" >Commits on Apr 20, 2026</h3>
         <ol class="tmp-mt-3 list-style-none Box Box--condensed tmp-ml-n6 tmp-ml-sm-0 position-relative" >
             <li class="Box-row Box-row--focus-gray mt-0 d-flex js-commits-list-item js-navigation-item"
-    data-channel="eyJjIjoicmVwbzozMDgwODM1Mjk6Y29tbWl0OjhhZWNmYWM3MzExM2Y5YmY1NWI3NjkwMDBhMDdjNjAzMzY2MDg3ZTciLCJ0IjoxNzk4MTk0NDIzfQ==--ecf97eab1d799f2e639a21e28eee4e2aad3d482ed217ef2c9d140f82f4ec4496"
+    data-channel="eyJjIjoicmVwbzozMDgwODM1Mjk6Y29tbWl0OjhhZWNmYWM3MzExM2Y5YmY1NWI3NjkwMDBhMDdjNjAzMzY2MDg3ZTciLCJ0IjoxNzk4MzY2NDkyfQ==--5a70294a3e42f32272e8c5dbe26ff2446b6db434f335edd79730fa1dde36f1c2"
     data-url="/quarkiverse/quarkus-cxf/commits/8aecfac73113f9bf55b769000a07c603366087e7/commits_list_item"
     
     
@@ -903,19 +903,6 @@
 
       </div>
       <div class="ml-1">
-            
-<batch-deferred-content class="d-inline-block" data-url="/quarkiverse/quarkus-cxf/commits/checks-statuses-rollups">
-    <input type="hidden" name="oid" value="8aecfac73113f9bf55b769000a07c603366087e7" data-targets="batch-deferred-content.inputs" autocomplete="off" />
-    <input type="hidden" name="dropdown_direction" value="e" data-targets="batch-deferred-content.inputs" autocomplete="off" />
-    <input type="hidden" name="disable_live_updates" value="false" data-targets="batch-deferred-content.inputs" autocomplete="off" />
-
-  
-
-  <div class="commit-build-statuses">
-    <span class="Skeleton d-inline-block" style="width:12px; height:12px;"></span>
-  </div>
-
-</batch-deferred-content>
       </div>
     </div>
   </div>
@@ -933,22 +920,22 @@
 
     <action-menu data-select-variant="none" data-view-component="true" class="d-flex d-sm-none">
   <focus-group direction="vertical" mnemonics retain>
-    <button id="action-menu-7b6eeb49-a4bc-4bbb-acd5-6ffd5d646333-button" popovertarget="action-menu-7b6eeb49-a4bc-4bbb-acd5-6ffd5d646333-overlay" aria-controls="action-menu-7b6eeb49-a4bc-4bbb-acd5-6ffd5d646333-list" aria-haspopup="true" aria-labelledby="tooltip-a0692644-08d7-493c-9754-ad87ca6c6c7f" type="button" data-view-component="true" class="Button Button--iconOnly Button--invisible Button--small">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-kebab-horizontal Button-visual">
+    <button id="action-menu-b09452d4-ef7e-4dd6-8b63-734191e60130-button" popovertarget="action-menu-b09452d4-ef7e-4dd6-8b63-734191e60130-overlay" aria-controls="action-menu-b09452d4-ef7e-4dd6-8b63-734191e60130-list" aria-haspopup="true" aria-labelledby="tooltip-a104ef8b-b3ce-4424-baac-750aab586da4" type="button" data-view-component="true" class="Button Button--iconOnly Button--invisible Button--small">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-kebab-horizontal Button-visual">
     <path d="M8 9a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3ZM1.5 9a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Zm13 0a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z"></path>
 </svg>
-</button><tool-tip id="tooltip-a0692644-08d7-493c-9754-ad87ca6c6c7f" for="action-menu-7b6eeb49-a4bc-4bbb-acd5-6ffd5d646333-button" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Configuration menu</tool-tip>
+</button><tool-tip id="tooltip-a104ef8b-b3ce-4424-baac-750aab586da4" for="action-menu-b09452d4-ef7e-4dd6-8b63-734191e60130-button" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Configuration menu</tool-tip>
 
 
-<anchored-position data-target="action-menu.overlay" id="action-menu-7b6eeb49-a4bc-4bbb-acd5-6ffd5d646333-overlay" anchor="action-menu-7b6eeb49-a4bc-4bbb-acd5-6ffd5d646333-button" align="start" side="outside-bottom" anchor-offset="normal" popover="auto" data-view-component="true">
+<anchored-position data-target="action-menu.overlay" id="action-menu-b09452d4-ef7e-4dd6-8b63-734191e60130-overlay" anchor="action-menu-b09452d4-ef7e-4dd6-8b63-734191e60130-button" align="start" side="outside-bottom" anchor-offset="normal" popover="auto" data-view-component="true">
   <div data-view-component="true" class="Overlay Overlay--size-auto">
     
       <div data-view-component="true" class="Overlay-body Overlay-body--paddingNone">          <action-list>
   <div data-view-component="true">
-    <ul aria-labelledby="action-menu-7b6eeb49-a4bc-4bbb-acd5-6ffd5d646333-button" id="action-menu-7b6eeb49-a4bc-4bbb-acd5-6ffd5d646333-list" role="menu" data-view-component="true" class="ActionListWrap--inset ActionListWrap">
+    <ul aria-labelledby="action-menu-b09452d4-ef7e-4dd6-8b63-734191e60130-button" id="action-menu-b09452d4-ef7e-4dd6-8b63-734191e60130-list" role="menu" data-view-component="true" class="ActionListWrap--inset ActionListWrap">
                 <li data-targets="action-list.items" role="none" data-view-component="true" class="ActionListItem">
     
     
-    <a tabindex="-1" id="item-e6171873-a09a-431e-8b05-5235d14b0887" href="/quarkiverse/quarkus-cxf/commit/8aecfac73113f9bf55b769000a07c603366087e7" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
+    <a tabindex="-1" id="item-67bc196d-6c3a-43e7-9d4c-cbbae1f6de75" href="/quarkiverse/quarkus-cxf/commit/8aecfac73113f9bf55b769000a07c603366087e7" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
         <span class="ActionListItem-visual ActionListItem-visual--leading">
           <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-git-commit">
     <path d="M11.93 8.5a4.002 4.002 0 0 1-7.86 0H.75a.75.75 0 0 1 0-1.5h3.32a4.002 4.002 0 0 1 7.86 0h3.32a.75.75 0 0 1 0 1.5Zm-1.43-.75a2.5 2.5 0 1 0-5 0 2.5 2.5 0 0 0 5 0Z"></path>
@@ -964,7 +951,7 @@
                 <li data-targets="action-list.items" role="none" data-view-component="true" class="ActionListItem">
     
     
-    <clipboard-copy value="8aecfac73113f9bf55b769000a07c603366087e7" tabindex="-1" id="item-4dcd8787-36e7-4695-824f-142e8ba4b98e" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
+    <clipboard-copy value="8aecfac73113f9bf55b769000a07c603366087e7" tabindex="-1" id="item-f366d250-89ab-467f-9442-8a3e78fa150c" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
         <span class="ActionListItem-visual ActionListItem-visual--leading">
           <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-copy">
     <path d="M0 6.75C0 5.784.784 5 1.75 5h1.5a.75.75 0 0 1 0 1.5h-1.5a.25.25 0 0 0-.25.25v7.5c0 .138.112.25.25.25h7.5a.25.25 0 0 0 .25-.25v-1.5a.75.75 0 0 1 1.5 0v1.5A1.75 1.75 0 0 1 9.25 16h-7.5A1.75 1.75 0 0 1 0 14.25Z"></path><path d="M5 1.75C5 .784 5.784 0 6.75 0h7.5C15.216 0 16 .784 16 1.75v7.5A1.75 1.75 0 0 1 14.25 11h-7.5A1.75 1.75 0 0 1 5 9.25Zm1.75-.25a.25.25 0 0 0-.25.25v7.5c0 .138.112.25.25.25h7.5a.25.25 0 0 0 .25-.25v-7.5a.25.25 0 0 0-.25-.25Z"></path>
@@ -980,7 +967,7 @@
                 <li data-targets="action-list.items" role="none" data-view-component="true" class="ActionListItem">
     
     
-    <a tabindex="-1" id="item-207d6507-7870-44a6-a404-8d520ef9a95c" href="/quarkiverse/quarkus-cxf/tree/8aecfac73113f9bf55b769000a07c603366087e7" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
+    <a tabindex="-1" id="item-8698dd54-1593-4ba0-b35c-a05d90a1757f" href="/quarkiverse/quarkus-cxf/tree/8aecfac73113f9bf55b769000a07c603366087e7" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
         <span class="ActionListItem-visual ActionListItem-visual--leading">
           <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-code">
     <path d="m11.28 3.22 4.25 4.25a.75.75 0 0 1 0 1.06l-4.25 4.25a.749.749 0 0 1-1.275-.326.749.749 0 0 1 .215-.734L13.94 8l-3.72-3.72a.749.749 0 0 1 .326-1.275.749.749 0 0 1 .734.215Zm-6.56 0a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042L2.06 8l3.72 3.72a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215L.47 8.53a.75.75 0 0 1 0-1.06Z"></path>
@@ -1012,23 +999,23 @@
     <path d="M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z"></path>
 </svg>
 </clipboard-copy>  <div aria-live="polite" aria-atomic="true" class="sr-only" data-clipboard-copy-feedback></div>
-</span><tool-tip id="tooltip-8e13281d-569c-4e93-a13d-d770c1cbf68d" for="copy-commit-8aecfac73113f9bf55b769000a07c603366087e7" popover="manual" data-direction="s" data-type="description" data-view-component="true" class="sr-only position-absolute">Copy the full SHA</tool-tip>
+</span><tool-tip id="tooltip-8f623787-6f39-426b-9c32-996cad3d8308" for="copy-commit-8aecfac73113f9bf55b769000a07c603366087e7" popover="manual" data-direction="s" data-type="description" data-view-component="true" class="sr-only position-absolute">Copy the full SHA</tool-tip>
 
     </div>
     <div>
       <a id="commit-details-8aecfac73113f9bf55b769000a07c603366087e7" href="/quarkiverse/quarkus-cxf/commit/8aecfac73113f9bf55b769000a07c603366087e7" data-view-component="true" class="Button--secondary Button--small Button text-mono f6">  <span class="Button-content">
     <span class="Button-label">8aecfac</span>
   </span>
-</a><tool-tip id="tooltip-be9ffc0e-92d5-45f5-acb9-39aa87debf8b" for="commit-details-8aecfac73113f9bf55b769000a07c603366087e7" popover="manual" data-direction="s" data-type="description" data-view-component="true" class="sr-only position-absolute">View commit details</tool-tip>
+</a><tool-tip id="tooltip-1db89c89-99f2-467e-8c0f-7adc91571c4c" for="commit-details-8aecfac73113f9bf55b769000a07c603366087e7" popover="manual" data-direction="s" data-type="description" data-view-component="true" class="sr-only position-absolute">View commit details</tool-tip>
 
     </div>
 </div>
     <div data-view-component="true" class="ButtonGroup d-none d-sm-flex">
     <div>
-      <a id="history-link-8aecfac73113f9bf55b769000a07c603366087e7" href="/quarkiverse/quarkus-cxf/tree/8aecfac73113f9bf55b769000a07c603366087e7" aria-labelledby="tooltip-fd72c3e6-d4eb-4bc2-bcca-c3a4d10a342a" data-view-component="true" class="Button Button--iconOnly Button--secondary Button--small">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-code Button-visual">
+      <a id="history-link-8aecfac73113f9bf55b769000a07c603366087e7" href="/quarkiverse/quarkus-cxf/tree/8aecfac73113f9bf55b769000a07c603366087e7" aria-labelledby="tooltip-6e9fcde3-5ab9-4989-8a11-829c57457a89" data-view-component="true" class="Button Button--iconOnly Button--secondary Button--small">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-code Button-visual">
     <path d="m11.28 3.22 4.25 4.25a.75.75 0 0 1 0 1.06l-4.25 4.25a.749.749 0 0 1-1.275-.326.749.749 0 0 1 .215-.734L13.94 8l-3.72-3.72a.749.749 0 0 1 .326-1.275.749.749 0 0 1 .734.215Zm-6.56 0a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042L2.06 8l3.72 3.72a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215L.47 8.53a.75.75 0 0 1 0-1.06Z"></path>
 </svg>
-</a><tool-tip id="tooltip-fd72c3e6-d4eb-4bc2-bcca-c3a4d10a342a" for="history-link-8aecfac73113f9bf55b769000a07c603366087e7" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Browse the repository at this point in the history</tool-tip>
+</a><tool-tip id="tooltip-6e9fcde3-5ab9-4989-8a11-829c57457a89" for="history-link-8aecfac73113f9bf55b769000a07c603366087e7" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Browse the repository at this point in the history</tool-tip>
 
     </div>
 </div>  </div>
@@ -1044,7 +1031,7 @@
   <div data-view-component="true" class="TimelineItem-body">      <h3 class="f5 text-normal color-fg-muted" >Commits on Apr 27, 2026</h3>
         <ol class="tmp-mt-3 list-style-none Box Box--condensed tmp-ml-n6 tmp-ml-sm-0 position-relative" >
             <li class="Box-row Box-row--focus-gray mt-0 d-flex js-commits-list-item js-navigation-item"
-    data-channel="eyJjIjoicmVwbzozMDgwODM1Mjk6Y29tbWl0OmFlNWYzY2E0NmQxYTEzY2IwY2IyZDk0OGQ0ZTdmZTBhNmVhMzZhYzYiLCJ0IjoxNzk4MTk0NDIzfQ==--67916142d1265d82127ade82d68ba148eb592f631cbb0d9e5fc19691806a1130"
+    data-channel="eyJjIjoicmVwbzozMDgwODM1Mjk6Y29tbWl0OmFlNWYzY2E0NmQxYTEzY2IwY2IyZDk0OGQ0ZTdmZTBhNmVhMzZhYzYiLCJ0IjoxNzk4MzY2NDkyfQ==--b33b464a2613d9b17e20de78493fed098a5eca108d3d08d850897171cddf7489"
     data-url="/quarkiverse/quarkus-cxf/commits/ae5f3ca46d1a13cb0cb2d948d4e7fe0a6ea36ac6/commits_list_item"
     
     
@@ -1120,22 +1107,22 @@ Co-Authored-By: Claude Opus 4.6 (1M context) &lt;noreply@anthropic.com&gt;</pre>
 
     <action-menu data-select-variant="none" data-view-component="true" class="d-flex d-sm-none">
   <focus-group direction="vertical" mnemonics retain>
-    <button id="action-menu-0dea6ae6-19cc-4f25-b861-a13c45cb6368-button" popovertarget="action-menu-0dea6ae6-19cc-4f25-b861-a13c45cb6368-overlay" aria-controls="action-menu-0dea6ae6-19cc-4f25-b861-a13c45cb6368-list" aria-haspopup="true" aria-labelledby="tooltip-b43f9159-a9f6-4fba-8f54-1a042f86b6d8" type="button" data-view-component="true" class="Button Button--iconOnly Button--invisible Button--small">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-kebab-horizontal Button-visual">
+    <button id="action-menu-f85bc95f-5b85-4e16-9d31-38e9cf9dca61-button" popovertarget="action-menu-f85bc95f-5b85-4e16-9d31-38e9cf9dca61-overlay" aria-controls="action-menu-f85bc95f-5b85-4e16-9d31-38e9cf9dca61-list" aria-haspopup="true" aria-labelledby="tooltip-53c6677d-df3f-4453-9fd2-56836083908c" type="button" data-view-component="true" class="Button Button--iconOnly Button--invisible Button--small">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-kebab-horizontal Button-visual">
     <path d="M8 9a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3ZM1.5 9a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Zm13 0a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z"></path>
 </svg>
-</button><tool-tip id="tooltip-b43f9159-a9f6-4fba-8f54-1a042f86b6d8" for="action-menu-0dea6ae6-19cc-4f25-b861-a13c45cb6368-button" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Configuration menu</tool-tip>
+</button><tool-tip id="tooltip-53c6677d-df3f-4453-9fd2-56836083908c" for="action-menu-f85bc95f-5b85-4e16-9d31-38e9cf9dca61-button" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Configuration menu</tool-tip>
 
 
-<anchored-position data-target="action-menu.overlay" id="action-menu-0dea6ae6-19cc-4f25-b861-a13c45cb6368-overlay" anchor="action-menu-0dea6ae6-19cc-4f25-b861-a13c45cb6368-button" align="start" side="outside-bottom" anchor-offset="normal" popover="auto" data-view-component="true">
+<anchored-position data-target="action-menu.overlay" id="action-menu-f85bc95f-5b85-4e16-9d31-38e9cf9dca61-overlay" anchor="action-menu-f85bc95f-5b85-4e16-9d31-38e9cf9dca61-button" align="start" side="outside-bottom" anchor-offset="normal" popover="auto" data-view-component="true">
   <div data-view-component="true" class="Overlay Overlay--size-auto">
     
       <div data-view-component="true" class="Overlay-body Overlay-body--paddingNone">          <action-list>
   <div data-view-component="true">
-    <ul aria-labelledby="action-menu-0dea6ae6-19cc-4f25-b861-a13c45cb6368-button" id="action-menu-0dea6ae6-19cc-4f25-b861-a13c45cb6368-list" role="menu" data-view-component="true" class="ActionListWrap--inset ActionListWrap">
+    <ul aria-labelledby="action-menu-f85bc95f-5b85-4e16-9d31-38e9cf9dca61-button" id="action-menu-f85bc95f-5b85-4e16-9d31-38e9cf9dca61-list" role="menu" data-view-component="true" class="ActionListWrap--inset ActionListWrap">
                 <li data-targets="action-list.items" role="none" data-view-component="true" class="ActionListItem">
     
     
-    <a tabindex="-1" id="item-560457d4-bc2b-4302-84b3-5674cfa6884e" href="/quarkiverse/quarkus-cxf/commit/ae5f3ca46d1a13cb0cb2d948d4e7fe0a6ea36ac6" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
+    <a tabindex="-1" id="item-c6faf88a-4d25-4db3-8e78-68f918607942" href="/quarkiverse/quarkus-cxf/commit/ae5f3ca46d1a13cb0cb2d948d4e7fe0a6ea36ac6" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
         <span class="ActionListItem-visual ActionListItem-visual--leading">
           <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-git-commit">
     <path d="M11.93 8.5a4.002 4.002 0 0 1-7.86 0H.75a.75.75 0 0 1 0-1.5h3.32a4.002 4.002 0 0 1 7.86 0h3.32a.75.75 0 0 1 0 1.5Zm-1.43-.75a2.5 2.5 0 1 0-5 0 2.5 2.5 0 0 0 5 0Z"></path>
@@ -1151,7 +1138,7 @@ Co-Authored-By: Claude Opus 4.6 (1M context) &lt;noreply@anthropic.com&gt;</pre>
                 <li data-targets="action-list.items" role="none" data-view-component="true" class="ActionListItem">
     
     
-    <clipboard-copy value="ae5f3ca46d1a13cb0cb2d948d4e7fe0a6ea36ac6" tabindex="-1" id="item-c45fe214-bbe6-4e54-accf-f753bf31e625" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
+    <clipboard-copy value="ae5f3ca46d1a13cb0cb2d948d4e7fe0a6ea36ac6" tabindex="-1" id="item-ba1da68b-1f67-43ea-be19-0eaaae87d745" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
         <span class="ActionListItem-visual ActionListItem-visual--leading">
           <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-copy">
     <path d="M0 6.75C0 5.784.784 5 1.75 5h1.5a.75.75 0 0 1 0 1.5h-1.5a.25.25 0 0 0-.25.25v7.5c0 .138.112.25.25.25h7.5a.25.25 0 0 0 .25-.25v-1.5a.75.75 0 0 1 1.5 0v1.5A1.75 1.75 0 0 1 9.25 16h-7.5A1.75 1.75 0 0 1 0 14.25Z"></path><path d="M5 1.75C5 .784 5.784 0 6.75 0h7.5C15.216 0 16 .784 16 1.75v7.5A1.75 1.75 0 0 1 14.25 11h-7.5A1.75 1.75 0 0 1 5 9.25Zm1.75-.25a.25.25 0 0 0-.25.25v7.5c0 .138.112.25.25.25h7.5a.25.25 0 0 0 .25-.25v-7.5a.25.25 0 0 0-.25-.25Z"></path>
@@ -1167,7 +1154,7 @@ Co-Authored-By: Claude Opus 4.6 (1M context) &lt;noreply@anthropic.com&gt;</pre>
                 <li data-targets="action-list.items" role="none" data-view-component="true" class="ActionListItem">
     
     
-    <a tabindex="-1" id="item-b5f76a44-9430-48b2-8e52-190de177898e" href="/quarkiverse/quarkus-cxf/tree/ae5f3ca46d1a13cb0cb2d948d4e7fe0a6ea36ac6" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
+    <a tabindex="-1" id="item-ba7a4fd9-3f5a-4722-a6c8-d55dc2893ec9" href="/quarkiverse/quarkus-cxf/tree/ae5f3ca46d1a13cb0cb2d948d4e7fe0a6ea36ac6" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
         <span class="ActionListItem-visual ActionListItem-visual--leading">
           <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-code">
     <path d="m11.28 3.22 4.25 4.25a.75.75 0 0 1 0 1.06l-4.25 4.25a.749.749 0 0 1-1.275-.326.749.749 0 0 1 .215-.734L13.94 8l-3.72-3.72a.749.749 0 0 1 .326-1.275.749.749 0 0 1 .734.215Zm-6.56 0a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042L2.06 8l3.72 3.72a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215L.47 8.53a.75.75 0 0 1 0-1.06Z"></path>
@@ -1199,23 +1186,23 @@ Co-Authored-By: Claude Opus 4.6 (1M context) &lt;noreply@anthropic.com&gt;</pre>
     <path d="M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z"></path>
 </svg>
 </clipboard-copy>  <div aria-live="polite" aria-atomic="true" class="sr-only" data-clipboard-copy-feedback></div>
-</span><tool-tip id="tooltip-34ba9c1d-ea3b-46ed-9ed4-452ec06c9736" for="copy-commit-ae5f3ca46d1a13cb0cb2d948d4e7fe0a6ea36ac6" popover="manual" data-direction="s" data-type="description" data-view-component="true" class="sr-only position-absolute">Copy the full SHA</tool-tip>
+</span><tool-tip id="tooltip-65a91010-d18c-4328-8905-63fe0b160fa6" for="copy-commit-ae5f3ca46d1a13cb0cb2d948d4e7fe0a6ea36ac6" popover="manual" data-direction="s" data-type="description" data-view-component="true" class="sr-only position-absolute">Copy the full SHA</tool-tip>
 
     </div>
     <div>
       <a id="commit-details-ae5f3ca46d1a13cb0cb2d948d4e7fe0a6ea36ac6" href="/quarkiverse/quarkus-cxf/commit/ae5f3ca46d1a13cb0cb2d948d4e7fe0a6ea36ac6" data-view-component="true" class="Button--secondary Button--small Button text-mono f6">  <span class="Button-content">
     <span class="Button-label">ae5f3ca</span>
   </span>
-</a><tool-tip id="tooltip-37901fbc-d3a3-412c-ab6c-f66ada2cce2b" for="commit-details-ae5f3ca46d1a13cb0cb2d948d4e7fe0a6ea36ac6" popover="manual" data-direction="s" data-type="description" data-view-component="true" class="sr-only position-absolute">View commit details</tool-tip>
+</a><tool-tip id="tooltip-c8ee5b3b-75ba-41b9-a663-d679adb9ee1b" for="commit-details-ae5f3ca46d1a13cb0cb2d948d4e7fe0a6ea36ac6" popover="manual" data-direction="s" data-type="description" data-view-component="true" class="sr-only position-absolute">View commit details</tool-tip>
 
     </div>
 </div>
     <div data-view-component="true" class="ButtonGroup d-none d-sm-flex">
     <div>
-      <a id="history-link-ae5f3ca46d1a13cb0cb2d948d4e7fe0a6ea36ac6" href="/quarkiverse/quarkus-cxf/tree/ae5f3ca46d1a13cb0cb2d948d4e7fe0a6ea36ac6" aria-labelledby="tooltip-9f84d584-aa4d-4106-9492-8b2168c79379" data-view-component="true" class="Button Button--iconOnly Button--secondary Button--small">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-code Button-visual">
+      <a id="history-link-ae5f3ca46d1a13cb0cb2d948d4e7fe0a6ea36ac6" href="/quarkiverse/quarkus-cxf/tree/ae5f3ca46d1a13cb0cb2d948d4e7fe0a6ea36ac6" aria-labelledby="tooltip-c1e9da9a-13b8-4bfb-a6ce-8ecc0433c9f6" data-view-component="true" class="Button Button--iconOnly Button--secondary Button--small">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-code Button-visual">
     <path d="m11.28 3.22 4.25 4.25a.75.75 0 0 1 0 1.06l-4.25 4.25a.749.749 0 0 1-1.275-.326.749.749 0 0 1 .215-.734L13.94 8l-3.72-3.72a.749.749 0 0 1 .326-1.275.749.749 0 0 1 .734.215Zm-6.56 0a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042L2.06 8l3.72 3.72a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215L.47 8.53a.75.75 0 0 1 0-1.06Z"></path>
 </svg>
-</a><tool-tip id="tooltip-9f84d584-aa4d-4106-9492-8b2168c79379" for="history-link-ae5f3ca46d1a13cb0cb2d948d4e7fe0a6ea36ac6" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Browse the repository at this point in the history</tool-tip>
+</a><tool-tip id="tooltip-c1e9da9a-13b8-4bfb-a6ce-8ecc0433c9f6" for="history-link-ae5f3ca46d1a13cb0cb2d948d4e7fe0a6ea36ac6" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Browse the repository at this point in the history</tool-tip>
 
     </div>
 </div>  </div>
@@ -1231,7 +1218,7 @@ Co-Authored-By: Claude Opus 4.6 (1M context) &lt;noreply@anthropic.com&gt;</pre>
   <div data-view-component="true" class="TimelineItem-body">      <h3 class="f5 text-normal color-fg-muted" >Commits on May 4, 2026</h3>
         <ol class="tmp-mt-3 list-style-none Box Box--condensed tmp-ml-n6 tmp-ml-sm-0 position-relative" >
             <li class="Box-row Box-row--focus-gray mt-0 d-flex js-commits-list-item js-navigation-item"
-    data-channel="eyJjIjoicmVwbzozMDgwODM1Mjk6Y29tbWl0OjVkNWI3ZDBhNmFlOGE5NjAyMmE3YWRmZTEwMThlMmEyODU1MDNlYjAiLCJ0IjoxNzk4MTk0NDIzfQ==--1a11840e7ddcd207884226c452e19dcacdc4abd56b4e859ed514796410256c0e"
+    data-channel="eyJjIjoicmVwbzozMDgwODM1Mjk6Y29tbWl0OjVkNWI3ZDBhNmFlOGE5NjAyMmE3YWRmZTEwMThlMmEyODU1MDNlYjAiLCJ0IjoxNzk4MzY2NDkyfQ==--8a51b2e23e60aba9f8636fae2f7e9f14de49648768467c97e7f89f3d2e060b08"
     data-url="/quarkiverse/quarkus-cxf/commits/5d5b7d0a6ae8a96022a7adfe1018e2a285503eb0/commits_list_item"
     
     
@@ -1282,22 +1269,22 @@ Co-Authored-By: Claude Opus 4.6 (1M context) &lt;noreply@anthropic.com&gt;</pre>
 
     <action-menu data-select-variant="none" data-view-component="true" class="d-flex d-sm-none">
   <focus-group direction="vertical" mnemonics retain>
-    <button id="action-menu-c8633ae7-2899-4537-826f-99f1e578b891-button" popovertarget="action-menu-c8633ae7-2899-4537-826f-99f1e578b891-overlay" aria-controls="action-menu-c8633ae7-2899-4537-826f-99f1e578b891-list" aria-haspopup="true" aria-labelledby="tooltip-2f2b06a9-574e-4f24-a0a7-d7450fde6b3b" type="button" data-view-component="true" class="Button Button--iconOnly Button--invisible Button--small">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-kebab-horizontal Button-visual">
+    <button id="action-menu-21536868-c9dd-4a01-b3a6-c9b21b54d658-button" popovertarget="action-menu-21536868-c9dd-4a01-b3a6-c9b21b54d658-overlay" aria-controls="action-menu-21536868-c9dd-4a01-b3a6-c9b21b54d658-list" aria-haspopup="true" aria-labelledby="tooltip-5d398ec1-66cd-470e-9aa4-92b1eb113f69" type="button" data-view-component="true" class="Button Button--iconOnly Button--invisible Button--small">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-kebab-horizontal Button-visual">
     <path d="M8 9a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3ZM1.5 9a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Zm13 0a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z"></path>
 </svg>
-</button><tool-tip id="tooltip-2f2b06a9-574e-4f24-a0a7-d7450fde6b3b" for="action-menu-c8633ae7-2899-4537-826f-99f1e578b891-button" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Configuration menu</tool-tip>
+</button><tool-tip id="tooltip-5d398ec1-66cd-470e-9aa4-92b1eb113f69" for="action-menu-21536868-c9dd-4a01-b3a6-c9b21b54d658-button" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Configuration menu</tool-tip>
 
 
-<anchored-position data-target="action-menu.overlay" id="action-menu-c8633ae7-2899-4537-826f-99f1e578b891-overlay" anchor="action-menu-c8633ae7-2899-4537-826f-99f1e578b891-button" align="start" side="outside-bottom" anchor-offset="normal" popover="auto" data-view-component="true">
+<anchored-position data-target="action-menu.overlay" id="action-menu-21536868-c9dd-4a01-b3a6-c9b21b54d658-overlay" anchor="action-menu-21536868-c9dd-4a01-b3a6-c9b21b54d658-button" align="start" side="outside-bottom" anchor-offset="normal" popover="auto" data-view-component="true">
   <div data-view-component="true" class="Overlay Overlay--size-auto">
     
       <div data-view-component="true" class="Overlay-body Overlay-body--paddingNone">          <action-list>
   <div data-view-component="true">
-    <ul aria-labelledby="action-menu-c8633ae7-2899-4537-826f-99f1e578b891-button" id="action-menu-c8633ae7-2899-4537-826f-99f1e578b891-list" role="menu" data-view-component="true" class="ActionListWrap--inset ActionListWrap">
+    <ul aria-labelledby="action-menu-21536868-c9dd-4a01-b3a6-c9b21b54d658-button" id="action-menu-21536868-c9dd-4a01-b3a6-c9b21b54d658-list" role="menu" data-view-component="true" class="ActionListWrap--inset ActionListWrap">
                 <li data-targets="action-list.items" role="none" data-view-component="true" class="ActionListItem">
     
     
-    <a tabindex="-1" id="item-1b146e8f-4a1d-4ad0-bd25-3d5b803eb680" href="/quarkiverse/quarkus-cxf/commit/5d5b7d0a6ae8a96022a7adfe1018e2a285503eb0" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
+    <a tabindex="-1" id="item-b74afd84-164c-44eb-93a7-55715601a97c" href="/quarkiverse/quarkus-cxf/commit/5d5b7d0a6ae8a96022a7adfe1018e2a285503eb0" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
         <span class="ActionListItem-visual ActionListItem-visual--leading">
           <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-git-commit">
     <path d="M11.93 8.5a4.002 4.002 0 0 1-7.86 0H.75a.75.75 0 0 1 0-1.5h3.32a4.002 4.002 0 0 1 7.86 0h3.32a.75.75 0 0 1 0 1.5Zm-1.43-.75a2.5 2.5 0 1 0-5 0 2.5 2.5 0 0 0 5 0Z"></path>
@@ -1313,7 +1300,7 @@ Co-Authored-By: Claude Opus 4.6 (1M context) &lt;noreply@anthropic.com&gt;</pre>
                 <li data-targets="action-list.items" role="none" data-view-component="true" class="ActionListItem">
     
     
-    <clipboard-copy value="5d5b7d0a6ae8a96022a7adfe1018e2a285503eb0" tabindex="-1" id="item-6669f7e8-223b-4ce2-9db0-a50f4ed66f2e" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
+    <clipboard-copy value="5d5b7d0a6ae8a96022a7adfe1018e2a285503eb0" tabindex="-1" id="item-daf572f6-c0a5-453a-8fbd-744489e43fa9" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
         <span class="ActionListItem-visual ActionListItem-visual--leading">
           <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-copy">
     <path d="M0 6.75C0 5.784.784 5 1.75 5h1.5a.75.75 0 0 1 0 1.5h-1.5a.25.25 0 0 0-.25.25v7.5c0 .138.112.25.25.25h7.5a.25.25 0 0 0 .25-.25v-1.5a.75.75 0 0 1 1.5 0v1.5A1.75 1.75 0 0 1 9.25 16h-7.5A1.75 1.75 0 0 1 0 14.25Z"></path><path d="M5 1.75C5 .784 5.784 0 6.75 0h7.5C15.216 0 16 .784 16 1.75v7.5A1.75 1.75 0 0 1 14.25 11h-7.5A1.75 1.75 0 0 1 5 9.25Zm1.75-.25a.25.25 0 0 0-.25.25v7.5c0 .138.112.25.25.25h7.5a.25.25 0 0 0 .25-.25v-7.5a.25.25 0 0 0-.25-.25Z"></path>
@@ -1329,7 +1316,7 @@ Co-Authored-By: Claude Opus 4.6 (1M context) &lt;noreply@anthropic.com&gt;</pre>
                 <li data-targets="action-list.items" role="none" data-view-component="true" class="ActionListItem">
     
     
-    <a tabindex="-1" id="item-c909bfee-2594-4639-92c0-ed42b3261bfa" href="/quarkiverse/quarkus-cxf/tree/5d5b7d0a6ae8a96022a7adfe1018e2a285503eb0" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
+    <a tabindex="-1" id="item-ed597a3c-273f-44ab-89f4-1373cbea8fb2" href="/quarkiverse/quarkus-cxf/tree/5d5b7d0a6ae8a96022a7adfe1018e2a285503eb0" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
         <span class="ActionListItem-visual ActionListItem-visual--leading">
           <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-code">
     <path d="m11.28 3.22 4.25 4.25a.75.75 0 0 1 0 1.06l-4.25 4.25a.749.749 0 0 1-1.275-.326.749.749 0 0 1 .215-.734L13.94 8l-3.72-3.72a.749.749 0 0 1 .326-1.275.749.749 0 0 1 .734.215Zm-6.56 0a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042L2.06 8l3.72 3.72a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215L.47 8.53a.75.75 0 0 1 0-1.06Z"></path>
@@ -1361,30 +1348,30 @@ Co-Authored-By: Claude Opus 4.6 (1M context) &lt;noreply@anthropic.com&gt;</pre>
     <path d="M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z"></path>
 </svg>
 </clipboard-copy>  <div aria-live="polite" aria-atomic="true" class="sr-only" data-clipboard-copy-feedback></div>
-</span><tool-tip id="tooltip-a1d5275a-6403-4716-9b5a-4c22690ad483" for="copy-commit-5d5b7d0a6ae8a96022a7adfe1018e2a285503eb0" popover="manual" data-direction="s" data-type="description" data-view-component="true" class="sr-only position-absolute">Copy the full SHA</tool-tip>
+</span><tool-tip id="tooltip-08f3f3fc-b7a0-423f-b08f-8eaffccf7404" for="copy-commit-5d5b7d0a6ae8a96022a7adfe1018e2a285503eb0" popover="manual" data-direction="s" data-type="description" data-view-component="true" class="sr-only position-absolute">Copy the full SHA</tool-tip>
 
     </div>
     <div>
       <a id="commit-details-5d5b7d0a6ae8a96022a7adfe1018e2a285503eb0" href="/quarkiverse/quarkus-cxf/commit/5d5b7d0a6ae8a96022a7adfe1018e2a285503eb0" data-view-component="true" class="Button--secondary Button--small Button text-mono f6">  <span class="Button-content">
     <span class="Button-label">5d5b7d0</span>
   </span>
-</a><tool-tip id="tooltip-e53afb17-6283-4778-ba22-a1b563408b12" for="commit-details-5d5b7d0a6ae8a96022a7adfe1018e2a285503eb0" popover="manual" data-direction="s" data-type="description" data-view-component="true" class="sr-only position-absolute">View commit details</tool-tip>
+</a><tool-tip id="tooltip-c1c320cf-ee3d-4936-9252-a684435ad88e" for="commit-details-5d5b7d0a6ae8a96022a7adfe1018e2a285503eb0" popover="manual" data-direction="s" data-type="description" data-view-component="true" class="sr-only position-absolute">View commit details</tool-tip>
 
     </div>
 </div>
     <div data-view-component="true" class="ButtonGroup d-none d-sm-flex">
     <div>
-      <a id="history-link-5d5b7d0a6ae8a96022a7adfe1018e2a285503eb0" href="/quarkiverse/quarkus-cxf/tree/5d5b7d0a6ae8a96022a7adfe1018e2a285503eb0" aria-labelledby="tooltip-aea3f596-6886-4418-b308-7d334529f79f" data-view-component="true" class="Button Button--iconOnly Button--secondary Button--small">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-code Button-visual">
+      <a id="history-link-5d5b7d0a6ae8a96022a7adfe1018e2a285503eb0" href="/quarkiverse/quarkus-cxf/tree/5d5b7d0a6ae8a96022a7adfe1018e2a285503eb0" aria-labelledby="tooltip-d633c545-7cb8-4020-afe2-7884f1746d7a" data-view-component="true" class="Button Button--iconOnly Button--secondary Button--small">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-code Button-visual">
     <path d="m11.28 3.22 4.25 4.25a.75.75 0 0 1 0 1.06l-4.25 4.25a.749.749 0 0 1-1.275-.326.749.749 0 0 1 .215-.734L13.94 8l-3.72-3.72a.749.749 0 0 1 .326-1.275.749.749 0 0 1 .734.215Zm-6.56 0a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042L2.06 8l3.72 3.72a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215L.47 8.53a.75.75 0 0 1 0-1.06Z"></path>
 </svg>
-</a><tool-tip id="tooltip-aea3f596-6886-4418-b308-7d334529f79f" for="history-link-5d5b7d0a6ae8a96022a7adfe1018e2a285503eb0" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Browse the repository at this point in the history</tool-tip>
+</a><tool-tip id="tooltip-d633c545-7cb8-4020-afe2-7884f1746d7a" for="history-link-5d5b7d0a6ae8a96022a7adfe1018e2a285503eb0" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Browse the repository at this point in the history</tool-tip>
 
     </div>
 </div>  </div>
 </li>
 
             <li class="Box-row Box-row--focus-gray mt-0 d-flex js-commits-list-item js-navigation-item"
-    data-channel="eyJjIjoicmVwbzozMDgwODM1Mjk6Y29tbWl0OjIyYTRhMmNkZWU5MGVkZjc3OWUzYTJhNjU2ODMwNDAzNGFiMGY0OWQiLCJ0IjoxNzk4MTk0NDIzfQ==--3deee1d7e9142e0a6a91e0f35f1dc4f6a9ece82ca25024695a3e93ca980264f9"
+    data-channel="eyJjIjoicmVwbzozMDgwODM1Mjk6Y29tbWl0OjIyYTRhMmNkZWU5MGVkZjc3OWUzYTJhNjU2ODMwNDAzNGFiMGY0OWQiLCJ0IjoxNzk4MzY2NDkyfQ==--323aae676e70dbd0392d2a1f220c3647d4dd2ac1858a5181083d488c576251ec"
     data-url="/quarkiverse/quarkus-cxf/commits/22a4a2cdee90edf779e3a2a6568304034ab0f49d/commits_list_item"
     
     
@@ -1435,22 +1422,22 @@ Co-Authored-By: Claude Opus 4.6 (1M context) &lt;noreply@anthropic.com&gt;</pre>
 
     <action-menu data-select-variant="none" data-view-component="true" class="d-flex d-sm-none">
   <focus-group direction="vertical" mnemonics retain>
-    <button id="action-menu-9043b780-60a4-4905-a2af-635cfdb889c3-button" popovertarget="action-menu-9043b780-60a4-4905-a2af-635cfdb889c3-overlay" aria-controls="action-menu-9043b780-60a4-4905-a2af-635cfdb889c3-list" aria-haspopup="true" aria-labelledby="tooltip-f4fb9c8d-df7f-4670-a139-6331b45013b3" type="button" data-view-component="true" class="Button Button--iconOnly Button--invisible Button--small">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-kebab-horizontal Button-visual">
+    <button id="action-menu-0f5736f8-4ab0-4a50-ba28-983a94eac2f6-button" popovertarget="action-menu-0f5736f8-4ab0-4a50-ba28-983a94eac2f6-overlay" aria-controls="action-menu-0f5736f8-4ab0-4a50-ba28-983a94eac2f6-list" aria-haspopup="true" aria-labelledby="tooltip-ea72c6d4-a722-42d4-996b-3976d44c5fe3" type="button" data-view-component="true" class="Button Button--iconOnly Button--invisible Button--small">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-kebab-horizontal Button-visual">
     <path d="M8 9a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3ZM1.5 9a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Zm13 0a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z"></path>
 </svg>
-</button><tool-tip id="tooltip-f4fb9c8d-df7f-4670-a139-6331b45013b3" for="action-menu-9043b780-60a4-4905-a2af-635cfdb889c3-button" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Configuration menu</tool-tip>
+</button><tool-tip id="tooltip-ea72c6d4-a722-42d4-996b-3976d44c5fe3" for="action-menu-0f5736f8-4ab0-4a50-ba28-983a94eac2f6-button" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Configuration menu</tool-tip>
 
 
-<anchored-position data-target="action-menu.overlay" id="action-menu-9043b780-60a4-4905-a2af-635cfdb889c3-overlay" anchor="action-menu-9043b780-60a4-4905-a2af-635cfdb889c3-button" align="start" side="outside-bottom" anchor-offset="normal" popover="auto" data-view-component="true">
+<anchored-position data-target="action-menu.overlay" id="action-menu-0f5736f8-4ab0-4a50-ba28-983a94eac2f6-overlay" anchor="action-menu-0f5736f8-4ab0-4a50-ba28-983a94eac2f6-button" align="start" side="outside-bottom" anchor-offset="normal" popover="auto" data-view-component="true">
   <div data-view-component="true" class="Overlay Overlay--size-auto">
     
       <div data-view-component="true" class="Overlay-body Overlay-body--paddingNone">          <action-list>
   <div data-view-component="true">
-    <ul aria-labelledby="action-menu-9043b780-60a4-4905-a2af-635cfdb889c3-button" id="action-menu-9043b780-60a4-4905-a2af-635cfdb889c3-list" role="menu" data-view-component="true" class="ActionListWrap--inset ActionListWrap">
+    <ul aria-labelledby="action-menu-0f5736f8-4ab0-4a50-ba28-983a94eac2f6-button" id="action-menu-0f5736f8-4ab0-4a50-ba28-983a94eac2f6-list" role="menu" data-view-component="true" class="ActionListWrap--inset ActionListWrap">
                 <li data-targets="action-list.items" role="none" data-view-component="true" class="ActionListItem">
     
     
-    <a tabindex="-1" id="item-28b21e94-3110-4c39-bfdf-1cacf3e37cc8" href="/quarkiverse/quarkus-cxf/commit/22a4a2cdee90edf779e3a2a6568304034ab0f49d" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
+    <a tabindex="-1" id="item-dd750c09-c6a1-49ae-89c7-3a65fbca145f" href="/quarkiverse/quarkus-cxf/commit/22a4a2cdee90edf779e3a2a6568304034ab0f49d" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
         <span class="ActionListItem-visual ActionListItem-visual--leading">
           <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-git-commit">
     <path d="M11.93 8.5a4.002 4.002 0 0 1-7.86 0H.75a.75.75 0 0 1 0-1.5h3.32a4.002 4.002 0 0 1 7.86 0h3.32a.75.75 0 0 1 0 1.5Zm-1.43-.75a2.5 2.5 0 1 0-5 0 2.5 2.5 0 0 0 5 0Z"></path>
@@ -1466,7 +1453,7 @@ Co-Authored-By: Claude Opus 4.6 (1M context) &lt;noreply@anthropic.com&gt;</pre>
                 <li data-targets="action-list.items" role="none" data-view-component="true" class="ActionListItem">
     
     
-    <clipboard-copy value="22a4a2cdee90edf779e3a2a6568304034ab0f49d" tabindex="-1" id="item-8984db4f-2b29-4c3c-9ce7-19e94fe3692e" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
+    <clipboard-copy value="22a4a2cdee90edf779e3a2a6568304034ab0f49d" tabindex="-1" id="item-09802b3e-f067-45ad-957f-12a2bb6a305c" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
         <span class="ActionListItem-visual ActionListItem-visual--leading">
           <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-copy">
     <path d="M0 6.75C0 5.784.784 5 1.75 5h1.5a.75.75 0 0 1 0 1.5h-1.5a.25.25 0 0 0-.25.25v7.5c0 .138.112.25.25.25h7.5a.25.25 0 0 0 .25-.25v-1.5a.75.75 0 0 1 1.5 0v1.5A1.75 1.75 0 0 1 9.25 16h-7.5A1.75 1.75 0 0 1 0 14.25Z"></path><path d="M5 1.75C5 .784 5.784 0 6.75 0h7.5C15.216 0 16 .784 16 1.75v7.5A1.75 1.75 0 0 1 14.25 11h-7.5A1.75 1.75 0 0 1 5 9.25Zm1.75-.25a.25.25 0 0 0-.25.25v7.5c0 .138.112.25.25.25h7.5a.25.25 0 0 0 .25-.25v-7.5a.25.25 0 0 0-.25-.25Z"></path>
@@ -1482,7 +1469,7 @@ Co-Authored-By: Claude Opus 4.6 (1M context) &lt;noreply@anthropic.com&gt;</pre>
                 <li data-targets="action-list.items" role="none" data-view-component="true" class="ActionListItem">
     
     
-    <a tabindex="-1" id="item-566164c3-e99b-4726-9677-32572dddea2e" href="/quarkiverse/quarkus-cxf/tree/22a4a2cdee90edf779e3a2a6568304034ab0f49d" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
+    <a tabindex="-1" id="item-edc26526-ba3b-4f25-aee5-c4f134fea50d" href="/quarkiverse/quarkus-cxf/tree/22a4a2cdee90edf779e3a2a6568304034ab0f49d" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
         <span class="ActionListItem-visual ActionListItem-visual--leading">
           <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-code">
     <path d="m11.28 3.22 4.25 4.25a.75.75 0 0 1 0 1.06l-4.25 4.25a.749.749 0 0 1-1.275-.326.749.749 0 0 1 .215-.734L13.94 8l-3.72-3.72a.749.749 0 0 1 .326-1.275.749.749 0 0 1 .734.215Zm-6.56 0a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042L2.06 8l3.72 3.72a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215L.47 8.53a.75.75 0 0 1 0-1.06Z"></path>
@@ -1514,30 +1501,30 @@ Co-Authored-By: Claude Opus 4.6 (1M context) &lt;noreply@anthropic.com&gt;</pre>
     <path d="M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z"></path>
 </svg>
 </clipboard-copy>  <div aria-live="polite" aria-atomic="true" class="sr-only" data-clipboard-copy-feedback></div>
-</span><tool-tip id="tooltip-6ffeb501-8b55-4fbb-a1dc-379d897ad789" for="copy-commit-22a4a2cdee90edf779e3a2a6568304034ab0f49d" popover="manual" data-direction="s" data-type="description" data-view-component="true" class="sr-only position-absolute">Copy the full SHA</tool-tip>
+</span><tool-tip id="tooltip-7a2e38f6-6914-45b0-bcd6-e124486e6889" for="copy-commit-22a4a2cdee90edf779e3a2a6568304034ab0f49d" popover="manual" data-direction="s" data-type="description" data-view-component="true" class="sr-only position-absolute">Copy the full SHA</tool-tip>
 
     </div>
     <div>
       <a id="commit-details-22a4a2cdee90edf779e3a2a6568304034ab0f49d" href="/quarkiverse/quarkus-cxf/commit/22a4a2cdee90edf779e3a2a6568304034ab0f49d" data-view-component="true" class="Button--secondary Button--small Button text-mono f6">  <span class="Button-content">
     <span class="Button-label">22a4a2c</span>
   </span>
-</a><tool-tip id="tooltip-eb271bbb-82de-4ae9-8582-26502662f853" for="commit-details-22a4a2cdee90edf779e3a2a6568304034ab0f49d" popover="manual" data-direction="s" data-type="description" data-view-component="true" class="sr-only position-absolute">View commit details</tool-tip>
+</a><tool-tip id="tooltip-02d3cadb-9bc6-405e-954c-04c2c86fc211" for="commit-details-22a4a2cdee90edf779e3a2a6568304034ab0f49d" popover="manual" data-direction="s" data-type="description" data-view-component="true" class="sr-only position-absolute">View commit details</tool-tip>
 
     </div>
 </div>
     <div data-view-component="true" class="ButtonGroup d-none d-sm-flex">
     <div>
-      <a id="history-link-22a4a2cdee90edf779e3a2a6568304034ab0f49d" href="/quarkiverse/quarkus-cxf/tree/22a4a2cdee90edf779e3a2a6568304034ab0f49d" aria-labelledby="tooltip-017ef446-39cd-4a2a-af99-7d75ae655f7b" data-view-component="true" class="Button Button--iconOnly Button--secondary Button--small">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-code Button-visual">
+      <a id="history-link-22a4a2cdee90edf779e3a2a6568304034ab0f49d" href="/quarkiverse/quarkus-cxf/tree/22a4a2cdee90edf779e3a2a6568304034ab0f49d" aria-labelledby="tooltip-3194b5db-d325-4158-84a1-b53ca3e28fa6" data-view-component="true" class="Button Button--iconOnly Button--secondary Button--small">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-code Button-visual">
     <path d="m11.28 3.22 4.25 4.25a.75.75 0 0 1 0 1.06l-4.25 4.25a.749.749 0 0 1-1.275-.326.749.749 0 0 1 .215-.734L13.94 8l-3.72-3.72a.749.749 0 0 1 .326-1.275.749.749 0 0 1 .734.215Zm-6.56 0a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042L2.06 8l3.72 3.72a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215L.47 8.53a.75.75 0 0 1 0-1.06Z"></path>
 </svg>
-</a><tool-tip id="tooltip-017ef446-39cd-4a2a-af99-7d75ae655f7b" for="history-link-22a4a2cdee90edf779e3a2a6568304034ab0f49d" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Browse the repository at this point in the history</tool-tip>
+</a><tool-tip id="tooltip-3194b5db-d325-4158-84a1-b53ca3e28fa6" for="history-link-22a4a2cdee90edf779e3a2a6568304034ab0f49d" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Browse the repository at this point in the history</tool-tip>
 
     </div>
 </div>  </div>
 </li>
 
             <li class="Box-row Box-row--focus-gray mt-0 d-flex js-commits-list-item js-navigation-item"
-    data-channel="eyJjIjoicmVwbzozMDgwODM1Mjk6Y29tbWl0OmVkMTM3YzYxMGVmYmNhZTJhMjQ5MWI2ZjY1MjAxMjM4MWUxOTE4MGUiLCJ0IjoxNzk4MTk0NDIzfQ==--c80c1a6d640d252b9da6b86201e69d47fb760fc75bedef626784ebdb8758aa9f"
+    data-channel="eyJjIjoicmVwbzozMDgwODM1Mjk6Y29tbWl0OmVkMTM3YzYxMGVmYmNhZTJhMjQ5MWI2ZjY1MjAxMjM4MWUxOTE4MGUiLCJ0IjoxNzk4MzY2NDkyfQ==--01a50c75db8c7b8d8d80faa0c155ea62eec81c3c7a3a0a315702f386138c6c45"
     data-url="/quarkiverse/quarkus-cxf/commits/ed137c610efbcae2a2491b6f652012381e19180e/commits_list_item"
     
     
@@ -1601,22 +1588,22 @@ Co-Authored-By: Claude Opus 4.6 (1M context) &lt;noreply@anthropic.com&gt;</pre>
 
     <action-menu data-select-variant="none" data-view-component="true" class="d-flex d-sm-none">
   <focus-group direction="vertical" mnemonics retain>
-    <button id="action-menu-64bf2c0f-de23-4025-895f-47d2732a8b5d-button" popovertarget="action-menu-64bf2c0f-de23-4025-895f-47d2732a8b5d-overlay" aria-controls="action-menu-64bf2c0f-de23-4025-895f-47d2732a8b5d-list" aria-haspopup="true" aria-labelledby="tooltip-dbfd23f6-80d4-42fc-8e22-a213ba88ed6c" type="button" data-view-component="true" class="Button Button--iconOnly Button--invisible Button--small">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-kebab-horizontal Button-visual">
+    <button id="action-menu-d5414255-194f-4769-9253-c7474853c944-button" popovertarget="action-menu-d5414255-194f-4769-9253-c7474853c944-overlay" aria-controls="action-menu-d5414255-194f-4769-9253-c7474853c944-list" aria-haspopup="true" aria-labelledby="tooltip-1cf8a414-88fd-4f6d-a2b2-816cb59155fb" type="button" data-view-component="true" class="Button Button--iconOnly Button--invisible Button--small">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-kebab-horizontal Button-visual">
     <path d="M8 9a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3ZM1.5 9a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Zm13 0a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z"></path>
 </svg>
-</button><tool-tip id="tooltip-dbfd23f6-80d4-42fc-8e22-a213ba88ed6c" for="action-menu-64bf2c0f-de23-4025-895f-47d2732a8b5d-button" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Configuration menu</tool-tip>
+</button><tool-tip id="tooltip-1cf8a414-88fd-4f6d-a2b2-816cb59155fb" for="action-menu-d5414255-194f-4769-9253-c7474853c944-button" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Configuration menu</tool-tip>
 
 
-<anchored-position data-target="action-menu.overlay" id="action-menu-64bf2c0f-de23-4025-895f-47d2732a8b5d-overlay" anchor="action-menu-64bf2c0f-de23-4025-895f-47d2732a8b5d-button" align="start" side="outside-bottom" anchor-offset="normal" popover="auto" data-view-component="true">
+<anchored-position data-target="action-menu.overlay" id="action-menu-d5414255-194f-4769-9253-c7474853c944-overlay" anchor="action-menu-d5414255-194f-4769-9253-c7474853c944-button" align="start" side="outside-bottom" anchor-offset="normal" popover="auto" data-view-component="true">
   <div data-view-component="true" class="Overlay Overlay--size-auto">
     
       <div data-view-component="true" class="Overlay-body Overlay-body--paddingNone">          <action-list>
   <div data-view-component="true">
-    <ul aria-labelledby="action-menu-64bf2c0f-de23-4025-895f-47d2732a8b5d-button" id="action-menu-64bf2c0f-de23-4025-895f-47d2732a8b5d-list" role="menu" data-view-component="true" class="ActionListWrap--inset ActionListWrap">
+    <ul aria-labelledby="action-menu-d5414255-194f-4769-9253-c7474853c944-button" id="action-menu-d5414255-194f-4769-9253-c7474853c944-list" role="menu" data-view-component="true" class="ActionListWrap--inset ActionListWrap">
                 <li data-targets="action-list.items" role="none" data-view-component="true" class="ActionListItem">
     
     
-    <a tabindex="-1" id="item-757aecca-183d-496c-9237-1e54ee511ec2" href="/quarkiverse/quarkus-cxf/commit/ed137c610efbcae2a2491b6f652012381e19180e" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
+    <a tabindex="-1" id="item-6fb298d9-fd42-4622-a94c-f7ed765ac830" href="/quarkiverse/quarkus-cxf/commit/ed137c610efbcae2a2491b6f652012381e19180e" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
         <span class="ActionListItem-visual ActionListItem-visual--leading">
           <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-git-commit">
     <path d="M11.93 8.5a4.002 4.002 0 0 1-7.86 0H.75a.75.75 0 0 1 0-1.5h3.32a4.002 4.002 0 0 1 7.86 0h3.32a.75.75 0 0 1 0 1.5Zm-1.43-.75a2.5 2.5 0 1 0-5 0 2.5 2.5 0 0 0 5 0Z"></path>
@@ -1632,7 +1619,7 @@ Co-Authored-By: Claude Opus 4.6 (1M context) &lt;noreply@anthropic.com&gt;</pre>
                 <li data-targets="action-list.items" role="none" data-view-component="true" class="ActionListItem">
     
     
-    <clipboard-copy value="ed137c610efbcae2a2491b6f652012381e19180e" tabindex="-1" id="item-678d0016-e2f9-4b04-97ef-d49d48f99426" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
+    <clipboard-copy value="ed137c610efbcae2a2491b6f652012381e19180e" tabindex="-1" id="item-40f8dbcc-6235-4ce7-882d-f0191d47bef1" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
         <span class="ActionListItem-visual ActionListItem-visual--leading">
           <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-copy">
     <path d="M0 6.75C0 5.784.784 5 1.75 5h1.5a.75.75 0 0 1 0 1.5h-1.5a.25.25 0 0 0-.25.25v7.5c0 .138.112.25.25.25h7.5a.25.25 0 0 0 .25-.25v-1.5a.75.75 0 0 1 1.5 0v1.5A1.75 1.75 0 0 1 9.25 16h-7.5A1.75 1.75 0 0 1 0 14.25Z"></path><path d="M5 1.75C5 .784 5.784 0 6.75 0h7.5C15.216 0 16 .784 16 1.75v7.5A1.75 1.75 0 0 1 14.25 11h-7.5A1.75 1.75 0 0 1 5 9.25Zm1.75-.25a.25.25 0 0 0-.25.25v7.5c0 .138.112.25.25.25h7.5a.25.25 0 0 0 .25-.25v-7.5a.25.25 0 0 0-.25-.25Z"></path>
@@ -1648,7 +1635,7 @@ Co-Authored-By: Claude Opus 4.6 (1M context) &lt;noreply@anthropic.com&gt;</pre>
                 <li data-targets="action-list.items" role="none" data-view-component="true" class="ActionListItem">
     
     
-    <a tabindex="-1" id="item-69873daf-b533-4730-a387-577435f278f8" href="/quarkiverse/quarkus-cxf/tree/ed137c610efbcae2a2491b6f652012381e19180e" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
+    <a tabindex="-1" id="item-a43f5c39-179a-4e68-9535-3bc52c1c8c83" href="/quarkiverse/quarkus-cxf/tree/ed137c610efbcae2a2491b6f652012381e19180e" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
         <span class="ActionListItem-visual ActionListItem-visual--leading">
           <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-code">
     <path d="m11.28 3.22 4.25 4.25a.75.75 0 0 1 0 1.06l-4.25 4.25a.749.749 0 0 1-1.275-.326.749.749 0 0 1 .215-.734L13.94 8l-3.72-3.72a.749.749 0 0 1 .326-1.275.749.749 0 0 1 .734.215Zm-6.56 0a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042L2.06 8l3.72 3.72a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215L.47 8.53a.75.75 0 0 1 0-1.06Z"></path>
@@ -1680,23 +1667,23 @@ Co-Authored-By: Claude Opus 4.6 (1M context) &lt;noreply@anthropic.com&gt;</pre>
     <path d="M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z"></path>
 </svg>
 </clipboard-copy>  <div aria-live="polite" aria-atomic="true" class="sr-only" data-clipboard-copy-feedback></div>
-</span><tool-tip id="tooltip-2a963a7f-61f7-4f77-8288-a1ec114d592c" for="copy-commit-ed137c610efbcae2a2491b6f652012381e19180e" popover="manual" data-direction="s" data-type="description" data-view-component="true" class="sr-only position-absolute">Copy the full SHA</tool-tip>
+</span><tool-tip id="tooltip-e5fcfc20-c6e3-4f2f-b735-23c0a3aa7ed2" for="copy-commit-ed137c610efbcae2a2491b6f652012381e19180e" popover="manual" data-direction="s" data-type="description" data-view-component="true" class="sr-only position-absolute">Copy the full SHA</tool-tip>
 
     </div>
     <div>
       <a id="commit-details-ed137c610efbcae2a2491b6f652012381e19180e" href="/quarkiverse/quarkus-cxf/commit/ed137c610efbcae2a2491b6f652012381e19180e" data-view-component="true" class="Button--secondary Button--small Button text-mono f6">  <span class="Button-content">
     <span class="Button-label">ed137c6</span>
   </span>
-</a><tool-tip id="tooltip-074f3f9a-e188-478b-a28f-3919c467b16a" for="commit-details-ed137c610efbcae2a2491b6f652012381e19180e" popover="manual" data-direction="s" data-type="description" data-view-component="true" class="sr-only position-absolute">View commit details</tool-tip>
+</a><tool-tip id="tooltip-19bb667d-5d44-4216-97c8-4fa1bad76b32" for="commit-details-ed137c610efbcae2a2491b6f652012381e19180e" popover="manual" data-direction="s" data-type="description" data-view-component="true" class="sr-only position-absolute">View commit details</tool-tip>
 
     </div>
 </div>
     <div data-view-component="true" class="ButtonGroup d-none d-sm-flex">
     <div>
-      <a id="history-link-ed137c610efbcae2a2491b6f652012381e19180e" href="/quarkiverse/quarkus-cxf/tree/ed137c610efbcae2a2491b6f652012381e19180e" aria-labelledby="tooltip-2b2aac21-96c3-46a5-82fc-0d477be8c8c6" data-view-component="true" class="Button Button--iconOnly Button--secondary Button--small">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-code Button-visual">
+      <a id="history-link-ed137c610efbcae2a2491b6f652012381e19180e" href="/quarkiverse/quarkus-cxf/tree/ed137c610efbcae2a2491b6f652012381e19180e" aria-labelledby="tooltip-87ea0204-171b-4d1a-aa92-becaee35fd78" data-view-component="true" class="Button Button--iconOnly Button--secondary Button--small">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-code Button-visual">
     <path d="m11.28 3.22 4.25 4.25a.75.75 0 0 1 0 1.06l-4.25 4.25a.749.749 0 0 1-1.275-.326.749.749 0 0 1 .215-.734L13.94 8l-3.72-3.72a.749.749 0 0 1 .326-1.275.749.749 0 0 1 .734.215Zm-6.56 0a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042L2.06 8l3.72 3.72a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215L.47 8.53a.75.75 0 0 1 0-1.06Z"></path>
 </svg>
-</a><tool-tip id="tooltip-2b2aac21-96c3-46a5-82fc-0d477be8c8c6" for="history-link-ed137c610efbcae2a2491b6f652012381e19180e" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Browse the repository at this point in the history</tool-tip>
+</a><tool-tip id="tooltip-87ea0204-171b-4d1a-aa92-becaee35fd78" for="history-link-ed137c610efbcae2a2491b6f652012381e19180e" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Browse the repository at this point in the history</tool-tip>
 
     </div>
 </div>  </div>
@@ -1712,7 +1699,7 @@ Co-Authored-By: Claude Opus 4.6 (1M context) &lt;noreply@anthropic.com&gt;</pre>
   <div data-view-component="true" class="TimelineItem-body">      <h3 class="f5 text-normal color-fg-muted" >Commits on May 11, 2026</h3>
         <ol class="tmp-mt-3 list-style-none Box Box--condensed tmp-ml-n6 tmp-ml-sm-0 position-relative" >
             <li class="Box-row Box-row--focus-gray mt-0 d-flex js-commits-list-item js-navigation-item"
-    data-channel="eyJjIjoicmVwbzozMDgwODM1Mjk6Y29tbWl0OjczNWI5ZTU1MjNmMWZhM2FiNWYwNjMwYTI1ZTQ4ZjRlNjlmNTdkNGYiLCJ0IjoxNzk4MTk0NDIzfQ==--138f37677c34c3a6665f86bd7ec44ede5ad5ad5c9965fc7bda76ea5fcc3daaca"
+    data-channel="eyJjIjoicmVwbzozMDgwODM1Mjk6Y29tbWl0OjczNWI5ZTU1MjNmMWZhM2FiNWYwNjMwYTI1ZTQ4ZjRlNjlmNTdkNGYiLCJ0IjoxNzk4MzY2NDkyfQ==--c8798347ab5f1aca6e0d848454d031bdeeff63736010c2bc30d3c019849a3fe1"
     data-url="/quarkiverse/quarkus-cxf/commits/735b9e5523f1fa3ab5f0630a25e48f4e69f57d4f/commits_list_item"
     
     
@@ -1772,22 +1759,22 @@ Co-Authored-By: Claude Opus 4.6 (1M context) &lt;noreply@anthropic.com&gt;</pre>
 
     <action-menu data-select-variant="none" data-view-component="true" class="d-flex d-sm-none">
   <focus-group direction="vertical" mnemonics retain>
-    <button id="action-menu-45f9a584-a521-47d9-9f0e-6c8890aa5229-button" popovertarget="action-menu-45f9a584-a521-47d9-9f0e-6c8890aa5229-overlay" aria-controls="action-menu-45f9a584-a521-47d9-9f0e-6c8890aa5229-list" aria-haspopup="true" aria-labelledby="tooltip-b214ebcd-a829-48f7-951f-ccf319260571" type="button" data-view-component="true" class="Button Button--iconOnly Button--invisible Button--small">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-kebab-horizontal Button-visual">
+    <button id="action-menu-8f875e64-0d7d-4561-bc6a-2c6e4cf0cebc-button" popovertarget="action-menu-8f875e64-0d7d-4561-bc6a-2c6e4cf0cebc-overlay" aria-controls="action-menu-8f875e64-0d7d-4561-bc6a-2c6e4cf0cebc-list" aria-haspopup="true" aria-labelledby="tooltip-7e79c9eb-707d-4ac8-9254-6229fe4aadd6" type="button" data-view-component="true" class="Button Button--iconOnly Button--invisible Button--small">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-kebab-horizontal Button-visual">
     <path d="M8 9a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3ZM1.5 9a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Zm13 0a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z"></path>
 </svg>
-</button><tool-tip id="tooltip-b214ebcd-a829-48f7-951f-ccf319260571" for="action-menu-45f9a584-a521-47d9-9f0e-6c8890aa5229-button" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Configuration menu</tool-tip>
+</button><tool-tip id="tooltip-7e79c9eb-707d-4ac8-9254-6229fe4aadd6" for="action-menu-8f875e64-0d7d-4561-bc6a-2c6e4cf0cebc-button" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Configuration menu</tool-tip>
 
 
-<anchored-position data-target="action-menu.overlay" id="action-menu-45f9a584-a521-47d9-9f0e-6c8890aa5229-overlay" anchor="action-menu-45f9a584-a521-47d9-9f0e-6c8890aa5229-button" align="start" side="outside-bottom" anchor-offset="normal" popover="auto" data-view-component="true">
+<anchored-position data-target="action-menu.overlay" id="action-menu-8f875e64-0d7d-4561-bc6a-2c6e4cf0cebc-overlay" anchor="action-menu-8f875e64-0d7d-4561-bc6a-2c6e4cf0cebc-button" align="start" side="outside-bottom" anchor-offset="normal" popover="auto" data-view-component="true">
   <div data-view-component="true" class="Overlay Overlay--size-auto">
     
       <div data-view-component="true" class="Overlay-body Overlay-body--paddingNone">          <action-list>
   <div data-view-component="true">
-    <ul aria-labelledby="action-menu-45f9a584-a521-47d9-9f0e-6c8890aa5229-button" id="action-menu-45f9a584-a521-47d9-9f0e-6c8890aa5229-list" role="menu" data-view-component="true" class="ActionListWrap--inset ActionListWrap">
+    <ul aria-labelledby="action-menu-8f875e64-0d7d-4561-bc6a-2c6e4cf0cebc-button" id="action-menu-8f875e64-0d7d-4561-bc6a-2c6e4cf0cebc-list" role="menu" data-view-component="true" class="ActionListWrap--inset ActionListWrap">
                 <li data-targets="action-list.items" role="none" data-view-component="true" class="ActionListItem">
     
     
-    <a tabindex="-1" id="item-d4a97565-0041-42ad-b27f-5ca652255dc8" href="/quarkiverse/quarkus-cxf/commit/735b9e5523f1fa3ab5f0630a25e48f4e69f57d4f" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
+    <a tabindex="-1" id="item-862ebb48-adf7-4465-b4e8-17738e403ca0" href="/quarkiverse/quarkus-cxf/commit/735b9e5523f1fa3ab5f0630a25e48f4e69f57d4f" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
         <span class="ActionListItem-visual ActionListItem-visual--leading">
           <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-git-commit">
     <path d="M11.93 8.5a4.002 4.002 0 0 1-7.86 0H.75a.75.75 0 0 1 0-1.5h3.32a4.002 4.002 0 0 1 7.86 0h3.32a.75.75 0 0 1 0 1.5Zm-1.43-.75a2.5 2.5 0 1 0-5 0 2.5 2.5 0 0 0 5 0Z"></path>
@@ -1803,7 +1790,7 @@ Co-Authored-By: Claude Opus 4.6 (1M context) &lt;noreply@anthropic.com&gt;</pre>
                 <li data-targets="action-list.items" role="none" data-view-component="true" class="ActionListItem">
     
     
-    <clipboard-copy value="735b9e5523f1fa3ab5f0630a25e48f4e69f57d4f" tabindex="-1" id="item-fdf86634-1d24-4e26-bc52-61d7a6f23c54" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
+    <clipboard-copy value="735b9e5523f1fa3ab5f0630a25e48f4e69f57d4f" tabindex="-1" id="item-80780730-16f4-4d00-9a59-c38579186688" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
         <span class="ActionListItem-visual ActionListItem-visual--leading">
           <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-copy">
     <path d="M0 6.75C0 5.784.784 5 1.75 5h1.5a.75.75 0 0 1 0 1.5h-1.5a.25.25 0 0 0-.25.25v7.5c0 .138.112.25.25.25h7.5a.25.25 0 0 0 .25-.25v-1.5a.75.75 0 0 1 1.5 0v1.5A1.75 1.75 0 0 1 9.25 16h-7.5A1.75 1.75 0 0 1 0 14.25Z"></path><path d="M5 1.75C5 .784 5.784 0 6.75 0h7.5C15.216 0 16 .784 16 1.75v7.5A1.75 1.75 0 0 1 14.25 11h-7.5A1.75 1.75 0 0 1 5 9.25Zm1.75-.25a.25.25 0 0 0-.25.25v7.5c0 .138.112.25.25.25h7.5a.25.25 0 0 0 .25-.25v-7.5a.25.25 0 0 0-.25-.25Z"></path>
@@ -1819,7 +1806,7 @@ Co-Authored-By: Claude Opus 4.6 (1M context) &lt;noreply@anthropic.com&gt;</pre>
                 <li data-targets="action-list.items" role="none" data-view-component="true" class="ActionListItem">
     
     
-    <a tabindex="-1" id="item-9931e146-6777-48a0-aa2a-a9aec53df2ad" href="/quarkiverse/quarkus-cxf/tree/735b9e5523f1fa3ab5f0630a25e48f4e69f57d4f" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
+    <a tabindex="-1" id="item-9386491a-bdb5-4e4a-a01f-ebffa80ac396" href="/quarkiverse/quarkus-cxf/tree/735b9e5523f1fa3ab5f0630a25e48f4e69f57d4f" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
         <span class="ActionListItem-visual ActionListItem-visual--leading">
           <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-code">
     <path d="m11.28 3.22 4.25 4.25a.75.75 0 0 1 0 1.06l-4.25 4.25a.749.749 0 0 1-1.275-.326.749.749 0 0 1 .215-.734L13.94 8l-3.72-3.72a.749.749 0 0 1 .326-1.275.749.749 0 0 1 .734.215Zm-6.56 0a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042L2.06 8l3.72 3.72a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215L.47 8.53a.75.75 0 0 1 0-1.06Z"></path>
@@ -1851,23 +1838,23 @@ Co-Authored-By: Claude Opus 4.6 (1M context) &lt;noreply@anthropic.com&gt;</pre>
     <path d="M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z"></path>
 </svg>
 </clipboard-copy>  <div aria-live="polite" aria-atomic="true" class="sr-only" data-clipboard-copy-feedback></div>
-</span><tool-tip id="tooltip-d0411e15-7f73-43df-a697-1529ebc8fa0b" for="copy-commit-735b9e5523f1fa3ab5f0630a25e48f4e69f57d4f" popover="manual" data-direction="s" data-type="description" data-view-component="true" class="sr-only position-absolute">Copy the full SHA</tool-tip>
+</span><tool-tip id="tooltip-e329832c-ad43-457d-b01a-71e857c254f0" for="copy-commit-735b9e5523f1fa3ab5f0630a25e48f4e69f57d4f" popover="manual" data-direction="s" data-type="description" data-view-component="true" class="sr-only position-absolute">Copy the full SHA</tool-tip>
 
     </div>
     <div>
       <a id="commit-details-735b9e5523f1fa3ab5f0630a25e48f4e69f57d4f" href="/quarkiverse/quarkus-cxf/commit/735b9e5523f1fa3ab5f0630a25e48f4e69f57d4f" data-view-component="true" class="Button--secondary Button--small Button text-mono f6">  <span class="Button-content">
     <span class="Button-label">735b9e5</span>
   </span>
-</a><tool-tip id="tooltip-e081393c-2800-465a-b393-f36432ca4583" for="commit-details-735b9e5523f1fa3ab5f0630a25e48f4e69f57d4f" popover="manual" data-direction="s" data-type="description" data-view-component="true" class="sr-only position-absolute">View commit details</tool-tip>
+</a><tool-tip id="tooltip-b82d363d-9018-4f9e-85de-5846157f8031" for="commit-details-735b9e5523f1fa3ab5f0630a25e48f4e69f57d4f" popover="manual" data-direction="s" data-type="description" data-view-component="true" class="sr-only position-absolute">View commit details</tool-tip>
 
     </div>
 </div>
     <div data-view-component="true" class="ButtonGroup d-none d-sm-flex">
     <div>
-      <a id="history-link-735b9e5523f1fa3ab5f0630a25e48f4e69f57d4f" href="/quarkiverse/quarkus-cxf/tree/735b9e5523f1fa3ab5f0630a25e48f4e69f57d4f" aria-labelledby="tooltip-c829dc08-0499-4b25-8a16-c3d66f17dcd2" data-view-component="true" class="Button Button--iconOnly Button--secondary Button--small">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-code Button-visual">
+      <a id="history-link-735b9e5523f1fa3ab5f0630a25e48f4e69f57d4f" href="/quarkiverse/quarkus-cxf/tree/735b9e5523f1fa3ab5f0630a25e48f4e69f57d4f" aria-labelledby="tooltip-af6cbfcc-5e42-46b1-91fe-4d9322eb2af3" data-view-component="true" class="Button Button--iconOnly Button--secondary Button--small">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-code Button-visual">
     <path d="m11.28 3.22 4.25 4.25a.75.75 0 0 1 0 1.06l-4.25 4.25a.749.749 0 0 1-1.275-.326.749.749 0 0 1 .215-.734L13.94 8l-3.72-3.72a.749.749 0 0 1 .326-1.275.749.749 0 0 1 .734.215Zm-6.56 0a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042L2.06 8l3.72 3.72a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215L.47 8.53a.75.75 0 0 1 0-1.06Z"></path>
 </svg>
-</a><tool-tip id="tooltip-c829dc08-0499-4b25-8a16-c3d66f17dcd2" for="history-link-735b9e5523f1fa3ab5f0630a25e48f4e69f57d4f" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Browse the repository at this point in the history</tool-tip>
+</a><tool-tip id="tooltip-af6cbfcc-5e42-46b1-91fe-4d9322eb2af3" for="history-link-735b9e5523f1fa3ab5f0630a25e48f4e69f57d4f" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Browse the repository at this point in the history</tool-tip>
 
     </div>
 </div>  </div>
@@ -1883,7 +1870,7 @@ Co-Authored-By: Claude Opus 4.6 (1M context) &lt;noreply@anthropic.com&gt;</pre>
   <div data-view-component="true" class="TimelineItem-body">      <h3 class="f5 text-normal color-fg-muted" >Commits on May 13, 2026</h3>
         <ol class="tmp-mt-3 list-style-none Box Box--condensed tmp-ml-n6 tmp-ml-sm-0 position-relative" >
             <li class="Box-row Box-row--focus-gray mt-0 d-flex js-commits-list-item js-navigation-item"
-    data-channel="eyJjIjoicmVwbzozMDgwODM1Mjk6Y29tbWl0OmFmNzcxMjI2NTRhNmYyYjA5MGVhOGZhYmY3YTMzMGE1YjQxNmQyMzUiLCJ0IjoxNzk4MTk0NDIzfQ==--8e641a959f6fddea2f8a9abe355dacc7bf4108244bc20f814af4a507dcae5bcf"
+    data-channel="eyJjIjoicmVwbzozMDgwODM1Mjk6Y29tbWl0OmFmNzcxMjI2NTRhNmYyYjA5MGVhOGZhYmY3YTMzMGE1YjQxNmQyMzUiLCJ0IjoxNzk4MzY2NDkyfQ==--711f5c291a8bc0474f36ca6dced75315c876b5094dcb90e0b734dde32929e94f"
     data-url="/quarkiverse/quarkus-cxf/commits/af77122654a6f2b090ea8fabf7a330a5b416d235/commits_list_item"
     
     
@@ -1930,22 +1917,22 @@ Co-Authored-By: Claude Opus 4.6 (1M context) &lt;noreply@anthropic.com&gt;</pre>
 
     <action-menu data-select-variant="none" data-view-component="true" class="d-flex d-sm-none">
   <focus-group direction="vertical" mnemonics retain>
-    <button id="action-menu-9b9e2b5c-28f0-41ab-ac7b-de87ae118f5a-button" popovertarget="action-menu-9b9e2b5c-28f0-41ab-ac7b-de87ae118f5a-overlay" aria-controls="action-menu-9b9e2b5c-28f0-41ab-ac7b-de87ae118f5a-list" aria-haspopup="true" aria-labelledby="tooltip-43602e84-17cc-4532-8e77-a52595fec958" type="button" data-view-component="true" class="Button Button--iconOnly Button--invisible Button--small">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-kebab-horizontal Button-visual">
+    <button id="action-menu-50f18f49-6230-47b6-98d4-3c894077613d-button" popovertarget="action-menu-50f18f49-6230-47b6-98d4-3c894077613d-overlay" aria-controls="action-menu-50f18f49-6230-47b6-98d4-3c894077613d-list" aria-haspopup="true" aria-labelledby="tooltip-dc28f920-314a-4982-9a21-5934a1cf9b2d" type="button" data-view-component="true" class="Button Button--iconOnly Button--invisible Button--small">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-kebab-horizontal Button-visual">
     <path d="M8 9a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3ZM1.5 9a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Zm13 0a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z"></path>
 </svg>
-</button><tool-tip id="tooltip-43602e84-17cc-4532-8e77-a52595fec958" for="action-menu-9b9e2b5c-28f0-41ab-ac7b-de87ae118f5a-button" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Configuration menu</tool-tip>
+</button><tool-tip id="tooltip-dc28f920-314a-4982-9a21-5934a1cf9b2d" for="action-menu-50f18f49-6230-47b6-98d4-3c894077613d-button" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Configuration menu</tool-tip>
 
 
-<anchored-position data-target="action-menu.overlay" id="action-menu-9b9e2b5c-28f0-41ab-ac7b-de87ae118f5a-overlay" anchor="action-menu-9b9e2b5c-28f0-41ab-ac7b-de87ae118f5a-button" align="start" side="outside-bottom" anchor-offset="normal" popover="auto" data-view-component="true">
+<anchored-position data-target="action-menu.overlay" id="action-menu-50f18f49-6230-47b6-98d4-3c894077613d-overlay" anchor="action-menu-50f18f49-6230-47b6-98d4-3c894077613d-button" align="start" side="outside-bottom" anchor-offset="normal" popover="auto" data-view-component="true">
   <div data-view-component="true" class="Overlay Overlay--size-auto">
     
       <div data-view-component="true" class="Overlay-body Overlay-body--paddingNone">          <action-list>
   <div data-view-component="true">
-    <ul aria-labelledby="action-menu-9b9e2b5c-28f0-41ab-ac7b-de87ae118f5a-button" id="action-menu-9b9e2b5c-28f0-41ab-ac7b-de87ae118f5a-list" role="menu" data-view-component="true" class="ActionListWrap--inset ActionListWrap">
+    <ul aria-labelledby="action-menu-50f18f49-6230-47b6-98d4-3c894077613d-button" id="action-menu-50f18f49-6230-47b6-98d4-3c894077613d-list" role="menu" data-view-component="true" class="ActionListWrap--inset ActionListWrap">
                 <li data-targets="action-list.items" role="none" data-view-component="true" class="ActionListItem">
     
     
-    <a tabindex="-1" id="item-0ea861b0-6f89-4a5c-9c21-3b8a2c3383e5" href="/quarkiverse/quarkus-cxf/commit/af77122654a6f2b090ea8fabf7a330a5b416d235" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
+    <a tabindex="-1" id="item-dbe8ea41-affd-4c6a-a88e-06dee9e2b1f6" href="/quarkiverse/quarkus-cxf/commit/af77122654a6f2b090ea8fabf7a330a5b416d235" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
         <span class="ActionListItem-visual ActionListItem-visual--leading">
           <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-git-commit">
     <path d="M11.93 8.5a4.002 4.002 0 0 1-7.86 0H.75a.75.75 0 0 1 0-1.5h3.32a4.002 4.002 0 0 1 7.86 0h3.32a.75.75 0 0 1 0 1.5Zm-1.43-.75a2.5 2.5 0 1 0-5 0 2.5 2.5 0 0 0 5 0Z"></path>
@@ -1961,7 +1948,7 @@ Co-Authored-By: Claude Opus 4.6 (1M context) &lt;noreply@anthropic.com&gt;</pre>
                 <li data-targets="action-list.items" role="none" data-view-component="true" class="ActionListItem">
     
     
-    <clipboard-copy value="af77122654a6f2b090ea8fabf7a330a5b416d235" tabindex="-1" id="item-91e038bb-1fe5-4e25-aae4-bf206bc8d5cf" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
+    <clipboard-copy value="af77122654a6f2b090ea8fabf7a330a5b416d235" tabindex="-1" id="item-59c6adb2-c10d-4f30-8726-9e311b45a3b3" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
         <span class="ActionListItem-visual ActionListItem-visual--leading">
           <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-copy">
     <path d="M0 6.75C0 5.784.784 5 1.75 5h1.5a.75.75 0 0 1 0 1.5h-1.5a.25.25 0 0 0-.25.25v7.5c0 .138.112.25.25.25h7.5a.25.25 0 0 0 .25-.25v-1.5a.75.75 0 0 1 1.5 0v1.5A1.75 1.75 0 0 1 9.25 16h-7.5A1.75 1.75 0 0 1 0 14.25Z"></path><path d="M5 1.75C5 .784 5.784 0 6.75 0h7.5C15.216 0 16 .784 16 1.75v7.5A1.75 1.75 0 0 1 14.25 11h-7.5A1.75 1.75 0 0 1 5 9.25Zm1.75-.25a.25.25 0 0 0-.25.25v7.5c0 .138.112.25.25.25h7.5a.25.25 0 0 0 .25-.25v-7.5a.25.25 0 0 0-.25-.25Z"></path>
@@ -1977,7 +1964,7 @@ Co-Authored-By: Claude Opus 4.6 (1M context) &lt;noreply@anthropic.com&gt;</pre>
                 <li data-targets="action-list.items" role="none" data-view-component="true" class="ActionListItem">
     
     
-    <a tabindex="-1" id="item-cf604550-6334-46cf-991e-c5d79d836ccf" href="/quarkiverse/quarkus-cxf/tree/af77122654a6f2b090ea8fabf7a330a5b416d235" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
+    <a tabindex="-1" id="item-a4fffe57-c11c-4e19-a899-b2329a72c8d3" href="/quarkiverse/quarkus-cxf/tree/af77122654a6f2b090ea8fabf7a330a5b416d235" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
         <span class="ActionListItem-visual ActionListItem-visual--leading">
           <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-code">
     <path d="m11.28 3.22 4.25 4.25a.75.75 0 0 1 0 1.06l-4.25 4.25a.749.749 0 0 1-1.275-.326.749.749 0 0 1 .215-.734L13.94 8l-3.72-3.72a.749.749 0 0 1 .326-1.275.749.749 0 0 1 .734.215Zm-6.56 0a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042L2.06 8l3.72 3.72a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215L.47 8.53a.75.75 0 0 1 0-1.06Z"></path>
@@ -2009,30 +1996,30 @@ Co-Authored-By: Claude Opus 4.6 (1M context) &lt;noreply@anthropic.com&gt;</pre>
     <path d="M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z"></path>
 </svg>
 </clipboard-copy>  <div aria-live="polite" aria-atomic="true" class="sr-only" data-clipboard-copy-feedback></div>
-</span><tool-tip id="tooltip-c4d6b4fe-7e2c-47a2-a523-723180a0ad70" for="copy-commit-af77122654a6f2b090ea8fabf7a330a5b416d235" popover="manual" data-direction="s" data-type="description" data-view-component="true" class="sr-only position-absolute">Copy the full SHA</tool-tip>
+</span><tool-tip id="tooltip-f3254ff8-2035-49b6-8c8b-eaad1e572c2a" for="copy-commit-af77122654a6f2b090ea8fabf7a330a5b416d235" popover="manual" data-direction="s" data-type="description" data-view-component="true" class="sr-only position-absolute">Copy the full SHA</tool-tip>
 
     </div>
     <div>
       <a id="commit-details-af77122654a6f2b090ea8fabf7a330a5b416d235" href="/quarkiverse/quarkus-cxf/commit/af77122654a6f2b090ea8fabf7a330a5b416d235" data-view-component="true" class="Button--secondary Button--small Button text-mono f6">  <span class="Button-content">
     <span class="Button-label">af77122</span>
   </span>
-</a><tool-tip id="tooltip-1d0716cb-84d4-4a14-8bd6-0d3ec44d7777" for="commit-details-af77122654a6f2b090ea8fabf7a330a5b416d235" popover="manual" data-direction="s" data-type="description" data-view-component="true" class="sr-only position-absolute">View commit details</tool-tip>
+</a><tool-tip id="tooltip-fb73407e-938c-4150-93d1-a11ae8d591f8" for="commit-details-af77122654a6f2b090ea8fabf7a330a5b416d235" popover="manual" data-direction="s" data-type="description" data-view-component="true" class="sr-only position-absolute">View commit details</tool-tip>
 
     </div>
 </div>
     <div data-view-component="true" class="ButtonGroup d-none d-sm-flex">
     <div>
-      <a id="history-link-af77122654a6f2b090ea8fabf7a330a5b416d235" href="/quarkiverse/quarkus-cxf/tree/af77122654a6f2b090ea8fabf7a330a5b416d235" aria-labelledby="tooltip-1a4a021e-adc1-45bd-81ed-8125013ba9d5" data-view-component="true" class="Button Button--iconOnly Button--secondary Button--small">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-code Button-visual">
+      <a id="history-link-af77122654a6f2b090ea8fabf7a330a5b416d235" href="/quarkiverse/quarkus-cxf/tree/af77122654a6f2b090ea8fabf7a330a5b416d235" aria-labelledby="tooltip-c53bf8fa-4866-44e5-bbc6-06a3f10f1519" data-view-component="true" class="Button Button--iconOnly Button--secondary Button--small">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-code Button-visual">
     <path d="m11.28 3.22 4.25 4.25a.75.75 0 0 1 0 1.06l-4.25 4.25a.749.749 0 0 1-1.275-.326.749.749 0 0 1 .215-.734L13.94 8l-3.72-3.72a.749.749 0 0 1 .326-1.275.749.749 0 0 1 .734.215Zm-6.56 0a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042L2.06 8l3.72 3.72a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215L.47 8.53a.75.75 0 0 1 0-1.06Z"></path>
 </svg>
-</a><tool-tip id="tooltip-1a4a021e-adc1-45bd-81ed-8125013ba9d5" for="history-link-af77122654a6f2b090ea8fabf7a330a5b416d235" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Browse the repository at this point in the history</tool-tip>
+</a><tool-tip id="tooltip-c53bf8fa-4866-44e5-bbc6-06a3f10f1519" for="history-link-af77122654a6f2b090ea8fabf7a330a5b416d235" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Browse the repository at this point in the history</tool-tip>
 
     </div>
 </div>  </div>
 </li>
 
             <li class="Box-row Box-row--focus-gray mt-0 d-flex js-commits-list-item js-navigation-item"
-    data-channel="eyJjIjoicmVwbzozMDgwODM1Mjk6Y29tbWl0OmY4Y2JlYjFlYTQ1OGRmYmFkOTYwYWVmM2UzYjYzMGRjMDUxZGEwZjUiLCJ0IjoxNzk4MTk0NDIzfQ==--1257a4daeb71ab46bdfd2d75028d56b710bb846ffcd95a3059f080b7319d8674"
+    data-channel="eyJjIjoicmVwbzozMDgwODM1Mjk6Y29tbWl0OmY4Y2JlYjFlYTQ1OGRmYmFkOTYwYWVmM2UzYjYzMGRjMDUxZGEwZjUiLCJ0IjoxNzk4MzY2NDkyfQ==--36091b3ffd0d59831b5f4aa8aaf29de2f0f915c22e5201df4c401bc34bbfd17a"
     data-url="/quarkiverse/quarkus-cxf/commits/f8cbeb1ea458dfbad960aef3e3b630dc051da0f5/commits_list_item"
     
     
@@ -2079,22 +2066,22 @@ Co-Authored-By: Claude Opus 4.6 (1M context) &lt;noreply@anthropic.com&gt;</pre>
 
     <action-menu data-select-variant="none" data-view-component="true" class="d-flex d-sm-none">
   <focus-group direction="vertical" mnemonics retain>
-    <button id="action-menu-173db3dc-7c3f-4e0b-897c-2f138a573da7-button" popovertarget="action-menu-173db3dc-7c3f-4e0b-897c-2f138a573da7-overlay" aria-controls="action-menu-173db3dc-7c3f-4e0b-897c-2f138a573da7-list" aria-haspopup="true" aria-labelledby="tooltip-3b79b405-5d44-4016-a983-0a054fe07c2e" type="button" data-view-component="true" class="Button Button--iconOnly Button--invisible Button--small">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-kebab-horizontal Button-visual">
+    <button id="action-menu-0f750070-f8c7-4a0a-8257-b535008b4484-button" popovertarget="action-menu-0f750070-f8c7-4a0a-8257-b535008b4484-overlay" aria-controls="action-menu-0f750070-f8c7-4a0a-8257-b535008b4484-list" aria-haspopup="true" aria-labelledby="tooltip-bedb05c6-f303-4394-b00f-ef61975b84d1" type="button" data-view-component="true" class="Button Button--iconOnly Button--invisible Button--small">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-kebab-horizontal Button-visual">
     <path d="M8 9a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3ZM1.5 9a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Zm13 0a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z"></path>
 </svg>
-</button><tool-tip id="tooltip-3b79b405-5d44-4016-a983-0a054fe07c2e" for="action-menu-173db3dc-7c3f-4e0b-897c-2f138a573da7-button" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Configuration menu</tool-tip>
+</button><tool-tip id="tooltip-bedb05c6-f303-4394-b00f-ef61975b84d1" for="action-menu-0f750070-f8c7-4a0a-8257-b535008b4484-button" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Configuration menu</tool-tip>
 
 
-<anchored-position data-target="action-menu.overlay" id="action-menu-173db3dc-7c3f-4e0b-897c-2f138a573da7-overlay" anchor="action-menu-173db3dc-7c3f-4e0b-897c-2f138a573da7-button" align="start" side="outside-bottom" anchor-offset="normal" popover="auto" data-view-component="true">
+<anchored-position data-target="action-menu.overlay" id="action-menu-0f750070-f8c7-4a0a-8257-b535008b4484-overlay" anchor="action-menu-0f750070-f8c7-4a0a-8257-b535008b4484-button" align="start" side="outside-bottom" anchor-offset="normal" popover="auto" data-view-component="true">
   <div data-view-component="true" class="Overlay Overlay--size-auto">
     
       <div data-view-component="true" class="Overlay-body Overlay-body--paddingNone">          <action-list>
   <div data-view-component="true">
-    <ul aria-labelledby="action-menu-173db3dc-7c3f-4e0b-897c-2f138a573da7-button" id="action-menu-173db3dc-7c3f-4e0b-897c-2f138a573da7-list" role="menu" data-view-component="true" class="ActionListWrap--inset ActionListWrap">
+    <ul aria-labelledby="action-menu-0f750070-f8c7-4a0a-8257-b535008b4484-button" id="action-menu-0f750070-f8c7-4a0a-8257-b535008b4484-list" role="menu" data-view-component="true" class="ActionListWrap--inset ActionListWrap">
                 <li data-targets="action-list.items" role="none" data-view-component="true" class="ActionListItem">
     
     
-    <a tabindex="-1" id="item-ef7a7deb-bd6f-45be-b201-5e65b16a3703" href="/quarkiverse/quarkus-cxf/commit/f8cbeb1ea458dfbad960aef3e3b630dc051da0f5" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
+    <a tabindex="-1" id="item-e8d398bd-ced3-40e4-b6e9-4e776fc7842f" href="/quarkiverse/quarkus-cxf/commit/f8cbeb1ea458dfbad960aef3e3b630dc051da0f5" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
         <span class="ActionListItem-visual ActionListItem-visual--leading">
           <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-git-commit">
     <path d="M11.93 8.5a4.002 4.002 0 0 1-7.86 0H.75a.75.75 0 0 1 0-1.5h3.32a4.002 4.002 0 0 1 7.86 0h3.32a.75.75 0 0 1 0 1.5Zm-1.43-.75a2.5 2.5 0 1 0-5 0 2.5 2.5 0 0 0 5 0Z"></path>
@@ -2110,7 +2097,7 @@ Co-Authored-By: Claude Opus 4.6 (1M context) &lt;noreply@anthropic.com&gt;</pre>
                 <li data-targets="action-list.items" role="none" data-view-component="true" class="ActionListItem">
     
     
-    <clipboard-copy value="f8cbeb1ea458dfbad960aef3e3b630dc051da0f5" tabindex="-1" id="item-1336af97-0cd3-49af-8693-bfa727b510f1" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
+    <clipboard-copy value="f8cbeb1ea458dfbad960aef3e3b630dc051da0f5" tabindex="-1" id="item-fbb8dc26-e6df-4742-8c07-1f1172ec850c" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
         <span class="ActionListItem-visual ActionListItem-visual--leading">
           <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-copy">
     <path d="M0 6.75C0 5.784.784 5 1.75 5h1.5a.75.75 0 0 1 0 1.5h-1.5a.25.25 0 0 0-.25.25v7.5c0 .138.112.25.25.25h7.5a.25.25 0 0 0 .25-.25v-1.5a.75.75 0 0 1 1.5 0v1.5A1.75 1.75 0 0 1 9.25 16h-7.5A1.75 1.75 0 0 1 0 14.25Z"></path><path d="M5 1.75C5 .784 5.784 0 6.75 0h7.5C15.216 0 16 .784 16 1.75v7.5A1.75 1.75 0 0 1 14.25 11h-7.5A1.75 1.75 0 0 1 5 9.25Zm1.75-.25a.25.25 0 0 0-.25.25v7.5c0 .138.112.25.25.25h7.5a.25.25 0 0 0 .25-.25v-7.5a.25.25 0 0 0-.25-.25Z"></path>
@@ -2126,7 +2113,7 @@ Co-Authored-By: Claude Opus 4.6 (1M context) &lt;noreply@anthropic.com&gt;</pre>
                 <li data-targets="action-list.items" role="none" data-view-component="true" class="ActionListItem">
     
     
-    <a tabindex="-1" id="item-8e263422-07ef-42a6-a346-04885221394b" href="/quarkiverse/quarkus-cxf/tree/f8cbeb1ea458dfbad960aef3e3b630dc051da0f5" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
+    <a tabindex="-1" id="item-9d908de4-ac40-41a4-a378-b534d2464a5b" href="/quarkiverse/quarkus-cxf/tree/f8cbeb1ea458dfbad960aef3e3b630dc051da0f5" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
         <span class="ActionListItem-visual ActionListItem-visual--leading">
           <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-code">
     <path d="m11.28 3.22 4.25 4.25a.75.75 0 0 1 0 1.06l-4.25 4.25a.749.749 0 0 1-1.275-.326.749.749 0 0 1 .215-.734L13.94 8l-3.72-3.72a.749.749 0 0 1 .326-1.275.749.749 0 0 1 .734.215Zm-6.56 0a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042L2.06 8l3.72 3.72a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215L.47 8.53a.75.75 0 0 1 0-1.06Z"></path>
@@ -2158,30 +2145,30 @@ Co-Authored-By: Claude Opus 4.6 (1M context) &lt;noreply@anthropic.com&gt;</pre>
     <path d="M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z"></path>
 </svg>
 </clipboard-copy>  <div aria-live="polite" aria-atomic="true" class="sr-only" data-clipboard-copy-feedback></div>
-</span><tool-tip id="tooltip-5c31dafb-a52a-4ce6-b800-433e4b563ceb" for="copy-commit-f8cbeb1ea458dfbad960aef3e3b630dc051da0f5" popover="manual" data-direction="s" data-type="description" data-view-component="true" class="sr-only position-absolute">Copy the full SHA</tool-tip>
+</span><tool-tip id="tooltip-74b08657-bea9-4523-b71d-7083e616b632" for="copy-commit-f8cbeb1ea458dfbad960aef3e3b630dc051da0f5" popover="manual" data-direction="s" data-type="description" data-view-component="true" class="sr-only position-absolute">Copy the full SHA</tool-tip>
 
     </div>
     <div>
       <a id="commit-details-f8cbeb1ea458dfbad960aef3e3b630dc051da0f5" href="/quarkiverse/quarkus-cxf/commit/f8cbeb1ea458dfbad960aef3e3b630dc051da0f5" data-view-component="true" class="Button--secondary Button--small Button text-mono f6">  <span class="Button-content">
     <span class="Button-label">f8cbeb1</span>
   </span>
-</a><tool-tip id="tooltip-56ceb8b7-235c-4b66-b34a-97a3d04d5f35" for="commit-details-f8cbeb1ea458dfbad960aef3e3b630dc051da0f5" popover="manual" data-direction="s" data-type="description" data-view-component="true" class="sr-only position-absolute">View commit details</tool-tip>
+</a><tool-tip id="tooltip-7fd786a8-cf40-4c84-bcd2-d7e884e54273" for="commit-details-f8cbeb1ea458dfbad960aef3e3b630dc051da0f5" popover="manual" data-direction="s" data-type="description" data-view-component="true" class="sr-only position-absolute">View commit details</tool-tip>
 
     </div>
 </div>
     <div data-view-component="true" class="ButtonGroup d-none d-sm-flex">
     <div>
-      <a id="history-link-f8cbeb1ea458dfbad960aef3e3b630dc051da0f5" href="/quarkiverse/quarkus-cxf/tree/f8cbeb1ea458dfbad960aef3e3b630dc051da0f5" aria-labelledby="tooltip-2bd49d74-af00-4c5e-b185-fc814acf3958" data-view-component="true" class="Button Button--iconOnly Button--secondary Button--small">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-code Button-visual">
+      <a id="history-link-f8cbeb1ea458dfbad960aef3e3b630dc051da0f5" href="/quarkiverse/quarkus-cxf/tree/f8cbeb1ea458dfbad960aef3e3b630dc051da0f5" aria-labelledby="tooltip-4cf17cac-d921-4e3e-943b-f353ff54d33e" data-view-component="true" class="Button Button--iconOnly Button--secondary Button--small">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-code Button-visual">
     <path d="m11.28 3.22 4.25 4.25a.75.75 0 0 1 0 1.06l-4.25 4.25a.749.749 0 0 1-1.275-.326.749.749 0 0 1 .215-.734L13.94 8l-3.72-3.72a.749.749 0 0 1 .326-1.275.749.749 0 0 1 .734.215Zm-6.56 0a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042L2.06 8l3.72 3.72a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215L.47 8.53a.75.75 0 0 1 0-1.06Z"></path>
 </svg>
-</a><tool-tip id="tooltip-2bd49d74-af00-4c5e-b185-fc814acf3958" for="history-link-f8cbeb1ea458dfbad960aef3e3b630dc051da0f5" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Browse the repository at this point in the history</tool-tip>
+</a><tool-tip id="tooltip-4cf17cac-d921-4e3e-943b-f353ff54d33e" for="history-link-f8cbeb1ea458dfbad960aef3e3b630dc051da0f5" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Browse the repository at this point in the history</tool-tip>
 
     </div>
 </div>  </div>
 </li>
 
             <li class="Box-row Box-row--focus-gray mt-0 d-flex js-commits-list-item js-navigation-item"
-    data-channel="eyJjIjoicmVwbzozMDgwODM1Mjk6Y29tbWl0OjJjMjJjMDZiMTQ0MmU5YzY2NWQ4OGM1MDM3ODhlOGIwMTNjZjY2YzMiLCJ0IjoxNzk4MTk0NDIzfQ==--c96eda5669797de70d3a3de7e0f0f7ecdbeec9f4770a7c4b4f82adcd3b421fb7"
+    data-channel="eyJjIjoicmVwbzozMDgwODM1Mjk6Y29tbWl0OjJjMjJjMDZiMTQ0MmU5YzY2NWQ4OGM1MDM3ODhlOGIwMTNjZjY2YzMiLCJ0IjoxNzk4MzY2NDkyfQ==--5c6dfc1d388493121ddcae8ba6baea45d45d078fd4f5518b717b8923e69f6ed6"
     data-url="/quarkiverse/quarkus-cxf/commits/2c22c06b1442e9c665d88c503788e8b013cf66c3/commits_list_item"
     
     
@@ -2241,22 +2228,22 @@ Co-Authored-By: Claude Opus 4.6 (1M context) &lt;noreply@anthropic.com&gt;</pre>
 
     <action-menu data-select-variant="none" data-view-component="true" class="d-flex d-sm-none">
   <focus-group direction="vertical" mnemonics retain>
-    <button id="action-menu-50f03ee1-6d02-4dc0-9355-e5e2455f5747-button" popovertarget="action-menu-50f03ee1-6d02-4dc0-9355-e5e2455f5747-overlay" aria-controls="action-menu-50f03ee1-6d02-4dc0-9355-e5e2455f5747-list" aria-haspopup="true" aria-labelledby="tooltip-a222fa3f-9f15-4c19-a8bd-c305ef68ab99" type="button" data-view-component="true" class="Button Button--iconOnly Button--invisible Button--small">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-kebab-horizontal Button-visual">
+    <button id="action-menu-0dc378e3-b604-4930-86a6-1c8880f578f0-button" popovertarget="action-menu-0dc378e3-b604-4930-86a6-1c8880f578f0-overlay" aria-controls="action-menu-0dc378e3-b604-4930-86a6-1c8880f578f0-list" aria-haspopup="true" aria-labelledby="tooltip-8bb94c77-0023-4ace-b54b-283bd8022126" type="button" data-view-component="true" class="Button Button--iconOnly Button--invisible Button--small">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-kebab-horizontal Button-visual">
     <path d="M8 9a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3ZM1.5 9a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Zm13 0a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z"></path>
 </svg>
-</button><tool-tip id="tooltip-a222fa3f-9f15-4c19-a8bd-c305ef68ab99" for="action-menu-50f03ee1-6d02-4dc0-9355-e5e2455f5747-button" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Configuration menu</tool-tip>
+</button><tool-tip id="tooltip-8bb94c77-0023-4ace-b54b-283bd8022126" for="action-menu-0dc378e3-b604-4930-86a6-1c8880f578f0-button" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Configuration menu</tool-tip>
 
 
-<anchored-position data-target="action-menu.overlay" id="action-menu-50f03ee1-6d02-4dc0-9355-e5e2455f5747-overlay" anchor="action-menu-50f03ee1-6d02-4dc0-9355-e5e2455f5747-button" align="start" side="outside-bottom" anchor-offset="normal" popover="auto" data-view-component="true">
+<anchored-position data-target="action-menu.overlay" id="action-menu-0dc378e3-b604-4930-86a6-1c8880f578f0-overlay" anchor="action-menu-0dc378e3-b604-4930-86a6-1c8880f578f0-button" align="start" side="outside-bottom" anchor-offset="normal" popover="auto" data-view-component="true">
   <div data-view-component="true" class="Overlay Overlay--size-auto">
     
       <div data-view-component="true" class="Overlay-body Overlay-body--paddingNone">          <action-list>
   <div data-view-component="true">
-    <ul aria-labelledby="action-menu-50f03ee1-6d02-4dc0-9355-e5e2455f5747-button" id="action-menu-50f03ee1-6d02-4dc0-9355-e5e2455f5747-list" role="menu" data-view-component="true" class="ActionListWrap--inset ActionListWrap">
+    <ul aria-labelledby="action-menu-0dc378e3-b604-4930-86a6-1c8880f578f0-button" id="action-menu-0dc378e3-b604-4930-86a6-1c8880f578f0-list" role="menu" data-view-component="true" class="ActionListWrap--inset ActionListWrap">
                 <li data-targets="action-list.items" role="none" data-view-component="true" class="ActionListItem">
     
     
-    <a tabindex="-1" id="item-1a8903ce-92bd-4df8-bd6b-d7cf6d802851" href="/quarkiverse/quarkus-cxf/commit/2c22c06b1442e9c665d88c503788e8b013cf66c3" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
+    <a tabindex="-1" id="item-3368080b-a450-4171-ae0f-f4150064ac72" href="/quarkiverse/quarkus-cxf/commit/2c22c06b1442e9c665d88c503788e8b013cf66c3" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
         <span class="ActionListItem-visual ActionListItem-visual--leading">
           <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-git-commit">
     <path d="M11.93 8.5a4.002 4.002 0 0 1-7.86 0H.75a.75.75 0 0 1 0-1.5h3.32a4.002 4.002 0 0 1 7.86 0h3.32a.75.75 0 0 1 0 1.5Zm-1.43-.75a2.5 2.5 0 1 0-5 0 2.5 2.5 0 0 0 5 0Z"></path>
@@ -2272,7 +2259,7 @@ Co-Authored-By: Claude Opus 4.6 (1M context) &lt;noreply@anthropic.com&gt;</pre>
                 <li data-targets="action-list.items" role="none" data-view-component="true" class="ActionListItem">
     
     
-    <clipboard-copy value="2c22c06b1442e9c665d88c503788e8b013cf66c3" tabindex="-1" id="item-e9ca6fc7-7fe1-4aad-80c0-c5a6d2fe4b00" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
+    <clipboard-copy value="2c22c06b1442e9c665d88c503788e8b013cf66c3" tabindex="-1" id="item-0f91ec4d-0452-4f2f-a3d4-3af93849ff23" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
         <span class="ActionListItem-visual ActionListItem-visual--leading">
           <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-copy">
     <path d="M0 6.75C0 5.784.784 5 1.75 5h1.5a.75.75 0 0 1 0 1.5h-1.5a.25.25 0 0 0-.25.25v7.5c0 .138.112.25.25.25h7.5a.25.25 0 0 0 .25-.25v-1.5a.75.75 0 0 1 1.5 0v1.5A1.75 1.75 0 0 1 9.25 16h-7.5A1.75 1.75 0 0 1 0 14.25Z"></path><path d="M5 1.75C5 .784 5.784 0 6.75 0h7.5C15.216 0 16 .784 16 1.75v7.5A1.75 1.75 0 0 1 14.25 11h-7.5A1.75 1.75 0 0 1 5 9.25Zm1.75-.25a.25.25 0 0 0-.25.25v7.5c0 .138.112.25.25.25h7.5a.25.25 0 0 0 .25-.25v-7.5a.25.25 0 0 0-.25-.25Z"></path>
@@ -2288,7 +2275,7 @@ Co-Authored-By: Claude Opus 4.6 (1M context) &lt;noreply@anthropic.com&gt;</pre>
                 <li data-targets="action-list.items" role="none" data-view-component="true" class="ActionListItem">
     
     
-    <a tabindex="-1" id="item-e28e0589-cec8-4f6e-85ca-6b8dbe186502" href="/quarkiverse/quarkus-cxf/tree/2c22c06b1442e9c665d88c503788e8b013cf66c3" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
+    <a tabindex="-1" id="item-2ba38eca-13be-4c39-8c60-1bcae00a8d1a" href="/quarkiverse/quarkus-cxf/tree/2c22c06b1442e9c665d88c503788e8b013cf66c3" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
         <span class="ActionListItem-visual ActionListItem-visual--leading">
           <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-code">
     <path d="m11.28 3.22 4.25 4.25a.75.75 0 0 1 0 1.06l-4.25 4.25a.749.749 0 0 1-1.275-.326.749.749 0 0 1 .215-.734L13.94 8l-3.72-3.72a.749.749 0 0 1 .326-1.275.749.749 0 0 1 .734.215Zm-6.56 0a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042L2.06 8l3.72 3.72a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215L.47 8.53a.75.75 0 0 1 0-1.06Z"></path>
@@ -2320,30 +2307,30 @@ Co-Authored-By: Claude Opus 4.6 (1M context) &lt;noreply@anthropic.com&gt;</pre>
     <path d="M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z"></path>
 </svg>
 </clipboard-copy>  <div aria-live="polite" aria-atomic="true" class="sr-only" data-clipboard-copy-feedback></div>
-</span><tool-tip id="tooltip-3752c2fb-646e-4c98-a362-74f9188904e7" for="copy-commit-2c22c06b1442e9c665d88c503788e8b013cf66c3" popover="manual" data-direction="s" data-type="description" data-view-component="true" class="sr-only position-absolute">Copy the full SHA</tool-tip>
+</span><tool-tip id="tooltip-c31de75e-d01b-44fa-8a9e-22a45aad108f" for="copy-commit-2c22c06b1442e9c665d88c503788e8b013cf66c3" popover="manual" data-direction="s" data-type="description" data-view-component="true" class="sr-only position-absolute">Copy the full SHA</tool-tip>
 
     </div>
     <div>
       <a id="commit-details-2c22c06b1442e9c665d88c503788e8b013cf66c3" href="/quarkiverse/quarkus-cxf/commit/2c22c06b1442e9c665d88c503788e8b013cf66c3" data-view-component="true" class="Button--secondary Button--small Button text-mono f6">  <span class="Button-content">
     <span class="Button-label">2c22c06</span>
   </span>
-</a><tool-tip id="tooltip-bf107dcc-8e0f-41b0-9134-ee914c0e5f63" for="commit-details-2c22c06b1442e9c665d88c503788e8b013cf66c3" popover="manual" data-direction="s" data-type="description" data-view-component="true" class="sr-only position-absolute">View commit details</tool-tip>
+</a><tool-tip id="tooltip-9d6b44d9-4f5d-4b02-99ab-8ef89572a80f" for="commit-details-2c22c06b1442e9c665d88c503788e8b013cf66c3" popover="manual" data-direction="s" data-type="description" data-view-component="true" class="sr-only position-absolute">View commit details</tool-tip>
 
     </div>
 </div>
     <div data-view-component="true" class="ButtonGroup d-none d-sm-flex">
     <div>
-      <a id="history-link-2c22c06b1442e9c665d88c503788e8b013cf66c3" href="/quarkiverse/quarkus-cxf/tree/2c22c06b1442e9c665d88c503788e8b013cf66c3" aria-labelledby="tooltip-0738ba1f-14bb-46e8-b705-0ba2fe96fdfa" data-view-component="true" class="Button Button--iconOnly Button--secondary Button--small">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-code Button-visual">
+      <a id="history-link-2c22c06b1442e9c665d88c503788e8b013cf66c3" href="/quarkiverse/quarkus-cxf/tree/2c22c06b1442e9c665d88c503788e8b013cf66c3" aria-labelledby="tooltip-66467c80-dd09-4406-8572-6b5c2c94356a" data-view-component="true" class="Button Button--iconOnly Button--secondary Button--small">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-code Button-visual">
     <path d="m11.28 3.22 4.25 4.25a.75.75 0 0 1 0 1.06l-4.25 4.25a.749.749 0 0 1-1.275-.326.749.749 0 0 1 .215-.734L13.94 8l-3.72-3.72a.749.749 0 0 1 .326-1.275.749.749 0 0 1 .734.215Zm-6.56 0a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042L2.06 8l3.72 3.72a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215L.47 8.53a.75.75 0 0 1 0-1.06Z"></path>
 </svg>
-</a><tool-tip id="tooltip-0738ba1f-14bb-46e8-b705-0ba2fe96fdfa" for="history-link-2c22c06b1442e9c665d88c503788e8b013cf66c3" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Browse the repository at this point in the history</tool-tip>
+</a><tool-tip id="tooltip-66467c80-dd09-4406-8572-6b5c2c94356a" for="history-link-2c22c06b1442e9c665d88c503788e8b013cf66c3" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Browse the repository at this point in the history</tool-tip>
 
     </div>
 </div>  </div>
 </li>
 
             <li class="Box-row Box-row--focus-gray mt-0 d-flex js-commits-list-item js-navigation-item"
-    data-channel="eyJjIjoicmVwbzozMDgwODM1Mjk6Y29tbWl0OmUxZDFjYTYzYjcyZGFmMzY3MzA5ZjRhYzEyODkzNzY2YTExYjIwNjEiLCJ0IjoxNzk4MTk0NDIzfQ==--c0141f49cedabc061038f5191ce7ae14c38c44461624a16157af5afc065b1b7e"
+    data-channel="eyJjIjoicmVwbzozMDgwODM1Mjk6Y29tbWl0OmUxZDFjYTYzYjcyZGFmMzY3MzA5ZjRhYzEyODkzNzY2YTExYjIwNjEiLCJ0IjoxNzk4MzY2NDkyfQ==--c5b0d707e96779d359dcc7f0a84c8f66a5ac341de1816c9eb43f5d9546ec2000"
     data-url="/quarkiverse/quarkus-cxf/commits/e1d1ca63b72daf367309f4ac12893766a11b2061/commits_list_item"
     
     
@@ -2403,22 +2390,22 @@ Co-Authored-By: Claude Opus 4.6 (1M context) &lt;noreply@anthropic.com&gt;</pre>
 
     <action-menu data-select-variant="none" data-view-component="true" class="d-flex d-sm-none">
   <focus-group direction="vertical" mnemonics retain>
-    <button id="action-menu-9d2e97cb-85a6-4dea-8571-459c8f557f40-button" popovertarget="action-menu-9d2e97cb-85a6-4dea-8571-459c8f557f40-overlay" aria-controls="action-menu-9d2e97cb-85a6-4dea-8571-459c8f557f40-list" aria-haspopup="true" aria-labelledby="tooltip-7f3fa224-3040-4e1b-a463-be5f23398b00" type="button" data-view-component="true" class="Button Button--iconOnly Button--invisible Button--small">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-kebab-horizontal Button-visual">
+    <button id="action-menu-a1e235ab-2b3f-4fbd-844a-82aa5994730b-button" popovertarget="action-menu-a1e235ab-2b3f-4fbd-844a-82aa5994730b-overlay" aria-controls="action-menu-a1e235ab-2b3f-4fbd-844a-82aa5994730b-list" aria-haspopup="true" aria-labelledby="tooltip-ba77a110-775b-4579-9367-7cc7a1735e2c" type="button" data-view-component="true" class="Button Button--iconOnly Button--invisible Button--small">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-kebab-horizontal Button-visual">
     <path d="M8 9a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3ZM1.5 9a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Zm13 0a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z"></path>
 </svg>
-</button><tool-tip id="tooltip-7f3fa224-3040-4e1b-a463-be5f23398b00" for="action-menu-9d2e97cb-85a6-4dea-8571-459c8f557f40-button" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Configuration menu</tool-tip>
+</button><tool-tip id="tooltip-ba77a110-775b-4579-9367-7cc7a1735e2c" for="action-menu-a1e235ab-2b3f-4fbd-844a-82aa5994730b-button" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Configuration menu</tool-tip>
 
 
-<anchored-position data-target="action-menu.overlay" id="action-menu-9d2e97cb-85a6-4dea-8571-459c8f557f40-overlay" anchor="action-menu-9d2e97cb-85a6-4dea-8571-459c8f557f40-button" align="start" side="outside-bottom" anchor-offset="normal" popover="auto" data-view-component="true">
+<anchored-position data-target="action-menu.overlay" id="action-menu-a1e235ab-2b3f-4fbd-844a-82aa5994730b-overlay" anchor="action-menu-a1e235ab-2b3f-4fbd-844a-82aa5994730b-button" align="start" side="outside-bottom" anchor-offset="normal" popover="auto" data-view-component="true">
   <div data-view-component="true" class="Overlay Overlay--size-auto">
     
       <div data-view-component="true" class="Overlay-body Overlay-body--paddingNone">          <action-list>
   <div data-view-component="true">
-    <ul aria-labelledby="action-menu-9d2e97cb-85a6-4dea-8571-459c8f557f40-button" id="action-menu-9d2e97cb-85a6-4dea-8571-459c8f557f40-list" role="menu" data-view-component="true" class="ActionListWrap--inset ActionListWrap">
+    <ul aria-labelledby="action-menu-a1e235ab-2b3f-4fbd-844a-82aa5994730b-button" id="action-menu-a1e235ab-2b3f-4fbd-844a-82aa5994730b-list" role="menu" data-view-component="true" class="ActionListWrap--inset ActionListWrap">
                 <li data-targets="action-list.items" role="none" data-view-component="true" class="ActionListItem">
     
     
-    <a tabindex="-1" id="item-457753ac-3965-44a3-9a20-ed3f520502c7" href="/quarkiverse/quarkus-cxf/commit/e1d1ca63b72daf367309f4ac12893766a11b2061" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
+    <a tabindex="-1" id="item-1c6d8413-cad2-40a5-b906-7373a3ff902c" href="/quarkiverse/quarkus-cxf/commit/e1d1ca63b72daf367309f4ac12893766a11b2061" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
         <span class="ActionListItem-visual ActionListItem-visual--leading">
           <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-git-commit">
     <path d="M11.93 8.5a4.002 4.002 0 0 1-7.86 0H.75a.75.75 0 0 1 0-1.5h3.32a4.002 4.002 0 0 1 7.86 0h3.32a.75.75 0 0 1 0 1.5Zm-1.43-.75a2.5 2.5 0 1 0-5 0 2.5 2.5 0 0 0 5 0Z"></path>
@@ -2434,7 +2421,7 @@ Co-Authored-By: Claude Opus 4.6 (1M context) &lt;noreply@anthropic.com&gt;</pre>
                 <li data-targets="action-list.items" role="none" data-view-component="true" class="ActionListItem">
     
     
-    <clipboard-copy value="e1d1ca63b72daf367309f4ac12893766a11b2061" tabindex="-1" id="item-5f01eede-9253-469f-956a-4c3e493a37ec" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
+    <clipboard-copy value="e1d1ca63b72daf367309f4ac12893766a11b2061" tabindex="-1" id="item-5a3efd76-2ca4-4383-b56e-840625d30f99" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
         <span class="ActionListItem-visual ActionListItem-visual--leading">
           <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-copy">
     <path d="M0 6.75C0 5.784.784 5 1.75 5h1.5a.75.75 0 0 1 0 1.5h-1.5a.25.25 0 0 0-.25.25v7.5c0 .138.112.25.25.25h7.5a.25.25 0 0 0 .25-.25v-1.5a.75.75 0 0 1 1.5 0v1.5A1.75 1.75 0 0 1 9.25 16h-7.5A1.75 1.75 0 0 1 0 14.25Z"></path><path d="M5 1.75C5 .784 5.784 0 6.75 0h7.5C15.216 0 16 .784 16 1.75v7.5A1.75 1.75 0 0 1 14.25 11h-7.5A1.75 1.75 0 0 1 5 9.25Zm1.75-.25a.25.25 0 0 0-.25.25v7.5c0 .138.112.25.25.25h7.5a.25.25 0 0 0 .25-.25v-7.5a.25.25 0 0 0-.25-.25Z"></path>
@@ -2450,7 +2437,7 @@ Co-Authored-By: Claude Opus 4.6 (1M context) &lt;noreply@anthropic.com&gt;</pre>
                 <li data-targets="action-list.items" role="none" data-view-component="true" class="ActionListItem">
     
     
-    <a tabindex="-1" id="item-21896ed2-4884-4669-a9bf-e7dc93d7b7ac" href="/quarkiverse/quarkus-cxf/tree/e1d1ca63b72daf367309f4ac12893766a11b2061" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
+    <a tabindex="-1" id="item-4a34de45-2758-4fb0-b9f9-fa36ae297be0" href="/quarkiverse/quarkus-cxf/tree/e1d1ca63b72daf367309f4ac12893766a11b2061" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
         <span class="ActionListItem-visual ActionListItem-visual--leading">
           <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-code">
     <path d="m11.28 3.22 4.25 4.25a.75.75 0 0 1 0 1.06l-4.25 4.25a.749.749 0 0 1-1.275-.326.749.749 0 0 1 .215-.734L13.94 8l-3.72-3.72a.749.749 0 0 1 .326-1.275.749.749 0 0 1 .734.215Zm-6.56 0a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042L2.06 8l3.72 3.72a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215L.47 8.53a.75.75 0 0 1 0-1.06Z"></path>
@@ -2482,30 +2469,30 @@ Co-Authored-By: Claude Opus 4.6 (1M context) &lt;noreply@anthropic.com&gt;</pre>
     <path d="M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z"></path>
 </svg>
 </clipboard-copy>  <div aria-live="polite" aria-atomic="true" class="sr-only" data-clipboard-copy-feedback></div>
-</span><tool-tip id="tooltip-1c8f0c1c-c46b-4d8d-a7dd-08287ab3265c" for="copy-commit-e1d1ca63b72daf367309f4ac12893766a11b2061" popover="manual" data-direction="s" data-type="description" data-view-component="true" class="sr-only position-absolute">Copy the full SHA</tool-tip>
+</span><tool-tip id="tooltip-24c01c31-44a9-4810-a1f4-08bc58e59ceb" for="copy-commit-e1d1ca63b72daf367309f4ac12893766a11b2061" popover="manual" data-direction="s" data-type="description" data-view-component="true" class="sr-only position-absolute">Copy the full SHA</tool-tip>
 
     </div>
     <div>
       <a id="commit-details-e1d1ca63b72daf367309f4ac12893766a11b2061" href="/quarkiverse/quarkus-cxf/commit/e1d1ca63b72daf367309f4ac12893766a11b2061" data-view-component="true" class="Button--secondary Button--small Button text-mono f6">  <span class="Button-content">
     <span class="Button-label">e1d1ca6</span>
   </span>
-</a><tool-tip id="tooltip-9097ad53-c63d-4b60-af49-2e96f1bb48cf" for="commit-details-e1d1ca63b72daf367309f4ac12893766a11b2061" popover="manual" data-direction="s" data-type="description" data-view-component="true" class="sr-only position-absolute">View commit details</tool-tip>
+</a><tool-tip id="tooltip-f9a87361-9a3e-4ca1-9c81-6f9a854c7b90" for="commit-details-e1d1ca63b72daf367309f4ac12893766a11b2061" popover="manual" data-direction="s" data-type="description" data-view-component="true" class="sr-only position-absolute">View commit details</tool-tip>
 
     </div>
 </div>
     <div data-view-component="true" class="ButtonGroup d-none d-sm-flex">
     <div>
-      <a id="history-link-e1d1ca63b72daf367309f4ac12893766a11b2061" href="/quarkiverse/quarkus-cxf/tree/e1d1ca63b72daf367309f4ac12893766a11b2061" aria-labelledby="tooltip-0b766ac0-c2bf-4ad3-9e4f-f908c25016a7" data-view-component="true" class="Button Button--iconOnly Button--secondary Button--small">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-code Button-visual">
+      <a id="history-link-e1d1ca63b72daf367309f4ac12893766a11b2061" href="/quarkiverse/quarkus-cxf/tree/e1d1ca63b72daf367309f4ac12893766a11b2061" aria-labelledby="tooltip-0f2d2bb8-d331-4907-bf1f-7846bb1b7048" data-view-component="true" class="Button Button--iconOnly Button--secondary Button--small">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-code Button-visual">
     <path d="m11.28 3.22 4.25 4.25a.75.75 0 0 1 0 1.06l-4.25 4.25a.749.749 0 0 1-1.275-.326.749.749 0 0 1 .215-.734L13.94 8l-3.72-3.72a.749.749 0 0 1 .326-1.275.749.749 0 0 1 .734.215Zm-6.56 0a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042L2.06 8l3.72 3.72a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215L.47 8.53a.75.75 0 0 1 0-1.06Z"></path>
 </svg>
-</a><tool-tip id="tooltip-0b766ac0-c2bf-4ad3-9e4f-f908c25016a7" for="history-link-e1d1ca63b72daf367309f4ac12893766a11b2061" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Browse the repository at this point in the history</tool-tip>
+</a><tool-tip id="tooltip-0f2d2bb8-d331-4907-bf1f-7846bb1b7048" for="history-link-e1d1ca63b72daf367309f4ac12893766a11b2061" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Browse the repository at this point in the history</tool-tip>
 
     </div>
 </div>  </div>
 </li>
 
             <li class="Box-row Box-row--focus-gray mt-0 d-flex js-commits-list-item js-navigation-item"
-    data-channel="eyJjIjoicmVwbzozMDgwODM1Mjk6Y29tbWl0OmJkN2IwOTJkZDFiZGZiZTRkOWE2MTNmNGY2NTk5MzVkOGUzZDFkNGMiLCJ0IjoxNzk4MTk0NDIzfQ==--a546a71e4b943df690a381ea7b29827ed2b06c7caecec9c2658d17f3b2dddd1e"
+    data-channel="eyJjIjoicmVwbzozMDgwODM1Mjk6Y29tbWl0OmJkN2IwOTJkZDFiZGZiZTRkOWE2MTNmNGY2NTk5MzVkOGUzZDFkNGMiLCJ0IjoxNzk4MzY2NDkyfQ==--f9f0e2a100c8af123cc052fc470c61d1aa2058f7e44d77e343880553a1e1e7ba"
     data-url="/quarkiverse/quarkus-cxf/commits/bd7b092dd1bdfbe4d9a613f4f659935d8e3d1d4c/commits_list_item"
     
     
@@ -2552,22 +2539,22 @@ Co-Authored-By: Claude Opus 4.6 (1M context) &lt;noreply@anthropic.com&gt;</pre>
 
     <action-menu data-select-variant="none" data-view-component="true" class="d-flex d-sm-none">
   <focus-group direction="vertical" mnemonics retain>
-    <button id="action-menu-4e66070a-1004-4e19-8064-ea1068c439b0-button" popovertarget="action-menu-4e66070a-1004-4e19-8064-ea1068c439b0-overlay" aria-controls="action-menu-4e66070a-1004-4e19-8064-ea1068c439b0-list" aria-haspopup="true" aria-labelledby="tooltip-a385c93d-b276-423c-90c1-aaf7da74f816" type="button" data-view-component="true" class="Button Button--iconOnly Button--invisible Button--small">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-kebab-horizontal Button-visual">
+    <button id="action-menu-947a1b03-128a-418c-9b12-39b497833a4b-button" popovertarget="action-menu-947a1b03-128a-418c-9b12-39b497833a4b-overlay" aria-controls="action-menu-947a1b03-128a-418c-9b12-39b497833a4b-list" aria-haspopup="true" aria-labelledby="tooltip-1886c0d4-fd02-4204-8e28-3c24f654424e" type="button" data-view-component="true" class="Button Button--iconOnly Button--invisible Button--small">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-kebab-horizontal Button-visual">
     <path d="M8 9a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3ZM1.5 9a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Zm13 0a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z"></path>
 </svg>
-</button><tool-tip id="tooltip-a385c93d-b276-423c-90c1-aaf7da74f816" for="action-menu-4e66070a-1004-4e19-8064-ea1068c439b0-button" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Configuration menu</tool-tip>
+</button><tool-tip id="tooltip-1886c0d4-fd02-4204-8e28-3c24f654424e" for="action-menu-947a1b03-128a-418c-9b12-39b497833a4b-button" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Configuration menu</tool-tip>
 
 
-<anchored-position data-target="action-menu.overlay" id="action-menu-4e66070a-1004-4e19-8064-ea1068c439b0-overlay" anchor="action-menu-4e66070a-1004-4e19-8064-ea1068c439b0-button" align="start" side="outside-bottom" anchor-offset="normal" popover="auto" data-view-component="true">
+<anchored-position data-target="action-menu.overlay" id="action-menu-947a1b03-128a-418c-9b12-39b497833a4b-overlay" anchor="action-menu-947a1b03-128a-418c-9b12-39b497833a4b-button" align="start" side="outside-bottom" anchor-offset="normal" popover="auto" data-view-component="true">
   <div data-view-component="true" class="Overlay Overlay--size-auto">
     
       <div data-view-component="true" class="Overlay-body Overlay-body--paddingNone">          <action-list>
   <div data-view-component="true">
-    <ul aria-labelledby="action-menu-4e66070a-1004-4e19-8064-ea1068c439b0-button" id="action-menu-4e66070a-1004-4e19-8064-ea1068c439b0-list" role="menu" data-view-component="true" class="ActionListWrap--inset ActionListWrap">
+    <ul aria-labelledby="action-menu-947a1b03-128a-418c-9b12-39b497833a4b-button" id="action-menu-947a1b03-128a-418c-9b12-39b497833a4b-list" role="menu" data-view-component="true" class="ActionListWrap--inset ActionListWrap">
                 <li data-targets="action-list.items" role="none" data-view-component="true" class="ActionListItem">
     
     
-    <a tabindex="-1" id="item-07fcc594-dc44-4aa5-87b0-db1f46c56c5b" href="/quarkiverse/quarkus-cxf/commit/bd7b092dd1bdfbe4d9a613f4f659935d8e3d1d4c" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
+    <a tabindex="-1" id="item-1b2ea876-6cce-4173-af43-c8344f4926ad" href="/quarkiverse/quarkus-cxf/commit/bd7b092dd1bdfbe4d9a613f4f659935d8e3d1d4c" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
         <span class="ActionListItem-visual ActionListItem-visual--leading">
           <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-git-commit">
     <path d="M11.93 8.5a4.002 4.002 0 0 1-7.86 0H.75a.75.75 0 0 1 0-1.5h3.32a4.002 4.002 0 0 1 7.86 0h3.32a.75.75 0 0 1 0 1.5Zm-1.43-.75a2.5 2.5 0 1 0-5 0 2.5 2.5 0 0 0 5 0Z"></path>
@@ -2583,7 +2570,7 @@ Co-Authored-By: Claude Opus 4.6 (1M context) &lt;noreply@anthropic.com&gt;</pre>
                 <li data-targets="action-list.items" role="none" data-view-component="true" class="ActionListItem">
     
     
-    <clipboard-copy value="bd7b092dd1bdfbe4d9a613f4f659935d8e3d1d4c" tabindex="-1" id="item-696b05ad-758b-46ba-bae4-b93ec16f1bd2" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
+    <clipboard-copy value="bd7b092dd1bdfbe4d9a613f4f659935d8e3d1d4c" tabindex="-1" id="item-3dfb72ec-fdcd-4bf5-acef-ced31673a866" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
         <span class="ActionListItem-visual ActionListItem-visual--leading">
           <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-copy">
     <path d="M0 6.75C0 5.784.784 5 1.75 5h1.5a.75.75 0 0 1 0 1.5h-1.5a.25.25 0 0 0-.25.25v7.5c0 .138.112.25.25.25h7.5a.25.25 0 0 0 .25-.25v-1.5a.75.75 0 0 1 1.5 0v1.5A1.75 1.75 0 0 1 9.25 16h-7.5A1.75 1.75 0 0 1 0 14.25Z"></path><path d="M5 1.75C5 .784 5.784 0 6.75 0h7.5C15.216 0 16 .784 16 1.75v7.5A1.75 1.75 0 0 1 14.25 11h-7.5A1.75 1.75 0 0 1 5 9.25Zm1.75-.25a.25.25 0 0 0-.25.25v7.5c0 .138.112.25.25.25h7.5a.25.25 0 0 0 .25-.25v-7.5a.25.25 0 0 0-.25-.25Z"></path>
@@ -2599,7 +2586,7 @@ Co-Authored-By: Claude Opus 4.6 (1M context) &lt;noreply@anthropic.com&gt;</pre>
                 <li data-targets="action-list.items" role="none" data-view-component="true" class="ActionListItem">
     
     
-    <a tabindex="-1" id="item-4c7ffb8a-dea8-4cf2-b5c8-accf56f61a92" href="/quarkiverse/quarkus-cxf/tree/bd7b092dd1bdfbe4d9a613f4f659935d8e3d1d4c" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
+    <a tabindex="-1" id="item-a1c7460b-6626-412a-a908-780285c1f17d" href="/quarkiverse/quarkus-cxf/tree/bd7b092dd1bdfbe4d9a613f4f659935d8e3d1d4c" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
         <span class="ActionListItem-visual ActionListItem-visual--leading">
           <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-code">
     <path d="m11.28 3.22 4.25 4.25a.75.75 0 0 1 0 1.06l-4.25 4.25a.749.749 0 0 1-1.275-.326.749.749 0 0 1 .215-.734L13.94 8l-3.72-3.72a.749.749 0 0 1 .326-1.275.749.749 0 0 1 .734.215Zm-6.56 0a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042L2.06 8l3.72 3.72a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215L.47 8.53a.75.75 0 0 1 0-1.06Z"></path>
@@ -2631,30 +2618,30 @@ Co-Authored-By: Claude Opus 4.6 (1M context) &lt;noreply@anthropic.com&gt;</pre>
     <path d="M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z"></path>
 </svg>
 </clipboard-copy>  <div aria-live="polite" aria-atomic="true" class="sr-only" data-clipboard-copy-feedback></div>
-</span><tool-tip id="tooltip-f7267a62-1a32-4b48-9d6f-67e903e970b1" for="copy-commit-bd7b092dd1bdfbe4d9a613f4f659935d8e3d1d4c" popover="manual" data-direction="s" data-type="description" data-view-component="true" class="sr-only position-absolute">Copy the full SHA</tool-tip>
+</span><tool-tip id="tooltip-f892b6eb-7c57-4e4c-bc2a-815a51e745b8" for="copy-commit-bd7b092dd1bdfbe4d9a613f4f659935d8e3d1d4c" popover="manual" data-direction="s" data-type="description" data-view-component="true" class="sr-only position-absolute">Copy the full SHA</tool-tip>
 
     </div>
     <div>
       <a id="commit-details-bd7b092dd1bdfbe4d9a613f4f659935d8e3d1d4c" href="/quarkiverse/quarkus-cxf/commit/bd7b092dd1bdfbe4d9a613f4f659935d8e3d1d4c" data-view-component="true" class="Button--secondary Button--small Button text-mono f6">  <span class="Button-content">
     <span class="Button-label">bd7b092</span>
   </span>
-</a><tool-tip id="tooltip-6b665822-fe89-4769-b643-1da015ebec5f" for="commit-details-bd7b092dd1bdfbe4d9a613f4f659935d8e3d1d4c" popover="manual" data-direction="s" data-type="description" data-view-component="true" class="sr-only position-absolute">View commit details</tool-tip>
+</a><tool-tip id="tooltip-45bf21a5-cc4c-43a7-aae9-8c71a33ec12f" for="commit-details-bd7b092dd1bdfbe4d9a613f4f659935d8e3d1d4c" popover="manual" data-direction="s" data-type="description" data-view-component="true" class="sr-only position-absolute">View commit details</tool-tip>
 
     </div>
 </div>
     <div data-view-component="true" class="ButtonGroup d-none d-sm-flex">
     <div>
-      <a id="history-link-bd7b092dd1bdfbe4d9a613f4f659935d8e3d1d4c" href="/quarkiverse/quarkus-cxf/tree/bd7b092dd1bdfbe4d9a613f4f659935d8e3d1d4c" aria-labelledby="tooltip-61bd0c05-6a0f-4e53-9d54-ced1fe09f82b" data-view-component="true" class="Button Button--iconOnly Button--secondary Button--small">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-code Button-visual">
+      <a id="history-link-bd7b092dd1bdfbe4d9a613f4f659935d8e3d1d4c" href="/quarkiverse/quarkus-cxf/tree/bd7b092dd1bdfbe4d9a613f4f659935d8e3d1d4c" aria-labelledby="tooltip-51a00191-c1bf-4c8d-b6d5-f5f1b8caa5fd" data-view-component="true" class="Button Button--iconOnly Button--secondary Button--small">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-code Button-visual">
     <path d="m11.28 3.22 4.25 4.25a.75.75 0 0 1 0 1.06l-4.25 4.25a.749.749 0 0 1-1.275-.326.749.749 0 0 1 .215-.734L13.94 8l-3.72-3.72a.749.749 0 0 1 .326-1.275.749.749 0 0 1 .734.215Zm-6.56 0a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042L2.06 8l3.72 3.72a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215L.47 8.53a.75.75 0 0 1 0-1.06Z"></path>
 </svg>
-</a><tool-tip id="tooltip-61bd0c05-6a0f-4e53-9d54-ced1fe09f82b" for="history-link-bd7b092dd1bdfbe4d9a613f4f659935d8e3d1d4c" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Browse the repository at this point in the history</tool-tip>
+</a><tool-tip id="tooltip-51a00191-c1bf-4c8d-b6d5-f5f1b8caa5fd" for="history-link-bd7b092dd1bdfbe4d9a613f4f659935d8e3d1d4c" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Browse the repository at this point in the history</tool-tip>
 
     </div>
 </div>  </div>
 </li>
 
             <li class="Box-row Box-row--focus-gray mt-0 d-flex js-commits-list-item js-navigation-item"
-    data-channel="eyJjIjoicmVwbzozMDgwODM1Mjk6Y29tbWl0OmJmOGNhY2UwOTgyM2YwNzFhMGU2OGI2YjJmODAwNjEwYWY4MWZiZTciLCJ0IjoxNzk4MTk0NDIzfQ==--505b69bc88e3be62d45874ccd29aceda67ea77806769b01fc30ef620ba9347c6"
+    data-channel="eyJjIjoicmVwbzozMDgwODM1Mjk6Y29tbWl0OmJmOGNhY2UwOTgyM2YwNzFhMGU2OGI2YjJmODAwNjEwYWY4MWZiZTciLCJ0IjoxNzk4MzY2NDkyfQ==--c8acb166703185f4ee0ee4a19e6c4284fcf50ee62280472825f30147cedc6cee"
     data-url="/quarkiverse/quarkus-cxf/commits/bf8cace09823f071a0e68b6b2f800610af81fbe7/commits_list_item"
     
     
@@ -2714,22 +2701,22 @@ Co-Authored-By: Claude Opus 4.6 (1M context) &lt;noreply@anthropic.com&gt;</pre>
 
     <action-menu data-select-variant="none" data-view-component="true" class="d-flex d-sm-none">
   <focus-group direction="vertical" mnemonics retain>
-    <button id="action-menu-99c8c404-da75-4b51-a31b-f3a70c0c04fc-button" popovertarget="action-menu-99c8c404-da75-4b51-a31b-f3a70c0c04fc-overlay" aria-controls="action-menu-99c8c404-da75-4b51-a31b-f3a70c0c04fc-list" aria-haspopup="true" aria-labelledby="tooltip-319fec6b-459a-4c09-8820-baaf6fe15a89" type="button" data-view-component="true" class="Button Button--iconOnly Button--invisible Button--small">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-kebab-horizontal Button-visual">
+    <button id="action-menu-277b5312-b2b9-4752-9676-f795f564dc53-button" popovertarget="action-menu-277b5312-b2b9-4752-9676-f795f564dc53-overlay" aria-controls="action-menu-277b5312-b2b9-4752-9676-f795f564dc53-list" aria-haspopup="true" aria-labelledby="tooltip-1fef471a-6442-4a58-830e-e22acbf03db7" type="button" data-view-component="true" class="Button Button--iconOnly Button--invisible Button--small">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-kebab-horizontal Button-visual">
     <path d="M8 9a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3ZM1.5 9a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Zm13 0a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z"></path>
 </svg>
-</button><tool-tip id="tooltip-319fec6b-459a-4c09-8820-baaf6fe15a89" for="action-menu-99c8c404-da75-4b51-a31b-f3a70c0c04fc-button" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Configuration menu</tool-tip>
+</button><tool-tip id="tooltip-1fef471a-6442-4a58-830e-e22acbf03db7" for="action-menu-277b5312-b2b9-4752-9676-f795f564dc53-button" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Configuration menu</tool-tip>
 
 
-<anchored-position data-target="action-menu.overlay" id="action-menu-99c8c404-da75-4b51-a31b-f3a70c0c04fc-overlay" anchor="action-menu-99c8c404-da75-4b51-a31b-f3a70c0c04fc-button" align="start" side="outside-bottom" anchor-offset="normal" popover="auto" data-view-component="true">
+<anchored-position data-target="action-menu.overlay" id="action-menu-277b5312-b2b9-4752-9676-f795f564dc53-overlay" anchor="action-menu-277b5312-b2b9-4752-9676-f795f564dc53-button" align="start" side="outside-bottom" anchor-offset="normal" popover="auto" data-view-component="true">
   <div data-view-component="true" class="Overlay Overlay--size-auto">
     
       <div data-view-component="true" class="Overlay-body Overlay-body--paddingNone">          <action-list>
   <div data-view-component="true">
-    <ul aria-labelledby="action-menu-99c8c404-da75-4b51-a31b-f3a70c0c04fc-button" id="action-menu-99c8c404-da75-4b51-a31b-f3a70c0c04fc-list" role="menu" data-view-component="true" class="ActionListWrap--inset ActionListWrap">
+    <ul aria-labelledby="action-menu-277b5312-b2b9-4752-9676-f795f564dc53-button" id="action-menu-277b5312-b2b9-4752-9676-f795f564dc53-list" role="menu" data-view-component="true" class="ActionListWrap--inset ActionListWrap">
                 <li data-targets="action-list.items" role="none" data-view-component="true" class="ActionListItem">
     
     
-    <a tabindex="-1" id="item-7e408e0c-3885-4663-853b-bab796056641" href="/quarkiverse/quarkus-cxf/commit/bf8cace09823f071a0e68b6b2f800610af81fbe7" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
+    <a tabindex="-1" id="item-ab0e13ae-8637-47aa-92a4-fb6a532e5dc1" href="/quarkiverse/quarkus-cxf/commit/bf8cace09823f071a0e68b6b2f800610af81fbe7" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
         <span class="ActionListItem-visual ActionListItem-visual--leading">
           <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-git-commit">
     <path d="M11.93 8.5a4.002 4.002 0 0 1-7.86 0H.75a.75.75 0 0 1 0-1.5h3.32a4.002 4.002 0 0 1 7.86 0h3.32a.75.75 0 0 1 0 1.5Zm-1.43-.75a2.5 2.5 0 1 0-5 0 2.5 2.5 0 0 0 5 0Z"></path>
@@ -2745,7 +2732,7 @@ Co-Authored-By: Claude Opus 4.6 (1M context) &lt;noreply@anthropic.com&gt;</pre>
                 <li data-targets="action-list.items" role="none" data-view-component="true" class="ActionListItem">
     
     
-    <clipboard-copy value="bf8cace09823f071a0e68b6b2f800610af81fbe7" tabindex="-1" id="item-97ea2466-a38b-4056-985e-674240c1c609" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
+    <clipboard-copy value="bf8cace09823f071a0e68b6b2f800610af81fbe7" tabindex="-1" id="item-1d677c21-2699-4a68-92e7-5bffc575b319" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
         <span class="ActionListItem-visual ActionListItem-visual--leading">
           <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-copy">
     <path d="M0 6.75C0 5.784.784 5 1.75 5h1.5a.75.75 0 0 1 0 1.5h-1.5a.25.25 0 0 0-.25.25v7.5c0 .138.112.25.25.25h7.5a.25.25 0 0 0 .25-.25v-1.5a.75.75 0 0 1 1.5 0v1.5A1.75 1.75 0 0 1 9.25 16h-7.5A1.75 1.75 0 0 1 0 14.25Z"></path><path d="M5 1.75C5 .784 5.784 0 6.75 0h7.5C15.216 0 16 .784 16 1.75v7.5A1.75 1.75 0 0 1 14.25 11h-7.5A1.75 1.75 0 0 1 5 9.25Zm1.75-.25a.25.25 0 0 0-.25.25v7.5c0 .138.112.25.25.25h7.5a.25.25 0 0 0 .25-.25v-7.5a.25.25 0 0 0-.25-.25Z"></path>
@@ -2761,7 +2748,7 @@ Co-Authored-By: Claude Opus 4.6 (1M context) &lt;noreply@anthropic.com&gt;</pre>
                 <li data-targets="action-list.items" role="none" data-view-component="true" class="ActionListItem">
     
     
-    <a tabindex="-1" id="item-98de4529-cbc4-4d14-b013-d2ead657c2ca" href="/quarkiverse/quarkus-cxf/tree/bf8cace09823f071a0e68b6b2f800610af81fbe7" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
+    <a tabindex="-1" id="item-70486fcf-b9d6-44df-8134-c884fdb1d796" href="/quarkiverse/quarkus-cxf/tree/bf8cace09823f071a0e68b6b2f800610af81fbe7" role="menuitem" data-view-component="true" class="ActionListContent ActionListContent--visual16">
         <span class="ActionListItem-visual ActionListItem-visual--leading">
           <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-code">
     <path d="m11.28 3.22 4.25 4.25a.75.75 0 0 1 0 1.06l-4.25 4.25a.749.749 0 0 1-1.275-.326.749.749 0 0 1 .215-.734L13.94 8l-3.72-3.72a.749.749 0 0 1 .326-1.275.749.749 0 0 1 .734.215Zm-6.56 0a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042L2.06 8l3.72 3.72a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215L.47 8.53a.75.75 0 0 1 0-1.06Z"></path>
@@ -2793,23 +2780,23 @@ Co-Authored-By: Claude Opus 4.6 (1M context) &lt;noreply@anthropic.com&gt;</pre>
     <path d="M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z"></path>
 </svg>
 </clipboard-copy>  <div aria-live="polite" aria-atomic="true" class="sr-only" data-clipboard-copy-feedback></div>
-</span><tool-tip id="tooltip-a8c0a081-e804-481b-9ec9-c70185a8bacc" for="copy-commit-bf8cace09823f071a0e68b6b2f800610af81fbe7" popover="manual" data-direction="s" data-type="description" data-view-component="true" class="sr-only position-absolute">Copy the full SHA</tool-tip>
+</span><tool-tip id="tooltip-40236879-0177-40ca-acce-ee840c0e83a8" for="copy-commit-bf8cace09823f071a0e68b6b2f800610af81fbe7" popover="manual" data-direction="s" data-type="description" data-view-component="true" class="sr-only position-absolute">Copy the full SHA</tool-tip>
 
     </div>
     <div>
       <a id="commit-details-bf8cace09823f071a0e68b6b2f800610af81fbe7" href="/quarkiverse/quarkus-cxf/commit/bf8cace09823f071a0e68b6b2f800610af81fbe7" data-view-component="true" class="Button--secondary Button--small Button text-mono f6">  <span class="Button-content">
     <span class="Button-label">bf8cace</span>
   </span>
-</a><tool-tip id="tooltip-9a3bb474-3868-44c3-92c2-7a881e028333" for="commit-details-bf8cace09823f071a0e68b6b2f800610af81fbe7" popover="manual" data-direction="s" data-type="description" data-view-component="true" class="sr-only position-absolute">View commit details</tool-tip>
+</a><tool-tip id="tooltip-0dbc1efe-dfad-46a6-8df2-90b0157e40b0" for="commit-details-bf8cace09823f071a0e68b6b2f800610af81fbe7" popover="manual" data-direction="s" data-type="description" data-view-component="true" class="sr-only position-absolute">View commit details</tool-tip>
 
     </div>
 </div>
     <div data-view-component="true" class="ButtonGroup d-none d-sm-flex">
     <div>
-      <a id="history-link-bf8cace09823f071a0e68b6b2f800610af81fbe7" href="/quarkiverse/quarkus-cxf/tree/bf8cace09823f071a0e68b6b2f800610af81fbe7" aria-labelledby="tooltip-837c769d-54c7-4dd8-b816-624613ea4100" data-view-component="true" class="Button Button--iconOnly Button--secondary Button--small">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-code Button-visual">
+      <a id="history-link-bf8cace09823f071a0e68b6b2f800610af81fbe7" href="/quarkiverse/quarkus-cxf/tree/bf8cace09823f071a0e68b6b2f800610af81fbe7" aria-labelledby="tooltip-8ab25b02-85c4-4cf1-a8a1-215798a2de64" data-view-component="true" class="Button Button--iconOnly Button--secondary Button--small">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-code Button-visual">
     <path d="m11.28 3.22 4.25 4.25a.75.75 0 0 1 0 1.06l-4.25 4.25a.749.749 0 0 1-1.275-.326.749.749 0 0 1 .215-.734L13.94 8l-3.72-3.72a.749.749 0 0 1 .326-1.275.749.749 0 0 1 .734.215Zm-6.56 0a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042L2.06 8l3.72 3.72a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215L.47 8.53a.75.75 0 0 1 0-1.06Z"></path>
 </svg>
-</a><tool-tip id="tooltip-837c769d-54c7-4dd8-b816-624613ea4100" for="history-link-bf8cace09823f071a0e68b6b2f800610af81fbe7" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Browse the repository at this point in the history</tool-tip>
+</a><tool-tip id="tooltip-8ab25b02-85c4-4cf1-a8a1-215798a2de64" for="history-link-bf8cace09823f071a0e68b6b2f800610af81fbe7" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Browse the repository at this point in the history</tool-tip>
 
     </div>
 </div>  </div>
@@ -2822,7 +2809,7 @@ Co-Authored-By: Claude Opus 4.6 (1M context) &lt;noreply@anthropic.com&gt;</pre>
         </div>
 
   <div id="files_bucket" class="files-bucket " >
-    <include-fragment aria-label="Loading Files" src="/quarkiverse/quarkus-cxf/compare/file-list?range=3.33.2...3.33.3" data-nonce="v2:2d89422a-c6de-2818-b4c7-345438434c96" data-view-component="true">
+    <include-fragment aria-label="Loading Files" src="/quarkiverse/quarkus-cxf/compare/file-list?range=3.33.2...3.33.3" data-nonce="v2:be8025d3-0378-24f4-c665-7a7767e80174" data-view-component="true">
   
       <div data-hide-on-error>
         <span data-view-component="true">
